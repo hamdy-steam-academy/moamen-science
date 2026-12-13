@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>مؤمن · علوم — تركيب الذرة ورموز العناصر</title>
+<meta name="description" content="درس تفاعلي في علوم أولى إعدادي: تركيب الذرة، نماذجها، مكوناتها، ورموز العناصر مع تدريبات تصحح نفسها وشهادة. Designed by Dr. Mohamed Hamdy">
+<meta name="theme-color" content="#0d2a45">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%230d2a45'/%3E%3Cellipse cx='32' cy='32' rx='22' ry='8' fill='none' stroke='%23e3a33c' stroke-width='2.4'/%3E%3Cellipse cx='32' cy='32' rx='22' ry='8' fill='none' stroke='%23e3a33c' stroke-width='2.4' transform='rotate(60 32 32)'/%3E%3Cellipse cx='32' cy='32' rx='22' ry='8' fill='none' stroke='%23e3a33c' stroke-width='2.4' transform='rotate(120 32 32)'/%3E%3Ccircle cx='32' cy='32' r='5' fill='%23e3a33c'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="#" id="brandHome" aria-label="أعلى الصفحة">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 40 40" fill="none">
+          <rect x="1" y="1" width="38" height="38" rx="11" fill="#0d2a45" stroke="rgba(227,163,60,.45)"/>
+          <ellipse cx="20" cy="20" rx="13.5" ry="5" stroke="#e3a33c" stroke-width="1.6"/>
+          <ellipse cx="20" cy="20" rx="13.5" ry="5" stroke="#e3a33c" stroke-width="1.6" transform="rotate(60 20 20)"/>
+          <ellipse cx="20" cy="20" rx="13.5" ry="5" stroke="#e3a33c" stroke-width="1.6" transform="rotate(120 20 20)"/>
+          <circle cx="20" cy="20" r="3.2" fill="#e3a33c"/>
+        </svg>
+      </span>
+      <span class="brand-txt">
+        <b>مؤمن · علوم</b>
+        <small>أولى إعدادي · تركيب الذرة</small>
+      </span>
+    </a>
+    <span class="top-sp"></span>
+    <div class="prog">
+      <div class="prog-bar"><i id="progBar"></i></div>
+      <span class="prog-txt" id="progTxt">0%</span>
+    </div>
+    <button class="icon-btn" id="resetBtn" aria-label="ابدأ من جديد">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+        <path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/>
+      </svg>
+    </button>
+  </div>
+</header>
+
+<main>
+
+  <!-- ================= HOME ================= -->
+  <section class="screen on" id="s0">
+    <div class="cover">
+      <div class="hero">
+        <div class="hero-in">
+          <span class="kicker">الوحدة الأولى · الدرس الأول</span>
+          <div class="atom-hero" aria-hidden="true">
+            <svg viewBox="0 0 120 120" fill="none">
+              <ellipse cx="60" cy="60" rx="50" ry="19" stroke="#e3a33c" stroke-width="2" opacity=".85"/>
+              <ellipse cx="60" cy="60" rx="50" ry="19" stroke="#e3a33c" stroke-width="2" opacity=".85" transform="rotate(60 60 60)"/>
+              <ellipse cx="60" cy="60" rx="50" ry="19" stroke="#e3a33c" stroke-width="2" opacity=".85" transform="rotate(120 60 60)"/>
+              <circle cx="60" cy="60" r="15" fill="#c0392b" opacity=".9"/>
+              <circle cx="55" cy="56" r="5.5" fill="#e05a4a"/>
+              <circle cx="65" cy="57" r="5.5" fill="#e05a4a"/>
+              <circle cx="60" cy="66" r="5.5" fill="#3b7fb0"/>
+              <circle cx="110" cy="60" r="4.6" fill="#8fd0e8"/>
+              <circle cx="35" cy="17" r="4.6" fill="#8fd0e8"/>
+              <circle cx="35" cy="103" r="4.6" fill="#8fd0e8"/>
+            </svg>
+          </div>
+          <h1>تركيب <em>الذرة</em> ورموز العناصر</h1>
+          <p class="sub">مادة، عناصر، ذرات وجزيئات — وبعدها الرموز الكيميائية اللي هتحتاجها في كل درس كيمياء جاي.</p>
+          <span class="credit">Designed by Dr. Mohamed Hamdy</span>
+        </div>
+      </div>
+
+      <div class="path" id="pathList">
+        <button class="pitem" data-go="s1">
+          <span class="n">١</span>
+          <span class="t"><b>تعرّف</b><small>المادة · العناصر · الذرات والجزيئات</small></span>
+          <span class="go">‹</span>
+        </button>
+        <button class="pitem" data-go="s2">
+          <span class="n">٢</span>
+          <span class="t"><b>افهم</b><small>بنية الذرة · مكوناتها · رموز العناصر</small></span>
+          <span class="go">‹</span>
+        </button>
+        <button class="pitem" data-go="s3">
+          <span class="n">٣</span>
+          <span class="t"><b>تدرّب</b><small>٤ تدريبات على الرموز بتصحيح فوري</small></span>
+          <span class="go">‹</span>
+        </button>
+        <button class="pitem" data-go="s4">
+          <span class="n">٤</span>
+          <span class="t"><b>اختبر نفسك</b><small>١٢ سؤال + شهادة باسمك</small></span>
+          <span class="go">‹</span>
+        </button>
+      </div>
+      <p class="home-note">كل خطوة بتتحفظ في جهازك، فتقدر تقفل وتكمل بعدين من نفس المكان.</p>
+    </div>
+  </section>
+
+  <!-- ================= STAGE 1 : تعرّف ================= -->
+  <section class="screen" id="s1">
+    <div class="chead">
+      <span class="step">الخطوة ١ من ٤</span>
+      <h2>تعرّف: من المادة لحد الذرة</h2>
+      <p>قبل ما نتكلم عن الرموز، لازم نعرف إحنا بنرمّز لإيه بالظبط.</p>
+    </div>
+
+    <div class="card">
+      <h3><span class="dot"></span> المادة</h3>
+      <p class="lead">كل حاجة حواليك — الكرسي، المية، الهوا — اسمها <span class="hl">مادة</span>.</p>
+      <p>ولو كبّرت أي مادة جامد، هتلاقيها مبنية من أجزاء صغيرة جدًا. الأجزاء دي إما <b>جزيئات</b> وإما <b>ذرات</b>.</p>
+      <div class="note teal">
+        <b>قاعدة تتكرر معانا:</b> الجزيء = مجموعة ذرات مرتبطة. والذرة = أصغر جزء من العنصر يدخل في التفاعل الكيميائي.
+      </div>
+    </div>
+
+    <div class="card">
+      <h3><span class="dot"></span> أمثلة من الكتاب</h3>
+      <p>بصّ على الأشكال: كل شكل بيوريك إزاي الذرات بتتجمع لتكوّن جزيء أو بلورة.</p>
+      <div class="exgrid">
+        <div class="ex">
+          <svg viewBox="0 0 100 74" aria-hidden="true">
+            <circle cx="50" cy="30" r="13" fill="#c0392b"/>
+            <text x="50" y="35" text-anchor="middle" font-size="12" fill="#fff" font-family="Georgia,serif">O</text>
+            <circle cx="32" cy="48" r="9" fill="#e8e2d4" stroke="#b9ae95"/>
+            <text x="32" y="52" text-anchor="middle" font-size="9" fill="#41556a" font-family="Georgia,serif">H</text>
+            <circle cx="68" cy="48" r="9" fill="#e8e2d4" stroke="#b9ae95"/>
+            <text x="68" y="52" text-anchor="middle" font-size="9" fill="#41556a" font-family="Georgia,serif">H</text>
+            <path d="M45 41 36 44M55 41 64 44" stroke="#9a8f78" stroke-width="2"/>
+          </svg>
+          <b>جزيء الماء</b>
+          <small>ذرتا هيدروجين + ذرة أكسجين</small>
+        </div>
+        <div class="ex">
+          <svg viewBox="0 0 100 74" aria-hidden="true">
+            <circle cx="50" cy="30" r="12" fill="#3b3b3b"/>
+            <text x="50" y="34" text-anchor="middle" font-size="11" fill="#fff" font-family="Georgia,serif">C</text>
+            <circle cx="28" cy="44" r="11" fill="#c0392b"/>
+            <text x="28" y="48" text-anchor="middle" font-size="10" fill="#fff" font-family="Georgia,serif">O</text>
+            <circle cx="72" cy="44" r="11" fill="#c0392b"/>
+            <text x="72" y="48" text-anchor="middle" font-size="10" fill="#fff" font-family="Georgia,serif">O</text>
+            <path d="M42 34 35 39M58 34 65 39" stroke="#8a8a8a" stroke-width="2"/>
+          </svg>
+          <b>جزيء ثاني أكسيد الكربون</b>
+          <small>ذرة كربون + ذرتا أكسجين</small>
+        </div>
+        <div class="ex">
+          <svg viewBox="0 0 100 74" aria-hidden="true">
+            <g fill="#8b6b4a" opacity=".9">
+              <rect x="20" y="14" width="12" height="12" rx="3"/><rect x="34" y="14" width="12" height="12" rx="3"/>
+              <rect x="48" y="14" width="12" height="12" rx="3"/><rect x="62" y="14" width="12" height="12" rx="3"/>
+              <rect x="27" y="28" width="12" height="12" rx="3"/><rect x="41" y="28" width="12" height="12" rx="3"/>
+              <rect x="55" y="28" width="12" height="12" rx="3"/><rect x="34" y="42" width="12" height="12" rx="3"/>
+              <rect x="48" y="42" width="12" height="12" rx="3"/>
+            </g>
+            <g fill="#e8e2d4">
+              <circle cx="26" cy="20" r="3"/><circle cx="40" cy="20" r="3"/><circle cx="54" cy="20" r="3"/>
+              <circle cx="68" cy="20" r="3"/><circle cx="33" cy="34" r="3"/><circle cx="47" cy="34" r="3"/>
+              <circle cx="61" cy="34" r="3"/><circle cx="40" cy="48" r="3"/><circle cx="54" cy="48" r="3"/>
+            </g>
+          </svg>
+          <b>بلورة ملح الطعام</b>
+          <small>أيونات مرتبة ترتيبًا منتظمًا</small>
+        </div>
+        <div class="ex">
+          <svg viewBox="0 0 100 74" aria-hidden="true">
+            <g stroke="#8fa3b8" stroke-width="2" fill="none">
+              <path d="M50 12 28 26 50 40 72 26Z"/><path d="M50 40 28 54 50 68 72 54Z"/>
+              <path d="M28 26v28M72 26v28M50 40v28"/>
+            </g>
+            <g fill="#c9d6e2">
+              <circle cx="50" cy="12" r="4"/><circle cx="28" cy="26" r="4"/><circle cx="72" cy="26" r="4"/>
+              <circle cx="50" cy="40" r="4"/><circle cx="28" cy="54" r="4"/><circle cx="72" cy="54" r="4"/>
+              <circle cx="50" cy="68" r="4"/>
+            </g>
+          </svg>
+          <b>بلورة الكوارتز</b>
+          <small>ذرات مرتبة في شبكة منتظمة</small>
+        </div>
+      </div>
+      <div class="note">
+        <b>لاحظ:</b> الذرات في البلورة مش بتدور في فراغ — ليها ترتيب ثابت، عشان كده الملح والكوارتز ليهم شكل بلوري.
+      </div>
+    </div>
+
+    <div class="defbox">
+      <span class="lbl">تعريف من الكتاب</span>
+      <div class="txt">العنصر: وحدة بناء وتكوين جميع المواد.</div>
+    </div>
+
+    <div class="card">
+      <h3><span class="dot"></span> طب يعني إيه «رمز»؟</h3>
+      <p>كل عنصر ليه <b>رمز كيميائي</b> بيعبّر عنه. بدل ما نكتب «صوديوم» و«كلور» كل مرة، بنكتب <span class="symcell">Na</span> و<span class="symcell">Cl</span>.</p>
+      <p>الرموز دي مش زينة — هي لغة الكيمياء اللي هتكتب بيها المعادلات كلها من أولى إعدادي لآخر دراسة.</p>
+    </div>
+
+    <div class="qbox" id="q1box"></div>
+    <div class="rowbtns"><button class="btn wide" data-go="s2">الخطوة اللي بعدها: افهم ›</button></div>
+  </section>
+
+  <!-- ================= STAGE 2 : افهم ================= -->
+  <section class="screen" id="s2">
+    <div class="chead">
+      <span class="step">الخطوة ٢ من ٤</span>
+      <h2>افهم: جوه الذرة، وبعدها الرموز</h2>
+      <p>جزئين: الأول بنية الذرة ومكوناتها، والتاني — وهو الأهم — رموز العناصر وقواعد كتابتها.</p>
+    </div>
+
+    <div class="card">
+      <h3><span class="dot"></span> بنية الذرة ونماذجها</h3>
+      <p>تعدّدت محاولات اكتشاف بنية الذرة عبر مختلف العصور كما يلي:</p>
+      <ul class="tl">
+        <li>
+          <div class="era">في العصور القديمة</div>
+          <div class="who">الفيلسوف ديموقريطوس</div>
+          <div class="what">اعتقد الفلاسفة اليونانيون أن المادة تتكون من أجزاء صغيرة غير قابلة للتجزئة، أطلقوا عليها اسم «ذرات».</div>
+        </li>
+        <li>
+          <div class="era">في أوائل القرن التاسع عشر</div>
+          <div class="who">العالم دالتون</div>
+          <div class="what">وضع العالم دالتون أول نظرية علمية عن الذرة، أوضح فيها عدم قابليتها للانقسام.</div>
+        </li>
+        <li>
+          <div class="era">في أوائل القرن العشرين</div>
+          <div class="who">العالم رذرفورد</div>
+          <div class="what">وضع العالم رذرفورد أول نموذج للذرة على أساس تجريبي.</div>
+        </li>
+      </ul>
+      <div class="note">
+        <b>العالم أرنست رذرفورد:</b> عالم نيوزيلاندي، ولد عام ١٨٧١م، وحصل على جائزة نوبل في الكيمياء عام ١٩٠٨م، وتوفّي عام ١٩٣٧م. وقد كرّمت نيوزيلاندا العالم رذرفورد بوضع صورته على أكبر عملاتها، تقديرًا لجهوده في اكتشاف بنية الذرة.
+      </div>
+      <div class="note teal">
+        <b>معلومات وردت بكتاب تقييمات الوزارة:</b> من العلماء الذين ساهموا في اكتشاف بنية الذرة: العالم <b>جوزيف تومسون</b> مكتشف الإلكترون، والعالم <b>جيمس تشادويك</b> مكتشف النيوترون.
+      </div>
+    </div>
+
+    <div class="card">
+      <h3><span class="dot"></span> مكونات الذرة</h3>
+      <p>وقد توصل العلماء إلى أن: الذرة رغم صغرها المتناهي فهي معقّدة التركيب، حيث تتركب من <b>نواة مركزية</b> تدور حولها <b>الإلكترونات</b>.</p>
+    </div>
+
+    <div class="atomwrap">
+      <p class="atom-hint">اضغط على أي جزء في الذرة تشوف خصائصه</p>
+      <svg id="atomSvg" viewBox="0 0 340 300" role="img" aria-label="نموذج ذرة الكربون">
+        <defs>
+          <radialGradient id="nucG" cx="50%" cy="45%" r="60%">
+            <stop offset="0%" stop-color="#2c5f85"/><stop offset="100%" stop-color="#12354f"/>
+          </radialGradient>
+        </defs>
+        <circle cx="170" cy="150" r="118" fill="none" stroke="rgba(143,208,232,.35)" stroke-width="1.4" stroke-dasharray="4 6"/>
+        <circle cx="170" cy="150" r="78" fill="none" stroke="rgba(143,208,232,.5)" stroke-width="1.4" stroke-dasharray="4 6"/>
+        <text x="170" y="292" text-anchor="middle" font-size="10.5" fill="#8fb0c8" font-family="Cairo,sans-serif">مستويات الطاقة</text>
+
+        <g id="nucleus" class="hit" style="cursor:pointer">
+          <circle cx="170" cy="150" r="40" fill="url(#nucG)" stroke="rgba(227,163,60,.5)" stroke-width="1.5"/>
+          <g id="nucParts"></g>
+        </g>
+
+        <g id="orbit1"></g>
+        <g id="orbit2"></g>
+
+        <g font-family="Cairo,sans-serif" font-size="10" fill="#cfe3ef">
+          <text x="170" y="34" text-anchor="middle">نموذج لذرة الكربون</text>
+        </g>
+      </svg>
+      <div class="pchip-row">
+        <button class="pchip" data-part="p"><span class="sq" style="background:#e05a4a"></span>بروتون p</button>
+        <button class="pchip" data-part="n"><span class="sq" style="background:#3b7fb0"></span>نيوترون n</button>
+        <button class="pchip" data-part="e"><span class="sq" style="background:#8fd0e8"></span>إلكترون e⁻</button>
+      </div>
+      <div class="atom-info" id="atomInfo">جرب تضغط على بروتون أو نيوترون أو إلكترون، أو على النواة نفسها.</div>
+    </div>
+
+    <div class="card">
+      <p><b>١. النواة:</b> تشغل حيزًا صغيرًا جدًا في الذرة، وتحتوي على نوعين من الجسيمات هما:</p>
+      <p>• <b>بروتونات</b> موجبة الشحنة &nbsp;• <b>نيوترونات</b> متعادلة الشحنة</p>
+      <p><b>٢. الإلكترونات:</b> جسيمات متناهية الصغر، تدور حول النواة بسرعات فائقة في مستويات للطاقة، وهي جسيمات سالبة الشحنة.</p>
+      <div class="note">
+        <b>ملحوظة:</b> تعتبر النواة ضئيلة الحجم جدًا إذا ما قورنت بحجم الذرة؛ فإذا مثّلنا حجم الذرة بحجم ملعب كرة قدم، فإن حجم النواة يمثل حجم <b>رأس دبوس</b> في منتصف الملعب.
+      </div>
+      <div class="note teal">
+        <b>يعني إيه؟</b> أغلب الذرة فراغ. كل الكتلة تقريبًا محشورة في نقطة صغيرة في النص.
+      </div>
+    </div>
+
+    <div class="card">
+      <h3><span class="dot"></span> خصائص مكونات الذرة</h3>
+      <p>تُعدّ البروتونات والنيوترونات والإلكترونات <b>جسيمات دون ذرية</b>، وتُقدّر كتلتها بوحدة الكتلة الذرية <b>u</b>. والجدول التالي يوضح خصائصها:</p>
+      <div class="tw">
+        <table>
+          <colgroup><col style="width:34%"><col style="width:16%"><col style="width:24%"><col style="width:26%"></colgroup>
+          <thead><tr><th>الجسم</th><th>الرمز</th><th>الشحنة الكهربية النسبية</th><th>الكتلة</th></tr></thead>
+          <tbody>
+            <tr><td class="name">البروتون</td><td class="symcell">p</td><td>+1</td><td>1 u</td></tr>
+            <tr><td class="name">النيوترون</td><td class="symcell">n</td><td>0</td><td>1 u</td></tr>
+            <tr><td class="name">الإلكترون</td><td class="symcell">e<sup>−</sup></td><td>−1</td><td>1/1836 u</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="note">
+        <b>الشحنة:</b> البروتون موجب، والإلكترون سالب، والنيوترون متعادل. وشحنة البروتون تساوي شحنة الإلكترون في <b>المقدار</b> وتختلف في <b>النوع</b>.
+      </div>
+      <div class="note teal">
+        <b>علل:</b> توصف نواة الذرة بأنها موجبة الشحنة — <b>لاحتوائها على بروتونات موجبة الشحنة ونيوترونات متعادلة الشحنة.</b>
+      </div>
+      <div class="note">
+        <b>الكتلة:</b> كتلة البروتون = كتلة النيوترون، وكتلة الإلكترون صغيرة جدًا إذا ما قورنت بكتلة مكونات النواة؛ ولذلك <b>تُهمل كتلة الإلكترونات عند حساب كتلة الذرة</b>.
+      </div>
+      <div class="note teal">
+        <b>علل:</b> تتركز كتلة الذرة في النواة — <b>لصغر كتلة الإلكترونات إذا ما قورنت بكتلة كل من البروتونات والنيوترونات الموجودة داخل نواة الذرة.</b>
+      </div>
+    </div>
+
+    <div class="card" id="symbolsStart">
+      <h3><span class="dot"></span> الرموز الكيميائية للمناصر <span class="tag gold">أهم جزء</span></h3>
+      <p class="lead">اتفق العلماء على التعبير عن الذرة المفردة لكل عنصر برمز كيميائي خاص به.</p>
+      <div class="note">
+        <b>علل:</b> حتى يسهل التعبير عن كل عنصر، خاصةً في المعادلات الكيميائية.
+      </div>
+      <p>والرموز دي مش اعتباطية: ليها <b>٣ قواعد</b> بس. لو مسكتهم، تقدر تكتب رمز أي عنصر في الكتاب من غير حفظ أعمى.</p>
+    </div>
+
+    <div class="rules">
+      <div class="rule">
+        <div class="rh"><span class="num">١</span> الحرف الأول دائمًا Capital</div>
+        <p>لو العنصر رمزه حرف واحد، بنكتبه <b>كابيتال</b> — مش small. زي النيتروجين والكربون.</p>
+        <div class="pair">
+          <div class="form ok"><span class="g">N</span><span class="mk">✓ صح</span><span class="why">النيتروجين</span></div>
+          <div class="form no"><span class="g">n</span><span class="mk">✗ غلط</span><span class="why">حرف small مينفعش يبدأ الرمز</span></div>
+        </div>
+        <div class="pair">
+          <div class="form ok"><span class="g">K</span><span class="mk">✓ صح</span><span class="why">البوتاسيوم</span></div>
+          <div class="form no"><span class="g">k</span><span class="mk">✗ غلط</span><span class="why">نفس الحرف بس small</span></div>
+        </div>
+      </div>
+
+      <div class="rule">
+        <div class="rh"><span class="num">٢</span> لو الرمز حرفين: الأول Capital والتاني small</div>
+        <p>مستحيل يكونوا الاتنين كابيتال. الكابيتال في الأول بس، والتاني small دايمًا.</p>
+        <div class="pair">
+          <div class="form ok"><span class="g">Cr</span><span class="mk">✓ صح</span><span class="why">الكروم</span></div>
+          <div class="form no"><span class="g">CR</span><span class="mk">✗ غلط</span><span class="why">التاني لازم small</span></div>
+          <div class="form no"><span class="g">cr</span><span class="mk">✗ غلط</span><span class="why">الأول لازم Capital</span></div>
+        </div>
+        <div class="pair">
+          <div class="form ok"><span class="g">Cl</span><span class="mk">✓ صح</span><span class="why">الكلور</span></div>
+          <div class="form no"><span class="g">CL</span><span class="mk">✗ غلط</span><span class="why">زي CR بالظبط</span></div>
+        </div>
+      </div>
+
+      <div class="rule">
+        <div class="rh"><span class="num">٣</span> بعض الرموز جاية من الاسم اللاتيني</div>
+        <p>فيه عناصر اسمها الإنجليزي مختلف عن اسمها اللاتيني القديم، والرمز بياخد <b>الحرف (أو الحرفين) من اللاتيني</b> — عشان كده الصوديوم مش <span class="symcell">S</span>.</p>
+        <div class="pair">
+          <div class="form no"><span class="g">S</span><span class="mk">✗ مش الصوديوم</span><span class="why">S دي الكبريت</span></div>
+          <div class="form ok"><span class="g">Na</span><span class="mk">✓ الصوديوم</span><span class="why">من Natrium</span></div>
+        </div>
+        <div class="pair">
+          <div class="form no"><span class="g">P</span><span class="mk">✗ مش البوتاسيوم</span><span class="why">P دي الفسفور</span></div>
+          <div class="form ok"><span class="g">K</span><span class="mk">✓ البوتاسيوم</span><span class="why">من Kalium</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:12px">
+      <h3><span class="dot"></span> جدول رموز العناصر</h3>
+      <p>دوس على أي صف يوريك الرمز جاي من فين بالظبط.</p>
+      <div class="tw">
+        <table id="elemTable">
+          <colgroup><col style="width:24%"><col style="width:24%"><col style="width:30%"><col style="width:22%"></colgroup>
+          <thead><tr><th>العنصر</th><th>الإنجليزي</th><th>اللاتيني</th><th>الرمز</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <div class="note" id="elemWhy">من الجدولين: العناصر اللي اسمها الإنجليزي بيختلف عن اللاتيني رموزها من اللاتيني، واللي اسمها متفق رمزها أول حرف من اسمها.</div>
+    </div>
+
+    <div class="qbox" id="q2box"></div>
+    <div class="rowbtns"><button class="btn wide" data-go="s3">يلا نتدرب على الرموز ›</button></div>
+  </section>
+
+  <!-- ================= STAGE 3 : تدرّب ================= -->
+  <section class="screen" id="s3">
+    <div class="chead">
+      <span class="step">الخطوة ٣ من ٤</span>
+      <h2>تدرّب: الرموز لحد ما تثبت</h2>
+      <p>٤ تدريبات قصيرة. كل إجابة غلط بتقولك السبب في سطر واحد، مش «خطأ» وخلاص.</p>
+    </div>
+
+    <div class="tabs" id="drillTabs">
+      <button class="tab on" data-drill="a">اسم ← رمز <span class="cnt" id="cntA">٠/٨</span></button>
+      <button class="tab" data-drill="b">رمز ← اسم <span class="cnt" id="cntB">٠/٨</span></button>
+      <button class="tab" data-drill="c">اكتب الرمز <span class="cnt" id="cntC">٠/٨</span></button>
+      <button class="tab" data-drill="d">من اللاتيني <span class="cnt" id="cntD">٠/٤</span></button>
+    </div>
+
+    <div id="drillHost"></div>
+  </section>
+
+  <!-- ================= STAGE 4 : اختبر نفسك ================= -->
+  <section class="screen" id="s4">
+    <div class="chead">
+      <span class="step">الخطوة ٤ من ٤</span>
+      <h2>اختبر نفسك</h2>
+      <p>١٢ سؤال على الدرس كله. التصحيح فوري، وفي الآخر شهادة باسمك لو جبت ٨ أو أكتر.</p>
+    </div>
+    <div id="testHost"></div>
+    <div class="certwrap" id="certWrap"></div>
+    <div class="rowbtns" id="testBtns"></div>
+  </section>
+
+</main>
+
+<footer class="ftr">
+  <div>مؤمن · علوم أولى إعدادي — تركيب الذرة ورموز العناصر</div>
+  <div style="margin-top:4px"><b>Designed by Dr. Mohamed Hamdy</b></div>
+</footer>
+
+<nav class="bnav" aria-label="خطوات الدرس">
+  <div class="bnav-in">
+    <button class="nv on" data-go="s0">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg>
+      <span>البداية</span><i class="pip"></i>
+    </button>
+    <button class="nv" data-go="s1">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      <span>تعرّف</span><i class="pip"></i>
+    </button>
+    <button class="nv" data-go="s2">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><ellipse cx="12" cy="12" rx="9" ry="4"/><ellipse cx="12" cy="12" rx="9" ry="4" transform="rotate(60 12 12)"/></svg>
+      <span>افهم</span><i class="pip"></i>
+    </button>
+    <button class="nv" data-go="s3">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+      <span>تدرّب</span><i class="pip"></i>
+    </button>
+    <button class="nv" data-go="s4">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.4 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg>
+      <span>اختبر</span><i class="pip"></i>
+    </button>
+  </div>
+</nav>
+
+<script src="app.js"></script>
+</body>
+</html>
