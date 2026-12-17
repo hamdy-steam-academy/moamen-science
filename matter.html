@@ -1,0 +1,816 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>مؤمن · علوم — تصنيف المواد</title>
+<meta name="description" content="درس تفاعلي في علوم أولى إعدادي: تصنيف المواد — المخاليط المتجانسة وغير المتجانسة، طرق الفصل، العناصر والمركبات، الصيغة الجزيئية، والمركبات العضوية وغير العضوية. Designed by Dr. Mohamed Hamdy">
+<meta name="theme-color" content="#0d2a45">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%230d2a45'/%3E%3Ccircle cx='24' cy='26' r='7' fill='%23e3a33c'/%3E%3Ccircle cx='40' cy='26' r='7' fill='%23e3a33c' opacity='.6'/%3E%3Ccircle cx='32' cy='40' r='7' fill='%23e3a33c' opacity='.8'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="lesson.css">
+<style>
+  .tree{display:grid;gap:8px}
+  .tnode .tb ul{margin:6px 0 0;padding:0 17px 0 0}
+  .tnode .tb li{font-size:.85rem;line-height:1.8;color:var(--ink-2);margin-bottom:3px}
+  .sortrow{background:#fbf8f0;border:1.5px solid var(--line-2);border-radius:13px;padding:10px 11px;margin-bottom:8px}
+  .sortrow .nm{font-size:.92rem;font-weight:800;margin-bottom:8px}
+  .sortrow .nm small{font-weight:700;color:var(--muted);font-size:.74rem;margin-inline-start:5px}
+  .sortrow .why{font-size:.8rem;color:var(--ink-2);line-height:1.7;margin-top:8px;display:none}
+  .sortrow.done .why{display:block}
+  .sortrow.ok{background:var(--good-soft);border-color:#9fd4b6}
+  .sortrow.no{background:var(--bad-soft);border-color:#e7b3ad}
+  .mol{display:flex;align-items:center;justify-content:center;gap:4px;height:56px;margin:6px 0 2px}
+  .mol i{display:block;border-radius:50%;box-shadow:inset 0 -3px 6px rgba(0,0,0,.18)}
+  .mol .big{width:26px;height:26px}
+  .mol .mid{width:21px;height:21px}
+  .mol .sml{width:14px;height:14px}
+  .molgrid{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:9px}
+  .molcard{background:var(--card);border:1px solid var(--line);border-radius:13px;padding:8px 8px 9px;text-align:center;box-shadow:var(--sh)}
+  .molcard b{display:block;font-family:var(--ff-sym);font-size:1.05rem;color:var(--navy);direction:ltr}
+  .molcard small{display:block;font-size:.72rem;color:var(--muted);font-weight:700;line-height:1.6;margin-top:2px}
+  .formula{background:linear-gradient(160deg,#0e2b46,#123a5c);border-radius:var(--r);padding:16px 14px;
+    color:#eaf2f8;text-align:center;margin:0 0 12px;box-shadow:var(--sh)}
+  .formula .fx{font-family:var(--ff-sym);font-size:2.2rem;font-weight:700;letter-spacing:2px;direction:ltr;color:#fff}
+  .formula .fx sub{font-size:1rem;color:var(--gold-2)}
+  .formula .row{display:flex;justify-content:center;gap:14px;margin-top:10px;flex-wrap:wrap}
+  .formula .row span{font-size:.78rem;font-weight:800;background:rgba(255,255,255,.1);border-radius:99px;padding:4px 11px}
+  .sep{background:#fbf8f0;border:1.5px solid var(--line-2);border-radius:13px;padding:11px 12px}
+  .sep .mix{font-size:1rem;font-weight:800;color:var(--navy);margin-bottom:9px}
+  .sep .opts2{display:flex;flex-wrap:wrap;gap:6px}
+  .sep .opts2 button{border:1.5px solid var(--line-2);background:var(--card);border-radius:10px;padding:7px 11px;
+    font-size:.8rem;font-weight:800;color:var(--ink-2)}
+  .sep .opts2 button.ok{background:var(--good-soft);border-color:#8fceac;color:#0f5637}
+  .sep .opts2 button.no{background:var(--bad-soft);border-color:#e2a9a3;color:#7d1f19}
+  .sep .fbx{font-size:.84rem;color:var(--ink-2);line-height:1.75;margin-top:9px;display:none}
+  .sep .fbx.on{display:block}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 40 40" fill="none">
+          <rect x="1" y="1" width="38" height="38" rx="11" fill="#0d2a45" stroke="rgba(227,163,60,.45)"/>
+          <circle cx="15" cy="16" r="5" fill="#e3a33c"/>
+          <circle cx="26" cy="16" r="5" fill="#e3a33c" opacity=".6"/>
+          <circle cx="20.5" cy="26" r="5" fill="#e3a33c" opacity=".8"/>
+        </svg>
+      </span>
+      <span class="brand-txt">
+        <b>مؤمن · علوم</b>
+        <small>أولى إعدادي · تصنيف المواد</small>
+      </span>
+    </a>
+    <span class="top-sp"></span>
+    <a class="icon-btn" href="index.html" aria-label="كل الدروس">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+        <path d="M4 6h16M4 12h16M4 18h16"/>
+      </svg>
+    </a>
+  </div>
+</header>
+
+<nav class="lsw" aria-label="دروس الوحدة">
+  <a href="atom.html"><span class="n">١</span> تركيب الذرة</a>
+  <a href="periodic-table.html"><span class="n">٢</span> الجدول الدوري</a>
+  <a href="matter.html" class="on"><span class="n">٣</span> تصنيف المواد</a>
+</nav>
+
+<main>
+
+  <section class="hero">
+    <div class="hero-in">
+      <span class="kicker">الوحدة الأولى · الدرس الثالث</span>
+      <h1>تصنيف <em style="font-style:normal;color:var(--gold-2)">المواد</em></h1>
+      <p class="sub">كل حاجة حواليك مادة — بس مش كل المواد من نفس النوع. هنتعلم نصنّف، ونعرف نفصل كل حاجة عن بعضها.</p>
+      <span class="credit">Designed by Dr. Mohamed Hamdy</span>
+    </div>
+  </section>
+
+  <!-- ============ ١ الشجرة ============ -->
+  <section class="sec" id="s1">
+    <div class="sec-h"><span class="num">١</span><div><h2>الخريطة الكبيرة</h2><p>دوس على أي فرع يفتحلك</p></div></div>
+
+    <div class="card">
+      <p class="lead">المواد كلها بتتقسم قسمين كبار: <span class="hl">مخاليط</span> و<span class="hl">مواد نقية</span>. والفرق بينهم في سؤال واحد: هل أقدر أفصل مكوناتها بطريقة فيزيائية زي الترشيح أو التبخير؟</p>
+    </div>
+
+    <div class="tree" id="tree">
+      <div class="tnode on">
+        <div class="th"><span class="dot"></span> مخاليط <span class="plus">−</span></div>
+        <div class="tb">
+          مادة مكوّنة من <b>مادتين أو أكثر غير متحدة كيميائيًا</b>، ويمكن فصل مكوناتها بالطرق <b>الفيزيائية</b>.
+          <ul>
+            <li><b>متجانسة:</b> مكوّناتها مش مميزة بالعين — زي محلول ملح الطعام في الماء.</li>
+            <li><b>غير متجانسة:</b> مكوّناتها مميزة بالعين — زي مخلوط الرمل في الماء.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="tnode">
+        <div class="th"><span class="dot" style="background:var(--teal)"></span> مواد نقية <span class="plus">+</span></div>
+        <div class="tb">
+          مواد <b>لا يمكن فصل مكوناتها بالطرق الفيزيائية</b>.
+          <ul>
+            <li><b>عناصر:</b> أبسط صورة نقية للمادة — زي الأكسجين والزئبق.</li>
+            <li><b>مركبات:</b> اتحاد كيميائي لعنصرين أو أكثر — زي الماء وأكسيد الزنك.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="note">
+      <b>ملحوظة مهمة:</b> كل المخاليط المتجانسة بنسميها كمان <b>محاليل</b>.
+    </div>
+  </section>
+
+  <!-- ============ ٢ المخاليط ============ -->
+  <section class="sec" id="s2">
+    <div class="sec-h"><span class="num">٢</span><div><h2>المخاليط: متجانس وغير متجانس</h2><p>الفرق بالعين بس</p></div></div>
+
+    <div class="card">
+      <h3><span class="dot" style="background:var(--c-m)"></span> مخلوط متجانس (محلول)</h3>
+      <p><b>مينفعش</b> تميّز مكوناته بالعين المجردة — بيبان كأنه مادة واحدة.</p>
+      <p>مثال: ملح + ماء. الملح اختفى في الماء، ومش شايف حاجة غير مية صافية.</p>
+    </div>
+
+    <div class="card">
+      <h3><span class="dot" style="background:var(--c-ml)"></span> مخلوط غير متجانس</h3>
+      <p><b>تقدر</b> تميّز مكوناته بالعين المجردة — كل مكوّن باين لوحده.</p>
+      <p>مثال: رمل + ماء، أو زيت + ماء. بتبصّ وتشوف حبيبات الرمل أو طبقة الزيت.</p>
+    </div>
+
+    <div class="card">
+      <h3><span class="dot"></span> سؤال وجواب من الكتاب</h3>
+      <p><b>س:</b> مخلوط الماء والزيت — متجانس ولا غير متجانس؟ مع التفسير.</p>
+      <p><b>ج:</b> <b>غير متجانس</b>، لأن مكوناته يمكن تمييزها بالعين المجردة.</p>
+      <div class="note teal">
+        <b>س:</b> أوجد وجه تشابه ووجه اختلاف بين المخلوط المتجانس والمخلوط غير المتجانس.<br>
+        <b>التشابه:</b> كلاهما يمكن فصل مكوناته بالطرق الفيزيائية.<br>
+        <b>الاختلاف:</b> المتجانس لا يمكن تمييز مكوناته بالعين، وغير المتجانس يمكن تمييزها بالعين.
+      </div>
+    </div>
+
+    <div class="card">
+      <h3><span class="dot"></span> صنّف بنفسك</h3>
+      <p class="small" style="margin-bottom:10px">دوس على التصنيف الصح لكل مادة. لو غلط، هيطلعلك السبب.</p>
+      <div id="sorter"></div>
+    </div>
+  </section>
+
+  <!-- ============ ٣ الفصل ============ -->
+  <section class="sec" id="s3">
+    <div class="sec-h"><span class="num">٣</span><div><h2>طرق فصل المخاليط</h2><p>٣ طرق فيزيائية</p></div></div>
+
+    <div class="card">
+      <h3><span class="dot"></span> ١) التبخير والتقطير</h3>
+      <p>بتُستخدم لفصل مكونات <b>مخلوط متجانس</b> مكوّن من <b>سائل ومادة صلبة ذائبة فيه</b>.</p>
+      <p>مثال: فصل الملح عن الماء. بتسخّن، الماء يتبخّر والملح يفضل.</p>
+    </div>
+
+    <div class="card">
+      <h3><span class="dot"></span> ٢) الترشيح</h3>
+      <p>بتُستخدم لفصل مكونات <b>مخلوط غير متجانس</b> مكوّن من <b>سائل ومادة صلبة غير ذائبة فيه</b>.</p>
+      <p>مثال: فصل الرمل عن الماء. بتمرر المخلوط على ورقة ترشيح، الرمل يتحجز والماء يعدّي.</p>
+    </div>
+
+    <div class="card">
+      <h3><span class="dot"></span> ٣) الفصل المغناطيسي</h3>
+      <p>بتُستخدم لفصل مكونات <b>مخلوط غير متجانس</b> مكوّن من <b>مادة صلبة تنجذب للمغناطيس</b> ومادة صلبة تانية لا تنجذب إليه.</p>
+      <p>مثال: فصل برادة الحديد عن الرمل. المغناطيس يشفط الحديد ويسيب الرمل.</p>
+    </div>
+
+    <div class="card">
+      <h3><span class="dot"></span> اختار الطريقة الصح</h3>
+      <div class="sep" id="sep">
+        <div class="mix" id="sepMix"></div>
+        <div class="opts2" id="sepOpts"></div>
+        <div class="fbx" id="sepFb"></div>
+        <div class="qfoot"><button class="btn sm" id="sepNext" disabled>اللي بعده ›</button></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ٤ المواد النقية ============ -->
+  <section class="sec" id="s4">
+    <div class="sec-h"><span class="num">٤</span><div><h2>المواد النقية</h2><p>عناصر ومركبات</p></div></div>
+
+    <div class="card">
+      <h3><span class="dot" style="background:var(--teal)"></span> العنصر</h3>
+      <p><b>أبسط صورة نقية لمادة، لا يمكن تحليلها</b> — سواء بالطرق الفيزيائية أو الكيميائية.</p>
+      <p>أمثلة: الأكسجين <span class="symcell">O</span> · الزئبق <span class="symcell">Hg</span> · الحديد <span class="symcell">Fe</span>.</p>
+    </div>
+
+    <div class="card">
+      <h3><span class="dot" style="background:var(--teal)"></span> المركب</h3>
+      <p>مادة نقية بتتكوّن نتيجة <b>الاتحاد الكيميائي لعنصرين أو أكثر بنسب كتلية ثابتة</b>، ويمكن تحليلها بطرق كيميائية.</p>
+      <p>أمثلة: الماء <span class="symcell">H₂O</span> · أكسيد الزنك <span class="symcell">ZnO</span>.</p>
+    </div>
+
+    <div class="card">
+      <h3><span class="dot"></span> طرق فصل المركبات</h3>
+      <p><b>١) التحلل الكهربائي:</b> عند التحليل الكهربي للماء ينتج غاز <b>الهيدروجين</b> عند القطب السالب، وغاز <b>الأكسجين</b> عند القطب الموجب.</p>
+      <p><b>٢) التحلل الحراري:</b> بالتسخين، أكسيد الزئبق الأحمر يتحلل إلى <b>زئبق + أكسجين</b>.</p>
+      <div class="note">
+        <b>علل:</b> يستخدم الهيدروجين على أنه عنصر — لأنه لا يمكن تحليله إلى ما هو أبسط منه بالطرق الفيزيائية أو الكيميائية.<br><br>
+        <b>علل:</b> تصنّف الماء على أنه مركب — لأنه يتكون من اتحاد كيميائي بين عنصري الهيدروجين والأكسجين بنسبة كتلية ثابتة.
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ٥ الجزيئات ============ -->
+  <section class="sec" id="s5">
+    <div class="sec-h"><span class="num">٥</span><div><h2>جزيئات العناصر والمركبات</h2><p>والصيغة الجزيئية</p></div></div>
+
+    <div class="card">
+      <h3><span class="dot"></span> جزيء العنصر</h3>
+      <p>بيتكوّن من <b>نوع واحد من الذرات</b>. وممكن يكون:</p>
+      <p><b>أحادي الذرة</b> — ذرة واحدة: زي الكربون <span class="symcell">C</span> والزئبق <span class="symcell">Hg</span>.</p>
+      <p><b>ثنائي الذرة</b> — ذرتين: زي الهيدروجين <span class="symcell">H₂</span> والأكسجين <span class="symcell">O₂</span>.</p>
+    </div>
+
+    <div class="card">
+      <h3><span class="dot"></span> جزيء المركب</h3>
+      <p>بيتكوّن من <b>ذرات مختلفة</b> (ذرتين أو أكثر) لعناصر مختلفة — زي الماء <span class="symcell">H₂O</span> وثاني أكسيد الكربون <span class="symcell">CO₂</span>.</p>
+      <div class="molgrid">
+        <div class="molcard">
+          <b>O₂</b>
+          <div class="mol"><i class="big" style="background:#d64545"></i><i class="big" style="background:#d64545"></i></div>
+          <small>جزيء عنصر · ثنائي الذرة</small>
+        </div>
+        <div class="molcard">
+          <b>H₂</b>
+          <div class="mol"><i class="mid" style="background:#dfe4ea;border:1px solid #c3ccd6"></i><i class="mid" style="background:#dfe4ea;border:1px solid #c3ccd6"></i></div>
+          <small>جزيء عنصر · ثنائي الذرة</small>
+        </div>
+        <div class="molcard">
+          <b>H₂O</b>
+          <div class="mol"><i class="sml" style="background:#dfe4ea;border:1px solid #c3ccd6"></i><i class="big" style="background:#d64545"></i><i class="sml" style="background:#dfe4ea;border:1px solid #c3ccd6"></i></div>
+          <small>جزيء مركب · ذرتين هيدروجين + أكسجين</small>
+        </div>
+        <div class="molcard">
+          <b>CO₂</b>
+          <div class="mol"><i class="big" style="background:#d64545"></i><i class="big" style="background:#2f3640"></i><i class="big" style="background:#d64545"></i></div>
+          <small>جزيء مركب · كربون + ذرتي أكسجين</small>
+        </div>
+      </div>
+    </div>
+
+    <div class="formula">
+      <div class="fx">HNO<sub>3</sub></div>
+      <div class="row">
+        <span>١ هيدروجين</span>
+        <span>١ نيتروجين</span>
+        <span>٣ أكسجين</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3><span class="dot"></span> الصيغة الجزيئية</h3>
+      <p><b>صيغة رمزية</b> بتعبّر عن <b>نوع وعدد ذرات العناصر</b> المكوّنة للجزيء.</p>
+      <p>يعني في <span class="symcell">HNO₃</span>: الحرف بيقولك نوع العنصر، والرقم اللي تحته بيقولك عدد ذراته.</p>
+    </div>
+
+    <div class="card">
+      <h3><span class="dot"></span> أنواع المركبات: عضوية وغير عضوية</h3>
+      <p><b>مركبات عضوية:</b> تحتوي على <b>كربون مرتبط بذرات هيدروجين</b> — زي الميثان <span class="symcell">CH₄</span>.</p>
+      <p><b>مركبات غير عضوية:</b> لا تحتوي على الكربون، أو تحتوي على كربون <b>بدون هيدروجين</b> — زي ثاني أكسيد الكربون <span class="symcell">CO₂</span> وحمض النيتريك <span class="symcell">HNO₃</span>.</p>
+      <div class="note">
+        <b>علل:</b> تسمى المركبات العضوية باسم مركبات الكربون — لأن عنصر الكربون يدخل في تركيبها بشكل أساسي.<br><br>
+        <b>وخد بالك:</b> ليس كل مركبات الكربون عضوية — زي <span class="symcell">CO₂</span>.
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ٦ اختبر ============ -->
+  <section class="sec" id="s6">
+    <div class="sec-h"><span class="num">٦</span><div><h2>اختبر نفسك</h2><p>كل إجابة غلط بيطلعلك السبب تحتها</p></div></div>
+    <div id="quizHost"></div>
+    <div class="rowbtns">
+      <a class="btn ghost" href="periodic-table.html">ارجع للدرس التاني: الجدول الدوري ›</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="ftr">
+  <b>Designed by Dr. Mohamed Hamdy</b><br>
+  علوم · الصف الأول الإعدادي · الوحدة الأولى<br>
+  <a href="atom.html">الدرس ١: تركيب الذرة</a> · <a href="periodic-table.html">الدرس ٢: الجدول الدوري</a>
+</footer>
+
+<script src="lesson.js"></script>
+<script>
+(function () {
+  var ar = LSN.ar, el = LSN.el;
+
+  /* ---------- tree ---------- */
+  document.getElementById('tree').addEventListener('click', function (ev) {
+    var n = ev.target.closest('.tnode');
+    if (!n) return;
+    n.classList.toggle('on');
+    n.querySelector('.plus').textContent = n.classList.contains('on') ? '−' : '+';
+  });
+
+  /* ---------- sorter ---------- */
+  var ITEMS = [
+    { n: 'ماء + ملح', s: 'ملح الطعام اختفى في الماء ومش باين بالعين.', c: 'hom' },
+    { n: 'ماء + رمل', s: 'حبيبات الرمل باينة في الماء بالعين.', c: 'het' },
+    { n: 'ماء + زيت', s: 'طبقة الزيت منفصلة وباينة فوق المية.', c: 'het' },
+    { n: 'ماء + سكر', s: 'السكر داب في الماء واختفى — محلول.', c: 'hom' },
+    { n: 'أكسجين O₂', s: 'نوع واحد من الذرات بس — أبسط صورة نقية.', c: 'ele' },
+    { n: 'حديد Fe', s: 'عنصر — مش مركب من حاجة تانية.', c: 'ele' },
+    { n: 'ماء H₂O', s: 'اتحاد كيميائي بين هيدروجين وأكسجين — مركب.', c: 'cmp' },
+    { n: 'ملح الطعام NaCl', s: 'مركب نقي — صوديوم + كلور بنسبة ثابتة، مش مخلوط.', c: 'cmp' },
+    { n: 'أكسيد الزنك ZnO', s: 'اتحاد كيميائي بين زنك وأكسجين — مركب.', c: 'cmp' },
+    { n: 'جرافيت C', s: 'كربون بس — عنصر.', c: 'ele' }
+  ];
+  var BUCKETS = [
+    { k: 'hom', t: 'مخلوط متجانس' },
+    { k: 'het', t: 'مخلوط غير متجانس' },
+    { k: 'ele', t: 'عنصر' },
+    { k: 'cmp', t: 'مركب' }
+  ];
+  var host = document.getElementById('sorter');
+  var right = 0, done = 0;
+
+  ITEMS.forEach(function (it, idx) {
+    var row = el('div', 'sortrow');
+    var nm = el('div', 'nm', it.n);
+    row.appendChild(nm);
+    var pick = el('div', 'sortpick');
+    var why = el('div', 'why');
+    BUCKETS.forEach(function (b) {
+      var btn = el('button', null, b.t);
+      btn.type = 'button';
+      btn.addEventListener('click', function () {
+        if (row.classList.contains('done')) return;
+        var ok = (b.k === it.c);
+        row.classList.add('done', ok ? 'ok' : 'no');
+        btn.classList.add(ok ? 'ok' : 'no');
+        Array.prototype.forEach.call(pick.children, function (x) { x.disabled = true; });
+        if (ok) {
+          right++;
+          why.innerHTML = '<b>صح.</b> ' + it.s;
+        } else {
+          var t = '';
+          BUCKETS.forEach(function (x) { if (x.k === it.c) t = x.t; });
+          why.innerHTML = '<b>الصح: ' + t + '.</b> ' + it.s;
+        }
+        done++;
+        if (done === ITEMS.length) {
+          var r = el('div', 'note teal', '<b>خلصت التصنيف:</b> ' + ar(right) + ' من ' + ar(ITEMS.length) + ' صح. اضغط على «جرّب تاني» لو عايز تعيد.');
+          host.appendChild(r);
+        }
+      });
+      pick.appendChild(btn);
+    });
+    row.appendChild(pick);
+    row.appendChild(why);
+    host.appendChild(row);
+  });
+
+  /* ---------- separation matcher ---------- */
+  var SEP = [
+    { m: 'ماء + ملح', a: 'تبخير وتقطير', why: 'مخلوط متجانس: سائل + مادة صلبة ذائبة فيه. التسخين يبخّر الماء ويسيب الملح.' },
+    { m: 'ماء + رمل', a: 'ترشيح', why: 'مخلوط غير متجانس: سائل + مادة صلبة غير ذائبة. ورقة الترشيح بتحتجز الرمل.' },
+    { m: 'برادة حديد + رمل', a: 'فصل مغناطيسي', why: 'مادة صلبة تنجذب للمغناطيس (الحديد) وأخرى لا تنجذب (الرمل).' },
+    { m: 'أكسيد الزئبق الأحمر (بالتسخين)', a: 'تحلل حراري', why: 'ده مركب بيتحلل بالحرارة إلى زئبق + أكسجين.' },
+    { m: 'الماء (بالتحليل الكهربي)', a: 'تحلل كهربائي', why: 'هيدروجين عند القطب السالب وأكسجين عند القطب الموجب.' }
+  ];
+  var METHODS = ['تبخير وتقطير', 'ترشيح', 'فصل مغناطيسي', 'تحلل حراري', 'تحلل كهربائي'];
+  var si = 0;
+  var mixEl = document.getElementById('sepMix'),
+      optEl = document.getElementById('sepOpts'),
+      fbEl = document.getElementById('sepFb'),
+      nextBtn = document.getElementById('sepNext');
+
+  function sepRender() {
+    var s = SEP[si];
+    mixEl.textContent = 'المخلوط: ' + s.m;
+    fbEl.className = 'fbx';
+    fbEl.textContent = '';
+    nextBtn.disabled = true;
+    nextBtn.textContent = (si === SEP.length - 1) ? 'خلصنا' : 'اللي بعده ›';
+    optEl.innerHTML = '';
+    METHODS.forEach(function (m) {
+      var b = el('button', null, m);
+      b.type = 'button';
+      b.addEventListener('click', function () {
+        Array.prototype.forEach.call(optEl.children, function (x) { x.disabled = true; });
+        if (m === s.a) {
+          b.classList.add('ok');
+          fbEl.innerHTML = '<b>صح.</b> ' + s.why;
+        } else {
+          b.classList.add('no');
+          Array.prototype.forEach.call(optEl.children, function (x) { if (x.textContent === s.a) x.classList.add('ok'); });
+          fbEl.innerHTML = '<b>الصح: ' + s.a + '.</b> ' + s.why;
+        }
+        fbEl.classList.add('on');
+        nextBtn.disabled = false;
+      });
+      optEl.appendChild(b);
+    });
+  }
+  nextBtn.addEventListener('click', function () {
+    si++;
+    if (si >= SEP.length) {
+      si = 0;
+      mixEl.textContent = 'خلصت الخمسة ✅ — بنرجع من الأول.';
+      optEl.innerHTML = '';
+      fbEl.className = 'fbx';
+      nextBtn.disabled = true;
+      setTimeout(sepRender, 1400);
+      return;
+    }
+    sepRender();
+  });
+  sepRender();
+
+  /* ---------- quiz ---------- */
+  var QS = [
+ {
+  "q": "إيه هو المخلوط؟",
+  "opts": [
+   {
+    "t": "مادة من مادتين أو أكثر غير متحدة كيميائيًا، ويمكن فصل مكوناتها بالطرق الفيزيائية",
+    "ok": true,
+    "why": "صح. ده تعريف الكتاب بالحرف."
+   },
+   {
+    "t": "مادة نقية مكونة من عنصر واحد",
+    "ok": false,
+    "why": "ده تعريف العنصر، وهو مادة نقية مش مخلوط."
+   },
+   {
+    "t": "اتحاد كيميائي بين عنصرين بنسب ثابتة",
+    "ok": false,
+    "why": "ده تعريف المركب. المخلوط مكوناته غير متحدة كيميائيًا."
+   },
+   {
+    "t": "أي مادة سائلة",
+    "ok": false,
+    "why": "الحالة الفيزيائية ملهاش علاقة؛ فيه مخاليط صلبة وغازية كمان."
+   }
+  ]
+ },
+ {
+  "q": "ماء + ملح طعام. ده إيه؟",
+  "opts": [
+   {
+    "t": "مخلوط متجانس (محلول)",
+    "ok": true,
+    "why": "صح. الملح داب واختفى، ومكوناته مش مميزة بالعين."
+   },
+   {
+    "t": "مخلوط غير متجانس",
+    "ok": false,
+    "why": "غير المتجانس بتكون مكوناته باينة بالعين — زي الرمل في الماء."
+   },
+   {
+    "t": "مركب",
+    "ok": false,
+    "why": "الملح والماء لسه كل واحد لوحده، مفيش اتحاد كيميائي بينهم."
+   },
+   {
+    "t": "عنصر",
+    "ok": false,
+    "why": "العنصر مادة نقية من نوع واحد من الذرات، والمخلوط ده فيه أكتر من مادة."
+   }
+  ]
+ },
+ {
+  "q": "ماء + رمل. ده إيه؟",
+  "opts": [
+   {
+    "t": "مخلوط غير متجانس",
+    "ok": true,
+    "why": "صح. حبيبات الرمل باينة بالعين، فالمكونات مميزة."
+   },
+   {
+    "t": "مخلوط متجانس",
+    "ok": false,
+    "why": "المتجانس مكوناته مش باينة بالعين، والرمل باين جدًا."
+   },
+   {
+    "t": "مركب",
+    "ok": false,
+    "why": "الرمل والماء غير متحدين كيميائيًا."
+   },
+   {
+    "t": "محلول",
+    "ok": false,
+    "why": "كلمة «محلول» بتطلق على المخاليط المتجانسة بس."
+   }
+  ]
+ },
+ {
+  "q": "كل المخاليط المتجانسة بتسمى إيه؟",
+  "opts": [
+   {
+    "t": "محاليل",
+    "ok": true,
+    "why": "صح. ملحوظة الكتاب: تعرف كل المخاليط المتجانسة باسم المحاليل."
+   },
+   {
+    "t": "مركبات",
+    "ok": false,
+    "why": "المركبات مواد نقية، والمخلوط المتجانس لسه مخلوط."
+   },
+   {
+    "t": "عناصر",
+    "ok": false,
+    "why": "العناصر مواد نقية مش مخاليط."
+   },
+   {
+    "t": "أشباه فلزات",
+    "ok": false,
+    "why": "دي تسمية لنوع من العناصر في الجدول الدوري."
+   }
+  ]
+ },
+ {
+  "q": "إزاي نفصل الملح عن الماء؟",
+  "opts": [
+   {
+    "t": "بالتبخير والتقطير",
+    "ok": true,
+    "why": "صح. مخلوط متجانس: سائل + مادة صلبة ذائبة فيه — التسخين يبخّر الماء ويسيب الملح."
+   },
+   {
+    "t": "بالترشيح",
+    "ok": false,
+    "why": "الترشيح للرمل اللي مش ذايب. الملح ذايب فبيعدّي مع الماء."
+   },
+   {
+    "t": "بالفصل المغناطيسي",
+    "ok": false,
+    "why": "الملح مش بينجذب للمغناطيس."
+   },
+   {
+    "t": "بالتحلل الكهربائي",
+    "ok": false,
+    "why": "التحلل الكهربائي بيُستخدم لفصل المركبات، مش لفصل مخلوط."
+   }
+  ]
+ },
+ {
+  "q": "إزاي نفصل الرمل عن الماء؟",
+  "opts": [
+   {
+    "t": "بالترشيح",
+    "ok": true,
+    "why": "صح. مخلوط غير متجانس: سائل + مادة صلبة غير ذائبة — ورقة الترشيح بتحتجز الرمل."
+   },
+   {
+    "t": "بالتبخير",
+    "ok": false,
+    "why": "التبخير بيشيل الماء ويسيب الرمل معاه، مش بيفصلهم عن بعض."
+   },
+   {
+    "t": "بالفصل المغناطيسي",
+    "ok": false,
+    "why": "الرمل مش بينجذب للمغناطيس."
+   },
+   {
+    "t": "بالتحلل الحراري",
+    "ok": false,
+    "why": "ده لفصل مركب بالحرارة، زي أكسيد الزئبق."
+   }
+  ]
+ },
+ {
+  "q": "إزاي نفصل برادة الحديد عن الرمل؟",
+  "opts": [
+   {
+    "t": "بالفصل المغناطيسي",
+    "ok": true,
+    "why": "صح. الحديد بينجذب للمغناطيس والرمل لأ."
+   },
+   {
+    "t": "بالترشيح",
+    "ok": false,
+    "why": "الاتنين مواد صلبة، ومفيش سائل هنا يعدّي من ورقة الترشيح."
+   },
+   {
+    "t": "بالتبخير",
+    "ok": false,
+    "why": "مفيش سائل أصلًا يتبخر."
+   },
+   {
+    "t": "بالتحلل الكهربائي",
+    "ok": false,
+    "why": "ده لفصل مركب، والحديد والرمل مش مركب واحد."
+   }
+  ]
+ },
+ {
+  "q": "العنصر هو…",
+  "opts": [
+   {
+    "t": "أبسط صورة نقية لمادة لا يمكن تحليلها بالطرق الفيزيائية أو الكيميائية",
+    "ok": true,
+    "why": "صح. عشان كده بنقول على الهيدروجين عنصر."
+   },
+   {
+    "t": "مادة نقية مكونة من عنصرين متحدين",
+    "ok": false,
+    "why": "ده المركب مش العنصر."
+   },
+   {
+    "t": "مادة يمكن فصل مكوناتها بالترشيح",
+    "ok": false,
+    "why": "ده وصف مخلوط غير متجانس."
+   },
+   {
+    "t": "أي مادة نقية",
+    "ok": false,
+    "why": "المواد النقية نوعان: عناصر ومركبات."
+   }
+  ]
+ },
+ {
+  "q": "المركب هو…",
+  "opts": [
+   {
+    "t": "مادة نقية تتكون من اتحاد كيميائي لعنصرين أو أكثر بنسب كتلية ثابتة",
+    "ok": true,
+    "why": "صح. ويمكن تحليله بطرق كيميائية."
+   },
+   {
+    "t": "مادة من مادتين غير متحدتين كيميائيًا",
+    "ok": false,
+    "why": "ده المخلوط، ومكوناته غير متحدة."
+   },
+   {
+    "t": "عنصر واحد بس",
+    "ok": false,
+    "why": "العنصر نوع واحد من الذرات، والمركب أكتر من عنصر."
+   },
+   {
+    "t": "أي مادة سائلة",
+    "ok": false,
+    "why": "الحالة الفيزيائية مالهاش علاقة بالتصنيف."
+   }
+  ]
+ },
+ {
+  "q": "الماء H₂O — عنصر ولا مركب؟ وليه؟",
+  "opts": [
+   {
+    "t": "مركب، لأنه اتحاد كيميائي بين الهيدروجين والأكسجين بنسبة كتلية ثابتة",
+    "ok": true,
+    "why": "صح. وده اللي بيخليك تقدر تحلله كهربيًا لهيدروجين وأكسجين."
+   },
+   {
+    "t": "عنصر، لأنه سائل",
+    "ok": false,
+    "why": "الحالة الفيزيائية مش دليل. الماء بيتكون من عنصرين مختلفين."
+   },
+   {
+    "t": "مخلوط، لأننا نقدر نفصل مكوناته",
+    "ok": false,
+    "why": "الماء مينفعش ننفصل مكوناته بالطرق الفيزيائية؛ محتاج تفاعل كيميائي."
+   },
+   {
+    "t": "عنصر، لأن رمزه حرفين",
+    "ok": false,
+    "why": "الرمز H₂O فيه أكتر من عنصر، وده مش علامة إنه عنصر."
+   }
+  ]
+ },
+ {
+  "q": "الصيغة الجزيئية بتعبّر عن إيه؟",
+  "opts": [
+   {
+    "t": "نوع وعدد ذرات العناصر المكونة للجزيء",
+    "ok": true,
+    "why": "صح. الحرف بيدي النوع، والرقم اللي تحته بيدي العدد."
+   },
+   {
+    "t": "كتلة الجزيء بالجرام",
+    "ok": false,
+    "why": "الكتلة بتتحسب بعدين، مش من الصيغة الجزيئية."
+   },
+   {
+    "t": "حالة المادة",
+    "ok": false,
+    "why": "الحالة الفيزيائية مش مكتوبة في الصيغة."
+   },
+   {
+    "t": "عدد الإلكترونات في الذرة",
+    "ok": false,
+    "why": "ده بيتعرف من التوزيع الإلكتروني."
+   }
+  ]
+ },
+ {
+  "q": "في HNO₃ — كام ذرة أكسجين؟",
+  "opts": [
+   {
+    "t": "٣",
+    "ok": true,
+    "why": "صح. الرقم ٣ اللي تحت O بيقولك فيه ٣ ذرات أكسجين."
+   },
+   {
+    "t": "١",
+    "ok": false,
+    "why": "١ دي ذرة الهيدروجين (H) وواحدة كمان نيتروجين (N)."
+   },
+   {
+    "t": "٢",
+    "ok": false,
+    "why": "مفيش رقم ٢ في الصيغة دي."
+   },
+   {
+    "t": "٤",
+    "ok": false,
+    "why": "٤ هو مجموع ذرات النيتروجين والأكسجين مع بعض، مش عدد الأكسجين."
+   }
+  ]
+ },
+ {
+  "q": "الميثان CH₄ — عضوي ولا غير عضوي؟",
+  "opts": [
+   {
+    "t": "عضوي، لأنه كربون مرتبط بذرات هيدروجين",
+    "ok": true,
+    "why": "صح. وده الشرط الأساسي للمركب العضوي."
+   },
+   {
+    "t": "غير عضوي، لأن فيه كربون",
+    "ok": false,
+    "why": "وجود الكربون لوحده مش كفاية؛ لازم يكون مرتبط بهيدروجين."
+   },
+   {
+    "t": "غير عضوي، لأنه غاز",
+    "ok": false,
+    "why": "الحالة الفيزيائية مالهاش علاقة بالتصنيف لعضوي أو غير عضوي."
+   },
+   {
+    "t": "مخلوط",
+    "ok": false,
+    "why": "CH₄ صيغة جزيئية لمركب، مش مخلوط."
+   }
+  ]
+ },
+ {
+  "q": "ثاني أكسيد الكربون CO₂ — ليه مش مركب عضوي؟",
+  "opts": [
+   {
+    "t": "لأن الكربون فيه مش مرتبط بذرات هيدروجين",
+    "ok": true,
+    "why": "صح. وده الفرق بينه وبين الميثان."
+   },
+   {
+    "t": "لأنه مفيش فيه كربون",
+    "ok": false,
+    "why": "فيه كربون (C)، بس مش مرتبط بهيدروجين."
+   },
+   {
+    "t": "لأنه سام",
+    "ok": false,
+    "why": "السمية مالهاش علاقة بالتصنيف لعضوي أو غير عضوي."
+   },
+   {
+    "t": "لأنه غاز",
+    "ok": false,
+    "why": "الحالة الفيزيائية مش سبب."
+   }
+  ]
+ },
+ {
+  "q": "تحليل الماء كهربيًا بينتج إيه؟",
+  "opts": [
+   {
+    "t": "هيدروجين عند القطب السالب وأكسجين عند القطب الموجب",
+    "ok": true,
+    "why": "صح. وده مثال على التحلل الكهربائي للمركبات."
+   },
+   {
+    "t": "أكسجين عند القطب السالب وهيدروجين عند الموجب",
+    "ok": false,
+    "why": "الاتجاه مقلوب: الهيدروجين عند السالب."
+   },
+   {
+    "t": "ماء تاني",
+    "ok": false,
+    "why": "التحليل الكهربي بيفكك الماء لعنصريه."
+   },
+   {
+    "t": "ملح وماء",
+    "ok": false,
+    "why": "مفيش ملح في التحليل الكهربي للماء."
+   }
+  ]
+ }
+];
+  LSN.quiz(document.getElementById('quizHost'), QS, { key: 'matter' });
+})();
+</script>
+</body>
+</html>

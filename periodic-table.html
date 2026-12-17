@@ -1,0 +1,1126 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>مؤمن · علوم — الجدول الدوري الحديث</title>
+<meta name="description" content="درس تفاعلي في علوم أولى إعدادي: الجدول الدوري الحديث — الترتيب بالعدد الذري، الدورات والمجموعات، الفئات s و p و d و f، الفلزات واللافلزات وأشباه الفلزات، وجدول تفاعلي لكل العناصر. Designed by Dr. Mohamed Hamdy">
+<meta name="theme-color" content="#0d2a45">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%230d2a45'/%3E%3Crect x='10' y='10' width='11' height='11' rx='2' fill='%23e3a33c'/%3E%3Crect x='26' y='10' width='11' height='11' rx='2' fill='%23e3a33c' opacity='.7'/%3E%3Crect x='42' y='10' width='11' height='11' rx='2' fill='%23e3a33c' opacity='.45'/%3E%3Crect x='10' y='26' width='11' height='11' rx='2' fill='%23e3a33c' opacity='.7'/%3E%3Crect x='26' y='26' width='11' height='11' rx='2' fill='%23e3a33c' opacity='.45'/%3E%3Crect x='42' y='26' width='11' height='11' rx='2' fill='%23e3a33c'/%3E%3Crect x='10' y='42' width='11' height='11' rx='2' fill='%23e3a33c' opacity='.45'/%3E%3Crect x='26' y='42' width='11' height='11' rx='2' fill='%23e3a33c'/%3E%3Crect x='42' y='42' width='11' height='11' rx='2' fill='%23e3a33c' opacity='.7'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="lesson.css">
+<style>
+  .pt-scroll{position:relative}
+  .search{display:flex;gap:8px;margin:0 0 9px}
+  .search input{flex:1;min-width:0;border:1.5px solid var(--line-2);border-radius:12px;background:var(--card);
+    padding:10px 13px;font-family:var(--ff);font-size:.92rem;color:var(--ink);font-weight:700}
+  .search input:focus{outline:none;border-color:var(--teal)}
+  .search .clr{border:1.5px solid var(--line-2);background:var(--card);border-radius:12px;color:var(--ink-2);
+    padding:0 14px;font-weight:800;font-size:.84rem}
+  .sheet{left:0;right:0;margin:0 auto;max-width:560px}
+  @media(min-width:900px){
+    .sheet{position:fixed;left:0;right:0;margin:0 auto;max-width:520px;transform:translateY(120%);
+      border-radius:18px 18px 0 0;box-shadow:0 -12px 40px rgba(13,42,69,.22);border:1px solid var(--line);
+      border-bottom:0}
+    .sheet.on{transform:none}
+    .sheet .grab,.sheet .x{display:block}
+  }
+  .stepbox{background:#fbf8f0;border:1.5px solid var(--line-2);border-radius:12px;padding:11px 12px;margin-top:9px;
+    font-size:.9rem;color:var(--ink-2);line-height:1.8}
+  .stepbox b{color:var(--navy)}
+  .calc{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 0}
+  .calc button{border:1.5px solid var(--line-2);background:var(--card);border-radius:11px;padding:8px 13px;
+    font-weight:800;font-size:.86rem;color:var(--ink-2);display:inline-flex;align-items:center;gap:7px}
+  .calc button.on{background:var(--navy);border-color:var(--navy);color:#fff}
+  .calc button .sy{font-family:var(--ff-sym);font-size:1rem}
+  .cfgline{font-family:var(--ff-sym);font-size:1.15rem;letter-spacing:2px;color:var(--navy);font-weight:700;
+    direction:ltr;display:inline-block}
+  .legend-count{font-size:.72rem;color:var(--muted);font-weight:700}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 40 40" fill="none">
+          <rect x="1" y="1" width="38" height="38" rx="11" fill="#0d2a45" stroke="rgba(227,163,60,.45)"/>
+          <rect x="7" y="7" width="7" height="7" rx="1.5" fill="#e3a33c"/>
+          <rect x="16.5" y="7" width="7" height="7" rx="1.5" fill="#e3a33c" opacity=".65"/>
+          <rect x="26" y="7" width="7" height="7" rx="1.5" fill="#e3a33c" opacity=".4"/>
+          <rect x="7" y="16.5" width="7" height="7" rx="1.5" fill="#e3a33c" opacity=".65"/>
+          <rect x="16.5" y="16.5" width="7" height="7" rx="1.5" fill="#e3a33c" opacity=".4"/>
+          <rect x="26" y="16.5" width="7" height="7" rx="1.5" fill="#e3a33c"/>
+          <rect x="7" y="26" width="7" height="7" rx="1.5" fill="#e3a33c" opacity=".4"/>
+          <rect x="16.5" y="26" width="7" height="7" rx="1.5" fill="#e3a33c"/>
+          <rect x="26" y="26" width="7" height="7" rx="1.5" fill="#e3a33c" opacity=".65"/>
+        </svg>
+      </span>
+      <span class="brand-txt">
+        <b>مؤمن · علوم</b>
+        <small>أولى إعدادي · الجدول الدوري</small>
+      </span>
+    </a>
+    <span class="top-sp"></span>
+    <a class="icon-btn" href="index.html" aria-label="كل الدروس">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+        <path d="M4 6h16M4 12h16M4 18h16"/>
+      </svg>
+    </a>
+  </div>
+</header>
+
+<nav class="lsw" aria-label="دروس الوحدة">
+  <a href="atom.html"><span class="n">١</span> تركيب الذرة</a>
+  <a href="periodic-table.html" class="on"><span class="n">٢</span> الجدول الدوري</a>
+  <a href="matter.html"><span class="n">٣</span> تصنيف المواد</a>
+</nav>
+
+<main>
+
+  <section class="hero">
+    <div class="hero-in">
+      <span class="kicker">الوحدة الأولى · الدرس الثاني</span>
+      <h1>الجدول <em style="font-style:normal;color:var(--gold-2)">الدوري</em> الحديث</h1>
+      <p class="sub">١١٨ عنصر في جدول واحد. لو فهمت إزاي الجدول متقسّم، هتعرف مكان أي عنصر وإيه اللي بيقولّه عن سلوكه — من غير حفظ.</p>
+      <span class="credit">Designed by Dr. Mohamed Hamdy</span>
+    </div>
+  </section>
+
+  <!-- ============ ١ الفكرة ============ -->
+  <section class="sec" id="s1">
+    <div class="sec-h"><span class="num">١</span><div><h2>الفكرة في سطرين</h2><p>ليه فيه جدول أصلًا؟</p></div></div>
+
+    <div class="card">
+      <h3><span class="dot"></span> ليه الجدول ده مهم؟</h3>
+      <p class="lead">تخيّل عندك ١١٨ عنصر، كل واحد ليه اسم ورمز وخواص. لو كل واحد فيهم اتكتب في ورقة لوحده، مستحيل تحفظهم.</p>
+      <p>فالعلماء رتّبوهم في جدول. والترتيب مش عشوائي: <span class="hl">حسب العدد الذري، من الأصغر للأكبر</span> — يعني من العنصر اللي عدده الذري ١ لحد ١١٨.</p>
+      <p>ولما رتّبوهم كده، ظهرت حاجة جميلة: العناصر اللي بتتصرف بنفس الطريقة بتقع <b>تحت بعضها في نفس العمود</b>. فالجدول مش قائمة أسماء — ده خريطة.</p>
+    </div>
+
+    <div class="defbox">
+      <span class="lbl">القاعدة اللي بنمشي عليها</span>
+      <div class="txt">العدد الذري = عدد البروتونات = عدد الإلكترونات في الذرة المتعادلة</div>
+    </div>
+
+    <div class="card">
+      <h3><span class="dot"></span> إزاي تقرا خلية عنصر؟</h3>
+      <p>كل مربع في الجدول اسمه <b>خلية</b>. دوس على أي جزء منها عشان تعرف معناه.</p>
+      <div class="anat" style="margin-top:11px">
+        <div class="an-cell" id="anCell">
+          <div class="az" id="anZ">١٧</div>
+          <div class="asy" id="anSym">Cl</div>
+          <div class="anm">كلور</div>
+          <div class="am" id="anM">٣٥</div>
+          <div class="an-hot">
+            <button data-an="z" aria-label="الرقم اللي فوق"></button>
+            <button data-an="s" aria-label="الرمز"></button>
+            <button data-an="m" aria-label="الرقم اللي تحت"></button>
+          </div>
+        </div>
+        <div class="an-txt" id="anTxt">
+          <span class="t">دوس على رقم أو على الرمز</span>
+          جرّب تدوس على الرقم اللي فوق، وعلى الرمز، وعلى الرقم اللي تحت — كل واحد ليه معنى مختلف.
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3><span class="dot"></span> الدورات والمجموعات</h3>
+      <p><b>الدورة</b> = الصف الأفقي. عندنا <span class="hl">٧ دورات</span>. رقم الدورة = عدد مستويات الطاقة اللي فيها إلكترونات.</p>
+      <p><b>المجموعة</b> = العمود الرأسي. عندنا <span class="hl">١٨ مجموعة</span>. والمجموعات الرئيسية (من 1A لـ 0) رقم المجموعة = عدد الإلكترونات في مستوى الطاقة الأخير.</p>
+      <div class="note teal">
+        <b>مثال سريع:</b> الصوديوم توزيعه ٢,٨,١ — عنده ٣ مستويات طاقة، فدورته الثالثة. وآخر مستوى فيه إلكترون واحد، فمجموعته 1A.
+      </div>
+      <div class="note">
+        <b>علل:</b> في الدورة الواحدة يزداد العدد الذري للعنصر عن العنصر اللي قبله بمقدار <b>١</b>. وفي المجموعة (من 1A لـ 8A) يزداد بمقدار <b>٨</b> — لأن كل عنصر بينزل دورة كاملة تحت.
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ٢ الجدول التفاعلي ============ -->
+  <section class="sec" id="s2">
+    <div class="sec-h"><span class="num">٢</span><div><h2>الجدول التفاعلي</h2><p>دوس على أي عنصر</p></div></div>
+
+    <div class="search">
+      <input id="q" type="search" placeholder="اكتب اسم عنصر أو رمزه… مثال: صوديوم أو Na" aria-label="ابحث عن عنصر">
+      <button class="clr" id="qclr">مسح</button>
+    </div>
+
+    <div class="fbar" id="typeBar">
+      <button class="chip on" data-type="all">كل العناصر</button>
+      <button class="chip" data-type="m"><i class="sw" style="background:var(--c-m)"></i>فلزات (91)</button>
+      <button class="chip" data-type="n"><i class="sw" style="background:var(--c-n)"></i>لافلزات (13)</button>
+      <button class="chip" data-type="ml"><i class="sw" style="background:var(--c-ml)"></i>أشباه فلزات (7)</button>
+      <button class="chip" data-type="ng"><i class="sw" style="background:var(--c-ng)"></i>المجموعة الصفرية (7)</button>
+    </div>
+
+    <div class="fbar" id="perBar">
+      <button class="chip on" data-per="0">كل الدورات</button>
+      <button class="chip" data-per="1">دورة ١</button>
+      <button class="chip" data-per="2">دورة ٢</button>
+      <button class="chip" data-per="3">دورة ٣</button>
+      <button class="chip" data-per="4">دورة ٤</button>
+      <button class="chip" data-per="5">دورة ٥</button>
+      <button class="chip" data-per="6">دورة ٦</button>
+      <button class="chip" data-per="7">دورة ٧</button>
+    </div>
+
+    <div class="fbar" id="grpBar">
+      <button class="chip on" data-grp="0">كل المجموعات</button>
+      <button class="chip" data-grp="1">1A</button>
+      <button class="chip" data-grp="2">2A</button>
+      <button class="chip" data-grp="13">3A</button>
+      <button class="chip" data-grp="14">4A</button>
+      <button class="chip" data-grp="15">5A</button>
+      <button class="chip" data-grp="16">6A</button>
+      <button class="chip" data-grp="17">7A</button>
+      <button class="chip" data-grp="18">0</button>
+      <button class="chip" data-grp="b">المجموعات B</button>
+    </div>
+
+    <div class="pt-scroll">
+      <div class="pt" id="pt" aria-label="الجدول الدوري"></div>
+    </div>
+
+    <div class="pt-legend">
+      <span><i style="background:var(--c-m-bg);border-color:var(--c-m)"></i>فلز</span>
+      <span><i style="background:var(--c-n-bg);border-color:var(--c-n)"></i>لافلز</span>
+      <span><i style="background:var(--c-ml-bg);border-color:var(--c-ml)"></i>شبه فلز</span>
+      <span><i style="background:var(--c-ng-bg);border-color:var(--c-ng)"></i>غاز نبيل</span>
+    </div>
+    <p class="pt-hint">اسحب الجدول يمين وشمال لو مش شايفه كله · دوس على أي مربع يوريك الرمز والاسم والعدد الذري ومعلومة عنه.</p>
+
+    <div class="sheet" id="sheet" role="dialog" aria-label="بيانات العنصر">
+      <div class="grab"></div>
+      <button class="x" id="sheetX" aria-label="إغلاق">✕</button>
+      <div class="sh-top">
+        <div class="sh-sym" id="shSym">Na</div>
+        <div class="sh-nm">
+          <b id="shName">صوديوم</b>
+          <small id="shEn">Sodium</small>
+        </div>
+      </div>
+      <div class="sh-grid" id="shGrid"></div>
+      <div class="sh-fact" id="shFact"></div>
+    </div>
+  </section>
+
+  <!-- ============ ٣ الأنواع ============ -->
+  <section class="sec" id="s3">
+    <div class="sec-h"><span class="num">٣</span><div><h2>أنواع العناصر في الجدول</h2><p>فلزات · لافلزات · أشباه فلزات</p></div></div>
+
+    <div class="card">
+      <h3><span class="dot" style="background:var(--c-m)"></span> الفلزات</h3>
+      <p>عناصر <b>بتفقد إلكترونات</b> بسهولة عند التفاعل، وبتكوّن <b>أيونات موجبة</b>.</p>
+      <p>مكانها: <span class="hl">يسار ووسط الجدول</span> — وأغلب عناصر الجدول فلزات.</p>
+    </div>
+
+    <div class="card">
+      <h3><span class="dot" style="background:var(--c-n)"></span> اللافلزات</h3>
+      <p>عناصر <b>بتكتسب أو بتشارك</b> إلكتروناتها عند التفاعل، وبتكوّن <b>أيونات سالبة</b>.</p>
+      <p>مكانها: <span class="hl">يمين الجدول</span> — وفوق في الدورة الأولى.</p>
+    </div>
+
+    <div class="card">
+      <h3><span class="dot" style="background:var(--c-ml)"></span> أشباه الفلزات</h3>
+      <p>عناصر ليها <b>خواص الفلزات وخواص اللافلزات</b> مع بعض.</p>
+      <p>مكانها: <span class="hl">على الحد الفاصل</span> بين الفلزات واللافلزات. وأشهرها: <span class="symcell">B</span> <span class="symcell">Si</span> <span class="symcell">Ge</span> <span class="symcell">As</span> <span class="symcell">Sb</span> <span class="symcell">Te</span>.</p>
+      <div class="note">
+        <b>علل:</b> أشباه الفلزات مينفعش نعرفها من توزيعها الإلكتروني — لأن عدد الإلكترونات في مستوى الطاقة الأخير بيختلف من عنصر للتاني فيها.
+      </div>
+    </div>
+
+    <div class="card">
+      <h3><span class="dot"></span> فئات الجدول: s و p و d و f</h3>
+      <ul class="ul">
+        <li><b>الفئة s:</b> المجموعتان 1A و 2A — على شمال الجدول.</li>
+        <li><b>الفئة p:</b> المجموعات من 3A لـ 0 — على يمين الجدول.</li>
+        <li><b>الفئة d:</b> بتشغل <b>منتصف</b> الجدول، وبتتكوّن من ١٠ مجموعات، وبتظهر من الدورة الرابعة. كل عناصرها فلزات، واسمها <b>الفلزات الانتقالية</b>.</li>
+        <li><b>الفئة f:</b> بتقع <b>أسفل</b> الجدول في سلسلتين: اللانثانيدات والأكتينيدات. وكل عناصرها فلزات.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3><span class="dot" style="background:var(--c-ng)"></span> الفلزات النبيلة (المجموعة الصفرية)</h3>
+      <p>عناصر مستوى طاقتها الأخير <b>كامل</b> بالتوزيع <span class="dir" style="font-family:var(--ff-sym);direction:ltr;display:inline-block">s²p⁶</span> — عشان كده مش بتتفاعل بسهولة، وبنسميها الخاملة.</p>
+      <p>بتقع في المجموعة الصفرية، وضمن عناصر الفئة p. والهيليوم استثناء: توزيعه <span style="font-family:var(--ff-sym);direction:ltr;display:inline-block">1s²</span> ومستواه الأول كامل بإلكترونين.</p>
+    </div>
+
+    <div class="card">
+      <h3><span class="dot"></span> أشهر المجموعات</h3>
+      <div class="tw" style="margin-top:8px">
+        <table>
+          <tr><th>المجموعة</th><th>الاسم</th><th>إلكترونات المستوى الأخير</th><th>ملاحظة</th></tr>
+          <tr><td><b>1A</b></td><td class="name">فلزات الأقلاء</td><td>١</td><td>صلبة ما عدا الهيدروجين غاز</td></tr>
+          <tr><td><b>2A</b></td><td class="name">فلزات الأقلاء الأرضية</td><td>٢</td><td>كلها فلزات صلبة</td></tr>
+          <tr><td><b>7A</b></td><td class="name">الهالوجينات</td><td>٧</td><td>كلها لافلزات</td></tr>
+          <tr><td><b>0</b></td><td class="name">الفلزات النبيلة</td><td>٨ (أو ٢ للهيليوم)</td><td>خاملة — مستوى الطاقة كامل</td></tr>
+        </table>
+      </div>
+      <div class="note teal">
+        <b>الهالوجينات بالحالة الفيزيائية:</b> اليود <b>صلب</b> · البروم <b>سائل</b> · الفلور والكلور <b>غازات</b>.
+      </div>
+    </div>
+
+    <div class="card">
+      <h3><span class="dot"></span> الحالات الفيزيائية للعناصر</h3>
+      <div class="tw" style="margin-top:8px">
+        <table>
+          <tr><th>الحالة</th><th>كام عنصر</th><th>أمثلة</th></tr>
+          <tr><td><b>صلبة</b></td><td>معظم العناصر</td><td class="name">C · S · Mg · Cu · Au</td></tr>
+          <tr><td><b>سائلة</b></td><td>عنصران بس</td><td class="name">Hg الزئبق · Br البروم</td></tr>
+          <tr><td><b>غازية</b></td><td>١١ عنصر</td><td class="name">H · N · O · F · Cl + الغازات النبيلة</td></tr>
+        </table>
+      </div>
+      <div class="note">
+        <b>ملحوظة:</b> الغازات النبيلة الستة المعروفة (He · Ne · Ar · Kr · Xe · Rn) كلها غازات — فمجموع الغازات ٥ + ٦ = ١١.
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ٤ المهارة ============ -->
+  <section class="sec" id="s4">
+    <div class="sec-h"><span class="num">٤</span><div><h2>مهارة الامتحان</h2><p>أعرف مكان العنصر من توزيعه الإلكتروني</p></div></div>
+
+    <div class="card">
+      <h3><span class="dot"></span> الخطوات — بمثال البوتاسيوم</h3>
+      <p>البوتاسيوم <span class="symcell">K</span> عدده الذري ١٩ وتوزيعه الإلكتروني ٢,٨,٨,١. مكانه فين؟</p>
+      <div class="stepbox"><b>١) عدد المستويات</b> = ٤ مستويات (٢ / ٨ / ٨ / ١) ← يبقى العنصر في <b>الدورة الرابعة</b>.</div>
+      <div class="stepbox"><b>٢) إلكترونات المستوى الأخير</b> = ١ ← يبقى العنصر في <b>المجموعة 1A</b>.</div>
+      <div class="stepbox"><b>٣) النتيجة:</b> البوتاسيوم في الدورة ٤ والمجموعة 1A — يعني من فلزات الأقلاء.</div>
+      <p class="small" style="margin-top:9px">نفس الطريقة مع أي عنصر: <b>الدورة من عدد المستويات، والمجموعة من إلكترونات المستوى الأخير</b>.</p>
+    </div>
+
+    <div class="card">
+      <h3><span class="dot"></span> جرّب بنفسك</h3>
+      <p>دوس على أي عنصر وشوف التوزيع الإلكتروني ومكانه.</p>
+      <div class="calc" id="calcBtns">
+        <button data-z="11"><span class="sy">Na</span> صوديوم</button>
+        <button data-z="17"><span class="sy">Cl</span> كلور</button>
+        <button data-z="20"><span class="sy">Ca</span> كالسيوم</button>
+        <button data-z="18"><span class="sy">Ar</span> أرجون</button>
+        <button data-z="12"><span class="sy">Mg</span> ماغنسيوم</button>
+      </div>
+      <div class="stepbox" id="calcOut" style="min-height:74px">
+        اختار عنصر من فوق، وهتلاقي التوزيع الإلكتروني والدورة والمجموعة.
+      </div>
+    </div>
+
+    <div class="card">
+      <h3><span class="dot"></span> التكافؤ — بسرعة</h3>
+      <p><b>التكافؤ</b> = عدد الإلكترونات المفردة في تمثيل لويس للذرة. وبنعرفه من رقم المجموعة:</p>
+      <div class="tw" style="margin-top:8px">
+        <table>
+          <tr><th>المجموعة</th><th>1A</th><th>2A</th><th>3A</th><th>4A</th><th>5A</th><th>6A</th><th>7A</th><th>0</th></tr>
+          <tr><td><b>التكافؤ</b></td><td>١</td><td>٢</td><td>٣</td><td>٤</td><td>٣</td><td>٢</td><td>١</td><td>٠</td></tr>
+        </table>
+      </div>
+      <div class="note teal">
+        <b>القاعدة:</b> تكافؤ عناصر المجموعات من 1A لـ 4A = رقم المجموعة · وتكافؤ عناصر 5A لـ 7A = ٨ ناقص عدد إلكترونات المستوى الأخير · والمجموعة الصفرية تكافؤها صفر.
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ٥ اختبر ============ -->
+  <section class="sec" id="s5">
+    <div class="sec-h"><span class="num">٥</span><div><h2>اختبر نفسك</h2><p>كل إجابة غلط بيطلعلك السبب تحتها</p></div></div>
+    <div id="quizHost"></div>
+    <div class="rowbtns">
+      <a class="btn ghost" href="matter.html">الدرس اللي بعده: تصنيف المواد ›</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="ftr">
+  <b>Designed by Dr. Mohamed Hamdy</b><br>
+  علوم · الصف الأول الإعدادي · الوحدة الأولى<br>
+  <a href="atom.html">الدرس ١: تركيب الذرة</a> · <a href="matter.html">الدرس ٣: تصنيف المواد</a>
+</footer>
+
+<script src="lesson.js"></script>
+<script>
+(function () {
+  var ar = LSN.ar, el = LSN.el;
+
+  var E = [
+[1,"H","هيدروجين","Hydrogen","n",1,1,"s",1,"أخف عنصر في الكون، وأول عنصر في الجدول.","1"],
+[2,"He","هيليوم","Helium","ng",1,18,"p",4,"غاز خفيف بيطيّر البالونات، وما بيتفاعلش مع أي حاجة.","2"],
+[3,"Li","ليثيوم","Lithium","m",2,1,"s",7,"بيتدخل في بطاريات الموبايل واللابتوب.","2,1"],
+[4,"Be","بيريليوم","Beryllium","m",2,2,"s",9,"","2,2"],
+[5,"B","بورون","Boron","ml",2,13,"p",11,"شبه فلز — على الحد الفاصل بين الفلزات واللافلزات.","2,3"],
+[6,"C","كربون","Carbon","n",2,14,"p",12,"في الفحم والجرافيت والماس، وفي كل كائن حي.","2,4"],
+[7,"N","نيتروجين","Nitrogen","n",2,15,"p",14,"حوالي ٧٨٪ من الهوا اللي بتتنفسه.","2,5"],
+[8,"O","أكسجين","Oxygen","n",2,16,"p",16,"الغاز اللي بيخلي الحريق يشتعل، وجسمك بيستخدمه.","2,6"],
+[9,"F","فلور","Fluorine","n",2,17,"p",19,"أقوى اللافلزات تفاعلًا — موجود في معجون الأسنان.","2,7"],
+[10,"Ne","نيون","Neon","ng",2,18,"p",20,"بيضوي إعلانات النيون بلونه الأحمر-البرتقالي.","2,8"],
+[11,"Na","صوديوم","Sodium","m",3,1,"s",23,"نص ملح الطعام، وبيتفاعل مع الماء بعنف. رمزه من Natrium.","2,8,1"],
+[12,"Mg","ماغنسيوم","Magnesium","m",3,2,"s",24,"بيحترق بضوء أبيض ساطع — بيستخدم في الألعاب النارية.","2,8,2"],
+[13,"Al","ألومنيوم","Aluminium","m",3,13,"p",27,"فلز خفيف: ورق الألومنيوم وعلب المشروبات والطائرات.","2,8,3"],
+[14,"Si","سيليكون","Silicon","ml",3,14,"p",28,"أساس الرقائق الإلكترونية، وموجود في الرمل والزجاج.","2,8,4"],
+[15,"P","فوسفور","Phosphorus","n",3,15,"p",31,"في عود الكبريت، وفي عظامك وأسنانك.","2,8,5"],
+[16,"S","كبريت","Sulfur","n",3,16,"p",32,"أصفر، وريحته زي البيض الفاسد.","2,8,6"],
+[17,"Cl","كلور","Chlorine","n",3,17,"p",35,"بيقتل الميكروبات في مياه الشرب، ونص ملح الطعام.","2,8,7"],
+[18,"Ar","أرجون","Argon","ng",3,18,"p",40,"غاز خامل، بيتملّى بيه المصابيح.","2,8,8"],
+[19,"K","بوتاسيوم","Potassium","m",4,1,"s",39,"موجود في الموز، وضروري لحركة العضلات. رمزه من Kalium.","2,8,8,1"],
+[20,"Ca","كالسيوم","Calcium","m",4,2,"s",40,"بيتبني بيه العظم والأسنان.","2,8,8,2"],
+[21,"Sc","سكانديوم","Scandium","m",4,3,"d",45,"",""],
+[22,"Ti","تيتانيوم","Titanium","m",4,4,"d",48,"فلز قوي وخفيف: الطائرات والمفاصل الصناعية.",""],
+[23,"V","فاناديوم","Vanadium","m",4,5,"d",51,"",""],
+[24,"Cr","كروم","Chromium","m",4,6,"d",52,"بيلمّع المعادن — طبقة الكروم على الصنبور.",""],
+[25,"Mn","منجنيز","Manganese","m",4,7,"d",55,"",""],
+[26,"Fe","حديد","Iron","m",4,8,"d",56,"أكثر فلز بيستخدمه الإنسان: من الصلب لدمك.","2,8,14,2"],
+[27,"Co","كوبالت","Cobalt","m",4,9,"d",59,"",""],
+[28,"Ni","نيكل","Nickel","m",4,10,"d",59,"",""],
+[29,"Cu","نحاس","Copper","m",4,11,"d",64,"من أحسن موصلات الكهرباء — الأسلاك النحاسية.","2,8,18,1"],
+[30,"Zn","خارصين","Zinc","m",4,12,"d",65,"بيحمي الحديد من الصدأ (الجلفنة).","2,8,18,2"],
+[31,"Ga","جاليوم","Gallium","m",4,13,"p",70,"بينصهر في إيدك — درجة انصهاره ٣٠°س تقريبًا.",""],
+[32,"Ge","جيرمانيوم","Germanium","ml",4,14,"p",73,"",""],
+[33,"As","زرنيخ","Arsenic","ml",4,15,"p",75,"شبه فلز، وسام.",""],
+[34,"Se","سيلينيوم","Selenium","n",4,16,"p",79,"",""],
+[35,"Br","بروم","Bromine","n",4,17,"p",80,"سائل أحمر-بني في درجة حرارة الغرفة.","2,8,18,7"],
+[36,"Kr","كريبتون","Krypton","ng",4,18,"p",84,"",""],
+[37,"Rb","روبيديوم","Rubidium","m",5,1,"s",85,"",""],
+[38,"Sr","سترونشيوم","Strontium","m",5,2,"s",88,"بيضوي اللون الأحمر في الألعاب النارية.",""],
+[39,"Y","إيتريوم","Yttrium","m",5,3,"d",89,"",""],
+[40,"Zr","زركونيوم","Zirconium","m",5,4,"d",91,"",""],
+[41,"Nb","نيوبيوم","Niobium","m",5,5,"d",93,"",""],
+[42,"Mo","موليبدينوم","Molybdenum","m",5,6,"d",96,"",""],
+[43,"Tc","تكنيشيوم","Technetium","m",5,7,"d",98,"أول عنصر بيتصنع في المعمل.",""],
+[44,"Ru","روثينيوم","Ruthenium","m",5,8,"d",101,"",""],
+[45,"Rh","روديوم","Rhodium","m",5,9,"d",103,"",""],
+[46,"Pd","بلاديوم","Palladium","m",5,10,"d",106,"",""],
+[47,"Ag","فضة","Silver","m",5,11,"d",108,"أحسن موصل للكهرباء، ورمزها من اللاتيني Argentum.","2,8,18,18,1"],
+[48,"Cd","كادميوم","Cadmium","m",5,12,"d",112,"",""],
+[49,"In","إنديوم","Indium","m",5,13,"p",115,"",""],
+[50,"Sn","قصدير","Tin","m",5,14,"p",119,"في علب الصفيح واللحام، ورمزه من اللاتيني Stannum.",""],
+[51,"Sb","أنتيمون","Antimony","ml",5,15,"p",122,"",""],
+[52,"Te","تيلوريوم","Tellurium","ml",5,16,"p",128,"",""],
+[53,"I","يود","Iodine","n",5,17,"p",127,"بيتحول لبخار بنفسجي، ومهم للغدة الدرقية.","2,8,18,18,7"],
+[54,"Xe","زينون","Xenon","ng",5,18,"p",131,"في مصابيح السيارات القوية.",""],
+[55,"Cs","سيزيوم","Caesium","m",6,1,"s",133,"",""],
+[56,"Ba","باريوم","Barium","m",6,2,"s",137,"","2,8,18,18,8,2"],
+[57,"La","لانثانم","Lanthanum","m",6,3,"f",139,"من سلسلة اللانثانيدات.",""],
+[58,"Ce","سيريوم","Cerium","m",6,3,"f",140,"",""],
+[59,"Pr","براسيوديميوم","Praseodymium","m",6,3,"f",141,"",""],
+[60,"Nd","نيوديميوم","Neodymium","m",6,3,"f",144,"بيتصنع بيه أقوى المغناطيسات.",""],
+[61,"Pm","بروميثيوم","Promethium","m",6,3,"f",145,"",""],
+[62,"Sm","ساماريوم","Samarium","m",6,3,"f",150,"",""],
+[63,"Eu","يوروبيوم","Europium","m",6,3,"f",152,"",""],
+[64,"Gd","جادولينيوم","Gadolinium","m",6,3,"f",157,"",""],
+[65,"Tb","تربيوم","Terbium","m",6,3,"f",159,"",""],
+[66,"Dy","ديسبروسيوم","Dysprosium","m",6,3,"f",163,"",""],
+[67,"Ho","هولميوم","Holmium","m",6,3,"f",165,"",""],
+[68,"Er","إربيوم","Erbium","m",6,3,"f",167,"",""],
+[69,"Tm","ثوليوم","Thulium","m",6,3,"f",169,"",""],
+[70,"Yb","إتربيوم","Ytterbium","m",6,3,"f",173,"",""],
+[71,"Lu","لوتيشيوم","Lutetium","m",6,3,"f",175,"",""],
+[72,"Hf","هافنيوم","Hafnium","m",6,4,"d",178,"",""],
+[73,"Ta","تنتالم","Tantalum","m",6,5,"d",181,"",""],
+[74,"W","تنجستن","Tungsten","m",6,6,"d",184,"أعلى درجة انصهار بين الفلزات — شعيرة اللمبة. رمزه من Wolfram.",""],
+[75,"Re","رينيوم","Rhenium","m",6,7,"d",186,"",""],
+[76,"Os","أوزميوم","Osmium","m",6,8,"d",190,"",""],
+[77,"Ir","إيريديوم","Iridium","m",6,9,"d",192,"",""],
+[78,"Pt","بلاتين","Platinum","m",6,10,"d",195,"فلز غالي: المجوهرات وحفّازات السيارات.",""],
+[79,"Au","ذهب","Gold","m",6,11,"d",197,"ما بيصدأش أبدًا. رمزه من اللاتيني Aurum.","2,8,18,32,18,1"],
+[80,"Hg","زئبق","Mercury","m",6,12,"d",201,"الفلز السائل الوحيد في درجة حرارة الغرفة.","2,8,18,32,18,2"],
+[81,"Tl","ثاليوم","Thallium","m",6,13,"p",204,"",""],
+[82,"Pb","رصاص","Lead","m",6,14,"p",207,"ثقيل وسام، وكان بيستخدم في مواسير المياه زمان.","2,8,18,32,18,4"],
+[83,"Bi","بزموت","Bismuth","m",6,15,"p",209,"",""],
+[84,"Po","بولونيوم","Polonium","ml",6,16,"p",209,"",""],
+[85,"At","أستاتين","Astatine","n",6,17,"p",210,"",""],
+[86,"Rn","رادون","Radon","ng",6,18,"p",222,"غاز مشع، بيتجمّع في الأقبية.",""],
+[87,"Fr","فرانسيوم","Francium","m",7,1,"s",223,"",""],
+[88,"Ra","راديوم","Radium","m",7,2,"s",226,"اكتشفته ماري كوري، وهو مشع.",""],
+[89,"Ac","أكتينيوم","Actinium","m",7,3,"f",227,"من سلسلة الأكتينيدات.",""],
+[90,"Th","ثوريوم","Thorium","m",7,3,"f",232,"",""],
+[91,"Pa","بروتكتينيوم","Protactinium","m",7,3,"f",231,"",""],
+[92,"U","يورانيوم","Uranium","m",7,3,"f",238,"وقود المفاعلات النووية.",""],
+[93,"Np","نبتونيوم","Neptunium","m",7,3,"f",237,"",""],
+[94,"Pu","بلوتونيوم","Plutonium","m",7,3,"f",244,"",""],
+[95,"Am","أمريسيوم","Americium","m",7,3,"f",243,"",""],
+[96,"Cm","كوريوم","Curium","m",7,3,"f",247,"",""],
+[97,"Bk","بركيليوم","Berkelium","m",7,3,"f",247,"",""],
+[98,"Cf","كاليفورنيوم","Californium","m",7,3,"f",251,"",""],
+[99,"Es","أينشتاينيوم","Einsteinium","m",7,3,"f",252,"",""],
+[100,"Fm","فرميوم","Fermium","m",7,3,"f",257,"",""],
+[101,"Md","مندليفيوم","Mendelevium","m",7,3,"f",258,"",""],
+[102,"No","نوبيليوم","Nobelium","m",7,3,"f",259,"",""],
+[103,"Lr","لورنسيوم","Lawrencium","m",7,3,"f",262,"",""],
+[104,"Rf","رذرفورديوم","Rutherfordium","m",7,4,"d",267,"",""],
+[105,"Db","دوبنيوم","Dubnium","m",7,5,"d",268,"",""],
+[106,"Sg","سيبورجيوم","Seaborgium","m",7,6,"d",269,"",""],
+[107,"Bh","بوريوم","Bohrium","m",7,7,"d",270,"",""],
+[108,"Hs","هاسيوم","Hassium","m",7,8,"d",269,"",""],
+[109,"Mt","مايتنريوم","Meitnerium","m",7,9,"d",278,"",""],
+[110,"Ds","دارمشتاتيوم","Darmstadtium","m",7,10,"d",281,"",""],
+[111,"Rg","رونتجينيوم","Roentgenium","m",7,11,"d",282,"",""],
+[112,"Cn","كوبرنيسيوم","Copernicium","m",7,12,"d",285,"",""],
+[113,"Nh","نيهونيوم","Nihonium","m",7,13,"p",286,"",""],
+[114,"Fl","فليروفيوم","Flerovium","m",7,14,"p",289,"",""],
+[115,"Mc","موسكوفيوم","Moscovium","m",7,15,"p",290,"",""],
+[116,"Lv","ليفرموريوم","Livermorium","m",7,16,"p",293,"",""],
+[117,"Ts","تينيسين","Tennessine","n",7,17,"p",294,"",""],
+[118,"Og","أوجانيسون","Oganesson","ng",7,18,"p",294,"",""]
+];
+
+  var GLAB = ['', '1A','2A','3B','4B','5B','6B','7B','8','8','8','1B','2B','3A','4A','5A','6A','7A','0'];
+  var CATNAME = { m: 'فلز', n: 'لافلز', ml: 'شبه فلز', ng: 'غاز نبيل' };
+  var BLOCKNAME = { s: 'الفئة s', p: 'الفئة p', d: 'الفئة d (انتقالية)', f: 'الفئة f' };
+  var FAMOUS = { 1: 'فلزات الأقلاء', 2: 'فلزات الأقلاء الأرضية', 17: 'الهالوجينات', 18: 'الفلزات النبيلة' };
+
+  var byZ = {};
+  E.forEach(function (e) { byZ[e[0]] = e; });
+
+  /* ---------- build the table ---------- */
+  var pt = document.getElementById('pt');
+  var cells = {};
+
+  function header() {
+    for (var g = 1; g <= 18; g++) {
+      if (g === 9 || g === 10) continue;
+      var h = el('div', 'pt-h', GLAB[g]);
+      h.style.gridColumn = g;
+      h.style.gridRow = 1;
+      if (g === 8) { h.style.gridColumn = '8 / span 3'; }
+      pt.appendChild(h);
+    }
+  }
+
+  function placeholder(per, txt) {
+    var d = el('div', 'cell ph');
+    d.style.gridRow = per + 1;
+    d.style.gridColumn = 3;
+    d.appendChild(el('span', 'lb', txt));
+    pt.appendChild(d);
+  }
+
+  header();
+
+  E.forEach(function (e) {
+    var z = e[0], sym = e[1], nm = e[2], cat = e[4], per = e[5], grp = e[6], blk = e[7];
+    var c = el('button', 'cell ' + cat);
+    c.type = 'button';
+    c.setAttribute('data-z', z);
+    c.setAttribute('data-per', per);
+    c.setAttribute('data-grp', grp);
+    c.setAttribute('data-blk', blk);
+    c.title = nm + ' — ' + sym;
+    if (blk === 'f') {
+      c.style.gridRow = (per === 6) ? 10 : 11;
+      c.style.gridColumn = 3 + (z - (per === 6 ? 57 : 89));
+    } else {
+      c.style.gridRow = per + 1;
+      c.style.gridColumn = grp;
+    }
+    c.appendChild(el('span', 'z', ar(z)));
+    c.appendChild(el('span', 'sy', sym));
+    c.addEventListener('click', function () { open(z); });
+    pt.appendChild(c);
+    cells[z] = c;
+  });
+
+  placeholder(6, '٥٧–٧١');
+  placeholder(7, '٨٩–١٠٣');
+
+  /* ---------- state / painting ---------- */
+  var state = { type: 'all', per: 0, grp: 0, q: '' };
+
+  function match(e) {
+    if (state.type !== 'all' && e[4] !== state.type) return false;
+    if (state.per && e[5] !== state.per) return false;
+    if (state.grp === 'b') { if (e[7] !== 'd') return false; }
+    else if (state.grp && e[6] !== state.grp) return false;
+    return true;
+  }
+
+  function paint() {
+    var active = (state.type !== 'all') || state.per || state.grp || state.q;
+    E.forEach(function (e) {
+      var c = cells[e[0]];
+      var ok = match(e);
+      c.classList.toggle('dim', !ok);
+      c.classList.toggle('hi', active && ok && !state.q);
+    });
+    var sel = document.querySelector('.cell.sel');
+    if (sel) sel.classList.add('sel');
+  }
+
+  function chipGroup(barId, attr, key) {
+    var bar = document.getElementById(barId);
+    bar.addEventListener('click', function (ev) {
+      var b = ev.target.closest('.chip');
+      if (!b) return;
+      Array.prototype.forEach.call(bar.querySelectorAll('.chip'), function (x) { x.classList.remove('on'); });
+      b.classList.add('on');
+      var v = b.getAttribute(attr);
+      state[key] = (key === 'grp' && v === 'b') ? 'b' : Number(v);
+      paint();
+    });
+  }
+  chipGroup('typeBar', 'data-type', 'type');
+  chipGroup('perBar', 'data-per', 'per');
+  chipGroup('grpBar', 'data-grp', 'grp');
+
+  /* ---------- search ---------- */
+  var qin = document.getElementById('q');
+  qin.addEventListener('input', function () {
+    var v = qin.value.trim().toLowerCase();
+    state.q = v;
+    if (!v) { paint(); return; }
+    var hits = [];
+    E.forEach(function (e) {
+      var hit = e[2].indexOf(v) === 0 || e[2].indexOf(v) > -1 || e[3].toLowerCase().indexOf(v) === 0 || e[1].toLowerCase() === v;
+      cells[e[0]].classList.toggle('dim', !hit);
+      cells[e[0]].classList.toggle('hi', hit);
+      if (hit) hits.push(e[0]);
+    });
+    if (hits.length === 1 && v.length >= 2) open(hits[0]);
+  });
+  document.getElementById('qclr').addEventListener('click', function () {
+    qin.value = ''; state.q = ''; paint();
+  });
+
+  /* ---------- element sheet ---------- */
+  var sheet = document.getElementById('sheet');
+  function open(z) {
+    var e = byZ[z];
+    if (!e) return;
+    var old = document.querySelector('.cell.sel');
+    if (old) old.classList.remove('sel');
+    if (cells[z]) cells[z].classList.add('sel');
+
+    document.getElementById('shSym').textContent = e[1];
+    document.getElementById('shName').textContent = e[2];
+    document.getElementById('shEn').textContent = e[3];
+    var symBox = document.getElementById('shSym');
+    symBox.style.background = 'var(--c-' + e[4] + '-bg)';
+    symBox.style.borderColor = 'var(--c-' + e[4] + ')';
+
+    var grp = e[6], blk = e[7];
+    var glabel = (blk === 'f') ? 'أسفل الجدول' : GLAB[grp];
+    var fam = FAMOUS[grp] && blk !== 'f' ? ' · ' + FAMOUS[grp] : '';
+    var rows = [
+      ['العدد الذري', ar(e[0])],
+      ['العدد الكتلي', (e[0] >= 93 ? '≈ ' : '') + ar(e[8])],
+      ['النوع', CATNAME[e[4]]],
+      ['الدورة', ar(e[5])],
+      ['المجموعة', glabel + fam],
+      ['الفئة', BLOCKNAME[blk]],
+    ];
+    if (e[10]) rows.push(['التوزيع الإلكتروني', '<span style="font-family:var(--ff-sym);direction:ltr;display:inline-block">' + e[10] + '</span>']);
+    var grid = document.getElementById('shGrid');
+    grid.innerHTML = '';
+    rows.forEach(function (r) {
+      var d = el('div', 'sh-kv');
+      d.appendChild(el('div', 'k', r[0]));
+      d.appendChild(el('div', 'v', r[1]));
+      grid.appendChild(d);
+    });
+
+    var fact = document.getElementById('shFact');
+    if (e[9]) {
+      fact.style.display = 'block';
+      fact.innerHTML = '<b>معلومة:</b> ' + e[9];
+    } else {
+      fact.style.display = 'block';
+      fact.innerHTML = '<b>معلومة:</b> ' + generic(e);
+    }
+    sheet.classList.add('on');
+  }
+
+  function generic(e) {
+    var cat = e[4], per = e[5], blk = e[7], grp = e[6];
+    var pos = (blk === 'f') ? 'أسفل الجدول (الفئة f)' : ('الدورة ' + ar(per) + ' والمجموعة ' + GLAB[grp]);
+    if (cat === 'ng') return 'غاز نبيل في ' + pos + ' — مستوى طاقته الأخير كامل، وعشان كده مش بيتفاعل بسهولة.';
+    if (cat === 'ml') return 'شبه فلز في ' + pos + ' — على الحد الفاصل بين الفلزات واللافلزات، وليه خواص الاثنين.';
+    if (cat === 'n') return 'لافلز في ' + pos + ' — بيكتسب أو بيشارك إلكترونات في التفاعل.';
+    if (blk === 'f') return 'فلز من عناصر الفئة f اللي بتقع أسفل الجدول، وكلها فلزات.';
+    if (blk === 'd') return 'فلز انتقالي في ' + pos + ' — من الفئة d اللي بتشغل منتصف الجدول.';
+    return 'فلز في ' + pos + ' — بيفقد إلكترونات ويكوّن أيونات موجبة.';
+  }
+
+  document.getElementById('sheetX').addEventListener('click', function () {
+    sheet.classList.remove('on');
+    var old = document.querySelector('.cell.sel');
+    if (old) old.classList.remove('sel');
+  });
+
+  /* ---------- cell anatomy ---------- */
+  var AN = {
+    z: ['العدد الذري', 'الرقم اللي فوق الرمز هو <b>العدد الذري</b> — يعني عدد البروتونات في نواة العنصر. وفي الذرة المتعادلة بيساوي عدد الإلكترونات كمان. وهو أساس ترتيب الجدول كله.'],
+    s: ['الرمز', 'الرمز الكيميائي — حرف كابيتال، ولو حرفين يبقى الأول كابيتال والتاني small. وممكن ييجي من الاسم اللاتيني زي <span class="symcell">Na</span> من Natrium.'],
+    m: ['العدد الكتلي', 'الرقم اللي تحت الرمز هو <b>العدد الكتلي</b> = عدد البروتونات + عدد النيوترونات. البروتونات والنيوترونات هما اللي بيعملوا كتلة الذرة تقريبًا.']
+  };
+  var anTxt = document.getElementById('anTxt');
+  document.querySelectorAll('.an-hot button').forEach(function (b) {
+    b.addEventListener('click', function () {
+      document.querySelectorAll('.an-hot button').forEach(function (x) { x.classList.remove('on'); });
+      b.classList.add('on');
+      var k = b.getAttribute('data-an');
+      anTxt.innerHTML = '<span class="t">' + AN[k][0] + '</span>' + AN[k][1];
+      var hi = { z: 'anZ', s: 'anSym', m: 'anM' }[k];
+      ['anZ', 'anSym', 'anM'].forEach(function (id) { document.getElementById(id).style.color = ''; });
+      document.getElementById(hi).style.color = 'var(--teal-2)';
+    });
+  });
+
+  /* ---------- calc ---------- */
+  var calcOut = document.getElementById('calcOut');
+  document.getElementById('calcBtns').addEventListener('click', function (ev) {
+    var b = ev.target.closest('button[data-z]');
+    if (!b) return;
+    Array.prototype.forEach.call(this.querySelectorAll('button'), function (x) { x.classList.remove('on'); });
+    b.classList.add('on');
+    var e = byZ[+b.getAttribute('data-z')];
+    if (!e[10]) { calcOut.innerHTML = 'التوزيع الإلكتروني مش معروض للعنصر ده هنا.'; return; }
+    var parts = e[10].split(',');
+    var last = parts[parts.length - 1];
+    var glabel = GLAB[e[6]] || '';
+    calcOut.innerHTML =
+      '<b>' + e[2] + ' (' + e[1] + ')</b> — عدده الذري ' + ar(e[0]) + '<br>' +
+      'التوزيع الإلكتروني: <span class="cfgline">' + e[10] + '</span><br>' +
+      'عدد المستويات = ' + ar(parts.length) + ' ← الدورة <b>' + ar(e[5]) + '</b><br>' +
+      'إلكترونات المستوى الأخير = ' + ar(last) + ' ← المجموعة <b>' + glabel + '</b>' +
+      (FAMOUS[e[6]] ? ' (' + FAMOUS[e[6]] + ')' : '');
+  });
+
+  /* ---------- quiz ---------- */
+  var QS = [
+ {
+  "q": "إزاي العناصر مرتبة في الجدول الدوري الحديث؟",
+  "opts": [
+   {
+    "t": "حسب العدد الذري، من الأصغر للأكبر",
+    "ok": true,
+    "why": "صح. الترتيب بالعدد الذري (عدد البروتونات) تصاعديًا من ١ لـ ١١٨."
+   },
+   {
+    "t": "حسب الكتلة الذرية",
+    "ok": false,
+    "why": "الكتلة الذرية كانت أساس ترتيب قديم. الجدول الحديث بيعتمد على العدد الذري."
+   },
+   {
+    "t": "حسب الحالة الفيزيائية",
+    "ok": false,
+    "why": "الحالة الفيزيائية بتتغير بالحرارة والضغط، فمينفعش تكون أساس ترتيب ثابت."
+   },
+   {
+    "t": "حسب لون العنصر",
+    "ok": false,
+    "why": "اللون مش خاصية أساسية للعناصر أصلًا."
+   }
+  ]
+ },
+ {
+  "q": "عنصر عدده الذري ١١. كام بروتون في ذرته؟",
+  "opts": [
+   {
+    "t": "١١",
+    "ok": true,
+    "why": "صح. العدد الذري هو عدد البروتونات نفسه. وطالما الذرة متعادلة، عدد الإلكترونات كمان ١١."
+   },
+   {
+    "t": "١٢",
+    "ok": false,
+    "why": "١٢ ده رقم مقارب لعدده الكتلي مش لعدد البروتونات."
+   },
+   {
+    "t": "١٠",
+    "ok": false,
+    "why": "العدد الذري بيتحدد بالبروتونات، ومفيش طرح هنا."
+   },
+   {
+    "t": "٢٣",
+    "ok": false,
+    "why": "٢٣ هو العدد الكتلي (بروتونات + نيوترونات) مش عدد البروتونات."
+   }
+  ]
+ },
+ {
+  "q": "رقم الدورة اللي بيقع فيها العنصر بيساوي إيه؟",
+  "opts": [
+   {
+    "t": "عدد مستويات الطاقة اللي فيها إلكترونات",
+    "ok": true,
+    "why": "صح. مثلاً الصوديوم ٢,٨,١ عنده ٣ مستويات ← الدورة الثالثة."
+   },
+   {
+    "t": "عدد الإلكترونات في المستوى الأخير",
+    "ok": false,
+    "why": "ده رقم المجموعة (للمجموعات من 1A لـ 8A) مش رقم الدورة."
+   },
+   {
+    "t": "عدد النيوترونات",
+    "ok": false,
+    "why": "النيوترونات بتدخل في العدد الكتلي، وملهاش علاقة برقم الدورة."
+   },
+   {
+    "t": "عدد البروتونات",
+    "ok": false,
+    "why": "عدد البروتونات هو العدد الذري، وهو اللي بيحدد ترتيب العنصر مش رقم دورته."
+   }
+  ]
+ },
+ {
+  "q": "رقم المجموعة (للمجموعات من 1A لـ 8A) بيساوي إيه؟",
+  "opts": [
+   {
+    "t": "عدد الإلكترونات في مستوى الطاقة الأخير",
+    "ok": true,
+    "why": "صح. الكلور ٢,٨,٧ ← آخر مستوى فيه ٧ إلكترونات ← المجموعة 7A."
+   },
+   {
+    "t": "عدد مستويات الطاقة",
+    "ok": false,
+    "why": "ده رقم الدورة. المجموعة بتتحسب من إلكترونات المستوى الأخير."
+   },
+   {
+    "t": "العدد الكتلي ناقص العدد الذري",
+    "ok": false,
+    "why": "الناتج ده هو عدد النيوترونات، وملهوش علاقة برقم المجموعة."
+   },
+   {
+    "t": "عدد الإلكترونات كلها في الذرة",
+    "ok": false,
+    "why": "عدد الإلكترونات الكلي = العدد الذري، وده بيكبر في نفس المجموعة مع كل دورة."
+   }
+  ]
+ },
+ {
+  "q": "الصوديوم Na عدده الذري ١١ وتوزيعه ٢,٨,١. هو فين في الجدول؟",
+  "opts": [
+   {
+    "t": "الدورة ٣ والمجموعة 1A",
+    "ok": true,
+    "why": "صح. ٣ مستويات ← الدورة الثالثة، وآخر مستوى فيه إلكترون واحد ← المجموعة 1A."
+   },
+   {
+    "t": "الدورة ١ والمجموعة 3A",
+    "ok": false,
+    "why": "مقلوب: المستويات بتدي الدورة (٣)، والإلكترون الأخير بيدي المجموعة (١)."
+   },
+   {
+    "t": "الدورة ٢ والمجموعة 1A",
+    "ok": false,
+    "why": "الدورة بتتحدد بعدد المستويات اللي فيها إلكترونات، والصوديوم عنده ٣ مش ٢."
+   },
+   {
+    "t": "الدورة ٣ والمجموعة 3A",
+    "ok": false,
+    "why": "آخر مستوى فيه إلكترون واحد بس، فالمجموعة 1A مش 3A."
+   }
+  ]
+ },
+ {
+  "q": "الكلور Cl عدده الذري ١٧ وتوزيعه ٢,٨,٧. هو فين؟",
+  "opts": [
+   {
+    "t": "الدورة ٣ والمجموعة 7A",
+    "ok": true,
+    "why": "صح. ٣ مستويات ← الدورة ٣، و٧ إلكترونات في الأخير ← المجموعة 7A (الهالوجينات)."
+   },
+   {
+    "t": "الدورة ٧ والمجموعة 3A",
+    "ok": false,
+    "why": "الأرقام مقلوبة: ٣ دورات و٧ إلكترونات في المستوى الأخير."
+   },
+   {
+    "t": "الدورة ٣ والمجموعة 3A",
+    "ok": false,
+    "why": "آخر مستوى فيه ٧ إلكترونات مش ٣، فالمجموعة 7A."
+   },
+   {
+    "t": "الدورة ٢ والمجموعة 7A",
+    "ok": false,
+    "why": "الكلور عنده ٣ مستويات، فدورته الثالثة."
+   }
+  ]
+ },
+ {
+  "q": "العناصر الانتقالية (الفئة d) مكانها فين؟",
+  "opts": [
+   {
+    "t": "في منتصف الجدول، وكلها فلزات، وتبدأ من الدورة الرابعة",
+    "ok": true,
+    "why": "صح. الفئة d بتشغل منتصف الجدول، وبتتكوّن من ١٠ مجموعات، وبتظهر من الدورة الرابعة."
+   },
+   {
+    "t": "على يمين الجدول، وكلها لافلزات",
+    "ok": false,
+    "why": "يمين الجدول ده مكان الفئة p. والانتقالية كلها فلزات."
+   },
+   {
+    "t": "أسفل الجدول في سلسلتين",
+    "ok": false,
+    "why": "ده مكان الفئة f (اللانثانيدات والأكتينيدات)."
+   },
+   {
+    "t": "في الدورة الأولى بس",
+    "ok": false,
+    "why": "الدورة الأولى فيها عنصرين بس: الهيدروجين والهيليوم."
+   }
+  ]
+ },
+ {
+  "q": "الفئة f (اللانثانيدات والأكتينيدات) بتقع فين؟",
+  "opts": [
+   {
+    "t": "أسفل الجدول في سلسلتين، وكل عناصرها فلزات",
+    "ok": true,
+    "why": "صح. سلسلة اللانثانيدات وسلسلة الأكتينيدات، وكلها فلزات."
+   },
+   {
+    "t": "في منتصف الجدول",
+    "ok": false,
+    "why": "المنتصف ده للفئة d (الفلزات الانتقالية)."
+   },
+   {
+    "t": "على يمين الجدول مع اللافلزات",
+    "ok": false,
+    "why": "اليمين ده للفئة p، والفئة f كلها فلزات."
+   },
+   {
+    "t": "فوق الجدول",
+    "ok": false,
+    "why": "مفيش فئة فوق الجدول؛ الفئة f تحت خالص."
+   }
+  ]
+ },
+ {
+  "q": "أشباه الفلزات بتقع فين في الجدول؟",
+  "opts": [
+   {
+    "t": "على الحد الفاصل بين الفلزات واللافلزات",
+    "ok": true,
+    "why": "صح. زي البورون والسيليكون والجرمانيوم والزرنيخ والأنتيمون والتيلوريوم."
+   },
+   {
+    "t": "كلها على شمال الجدول",
+    "ok": false,
+    "why": "الشمال مكان الفلزات. أشباه الفلزات على الخط الفاصل بين النوعين."
+   },
+   {
+    "t": "في المجموعة الصفرية",
+    "ok": false,
+    "why": "المجموعة الصفرية دي الفلزات النبيلة."
+   },
+   {
+    "t": "أسفل الجدول",
+    "ok": false,
+    "why": "تحت الجدول دي الفئة f."
+   }
+  ]
+ },
+ {
+  "q": "علل: أشباه الفلزات مينفعش نعرفها من توزيعها الإلكتروني.",
+  "opts": [
+   {
+    "t": "لأن عدد الإلكترونات في المستوى الأخير بيختلف من عنصر للتاني فيها",
+    "ok": true,
+    "why": "صح. عشان كده مفيش قاعدة واحدة للتوزيع الإلكتروني تجمعهم."
+   },
+   {
+    "t": "لأنها كلها غازات",
+    "ok": false,
+    "why": "أشباه الفلزات مواد صلبة عمومًا، وده مش سبب المشكلة."
+   },
+   {
+    "t": "لأنها مش موجودة في الجدول",
+    "ok": false,
+    "why": "بالعكس، هي موجودة وعلى الحد الفاصل."
+   },
+   {
+    "t": "لأن عددها كبير جدًا",
+    "ok": false,
+    "why": "عددها ٧ عناصر بس، والسبب الحقيقي هو اختلاف إلكترونات المستوى الأخير."
+   }
+  ]
+ },
+ {
+  "q": "الفلزات النبيلة (المجموعة الصفرية) — ليه مش بتتفاعل بسهولة؟",
+  "opts": [
+   {
+    "t": "لأن مستوى طاقتها الأخير كامل بالتوزيع s²p⁶ (ما عدا الهيليوم 1s²)",
+    "ok": true,
+    "why": "صح. المستوى الكامل معناه إن الذرة مستقرة ومش محتاجة تكسب أو تفقد إلكترونات."
+   },
+   {
+    "t": "لأنها كلها فلزات قوية",
+    "ok": false,
+    "why": "هي أصلًا مش فلزات بالمعنى العادي، والسبب هو اكتمال مستوى الطاقة."
+   },
+   {
+    "t": "لأن عددها قليل",
+    "ok": false,
+    "why": "عدد العناصر مش سبب لعدم التفاعل."
+   },
+   {
+    "t": "لأنها تقع أسفل الجدول",
+    "ok": false,
+    "why": "مكانها في المجموعة الصفرية على اليمين، وده مش سبب الخمول."
+   }
+  ]
+ },
+ {
+  "q": "أي وصف صح للهالوجينات (المجموعة 7A)؟",
+  "opts": [
+   {
+    "t": "كلها لافلزات: اليود صلب، البروم سائل، الفلور والكلور غازات",
+    "ok": true,
+    "why": "صح. ده وصف الكتاب بالحرف."
+   },
+   {
+    "t": "كلها فلزات صلبة",
+    "ok": false,
+    "why": "الهالوجينات كلها لافلزات، وفيها سائل وغازات كمان."
+   },
+   {
+    "t": "كلها غازات",
+    "ok": false,
+    "why": "اليود صلب والبروم سائل، فمش كلها غازات."
+   },
+   {
+    "t": "كلها سائلة",
+    "ok": false,
+    "why": "البروم بس هو السائل فيها."
+   }
+  ]
+ },
+ {
+  "q": "فلزات الأقلاء (المجموعة 1A) — أي وصف صح؟",
+  "opts": [
+   {
+    "t": "إلكترون واحد في المستوى الأخير، وكلها صلبة ما عدا الهيدروجين غاز",
+    "ok": true,
+    "why": "صح. عشان كده تكافؤها ١ وبتفقد الإلكترون ده بسهولة."
+   },
+   {
+    "t": "إلكترونان في المستوى الأخير",
+    "ok": false,
+    "why": "ده وصف فلزات الأقلاء الأرضية (2A)."
+   },
+   {
+    "t": "كلها غازات",
+    "ok": false,
+    "why": "كلها صلبة ما عدا الهيدروجين."
+   },
+   {
+    "t": "سبعة إلكترونات في المستوى الأخير",
+    "ok": false,
+    "why": "ده وصف الهالوجينات (7A)."
+   }
+  ]
+ },
+ {
+  "q": "العنصرين اللي حالتهم سائلة في درجة حرارة الغرفة؟",
+  "opts": [
+   {
+    "t": "الزئبق والبروم",
+    "ok": true,
+    "why": "صح. Hg و Br — وهما العنصران السائلان الوحيدان."
+   },
+   {
+    "t": "الحديد والزئبق",
+    "ok": false,
+    "why": "الحديد صلب في درجة حرارة الغرفة."
+   },
+   {
+    "t": "البروم والكلور",
+    "ok": false,
+    "why": "الكلور غاز في درجة حرارة الغرفة."
+   },
+   {
+    "t": "الزئبق والرصاص",
+    "ok": false,
+    "why": "الرصاص صلب، رغم إنه بينصهر عند درجة حرارة مش عالية."
+   }
+  ]
+ },
+ {
+  "q": "في خلية عنصر مكتوب ١٧ فوق الرمز و٣٥ تحت الرمز. الرقم ٣٥ بيعبّر عن إيه؟",
+  "opts": [
+   {
+    "t": "العدد الكتلي (بروتونات + نيوترونات)",
+    "ok": true,
+    "why": "صح. الرقم اللي فوق هو العدد الذري، واللي تحت هو العدد الكتلي."
+   },
+   {
+    "t": "العدد الذري",
+    "ok": false,
+    "why": "العدد الذري هو اللي فوق (١٧). اللي تحت هو العدد الكتلي."
+   },
+   {
+    "t": "عدد الإلكترونات في المستوى الأخير",
+    "ok": false,
+    "why": "ده بيتعرف من التوزيع الإلكتروني، مش من الخلية."
+   },
+   {
+    "t": "رقم المجموعة",
+    "ok": false,
+    "why": "رقم المجموعة مكتوب فوق الأعمدة، مش داخل الخلية."
+   }
+  ]
+ },
+ {
+  "q": "تكافؤ عنصر في المجموعة 6A كام؟",
+  "opts": [
+   {
+    "t": "٢",
+    "ok": true,
+    "why": "صح. تكافؤ 5A لـ 7A = ٨ ناقص عدد إلكترونات المستوى الأخير: ٨ − ٦ = ٢."
+   },
+   {
+    "t": "٦",
+    "ok": false,
+    "why": "٦ ده عدد إلكترونات المستوى الأخير. التكافؤ هنا = ٨ − ٦."
+   },
+   {
+    "t": "٨",
+    "ok": false,
+    "why": "٨ ده رقم مجموعة الفلزات النبيلة، وتكافؤها صفر."
+   },
+   {
+    "t": "١",
+    "ok": false,
+    "why": "التكافؤ ١ بيكون في المجموعة 1A أو 7A."
+   }
+  ]
+ },
+ {
+  "q": "أنهي مجموعة تكافؤ عناصرها صفر؟",
+  "opts": [
+   {
+    "t": "المجموعة الصفرية (الفلزات النبيلة)",
+    "ok": true,
+    "why": "صح. مستوى طاقتها الأخير كامل، فمش محتاجة إلكترونات، وتكافؤها صفر."
+   },
+   {
+    "t": "المجموعة 1A",
+    "ok": false,
+    "why": "تكافؤ 1A = ١ (إلكترون واحد مفرد)."
+   },
+   {
+    "t": "المجموعة 7A",
+    "ok": false,
+    "why": "تكافؤ 7A = ١ برضه، لكن بطريقة الكسب مش الفقد."
+   },
+   {
+    "t": "المجموعة 4A",
+    "ok": false,
+    "why": "تكافؤ 4A = ٤."
+   }
+  ]
+ }
+];
+  LSN.quiz(document.getElementById('quizHost'), QS, { key: 'periodic' });
+
+  paint();
+})();
+</script>
+</body>
+</html>
