@@ -548,16 +548,17 @@
     });
     var sel = document.querySelector('.cell.sel');
     if (sel) sel.classList.add('sel');
-    // لو الفلتر خلى أول عنصر برّه الشاشة، قرّب الجدول عليه
-    if (active && !state.q) {
-      var first = E.filter(match)[0];
-      if (first) {
-        var c = cells[first[0]], box = c.parentNode;
-        var cr = c.getBoundingClientRect(), br = box.getBoundingClientRect();
-        if (cr.left < br.left || cr.right > br.right) {
-          box.scrollLeft += (cr.left - br.left) - (box.clientWidth / 2 - cr.width / 2);
-        }
-      }
+    if (active && !state.q) revealFirstHi();
+  }
+
+  // لو الفلتر خلى أول عنصر مظلل برّه الشاشة، قرّب الجدول عليه
+  function revealFirstHi() {
+    var box = document.querySelector('.pt-scroll');
+    var c = document.querySelector('.cell.hi');
+    if (!box || !c) return;
+    var cr = c.getBoundingClientRect(), br = box.getBoundingClientRect();
+    if (cr.left < br.left || cr.right > br.right) {
+      box.scrollLeft += (cr.left - br.left) - (box.clientWidth / 2 - cr.width / 2);
     }
   }
 
@@ -571,6 +572,7 @@
       var v = b.getAttribute(attr);
       state[key] = (key === 'type') ? v : ((key === 'grp' && v === 'b') ? 'b' : Number(v));
       paint();
+      revealFirstHi();
     });
   }
   chipGroup('typeBar', 'data-type', 'type');
