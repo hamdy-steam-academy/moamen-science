@@ -558,7 +558,7 @@
       Array.prototype.forEach.call(bar.querySelectorAll('.chip'), function (x) { x.classList.remove('on'); });
       b.classList.add('on');
       var v = b.getAttribute(attr);
-      state[key] = (key === 'grp' && v === 'b') ? 'b' : Number(v);
+      state[key] = (key === 'type') ? v : ((key === 'grp' && v === 'b') ? 'b' : Number(v));
       paint();
     });
   }
