@@ -144,7 +144,7 @@ main{max-width:var(--max);margin:0 auto;padding:14px 14px 30px}
 .cell.ml{background:var(--c-ml-bg);border-color:#cdb3e2}
 .cell.ng{background:var(--c-ng-bg);border-color:#b3cbe6}
 .cell.ph{background:transparent;border:1px dashed var(--line-2);cursor:default}
-.cell.ph .lb{font-size:.42rem;font-weight:800;color:var(--muted);line-height:1.2;text-align:center}
+.cell.ph .lb{font-size:.55rem;font-weight:800;color:#7d8a99;line-height:1.15;text-align:center;letter-spacing:-.02em;white-space:nowrap}
 .cell.sel{box-shadow:0 0 0 2px var(--navy) inset,0 4px 12px rgba(13,42,69,.25);transform:translateY(-1px);z-index:2}
 .cell.dim{opacity:.22}
 .cell.hi{box-shadow:0 0 0 2px var(--gold-2) inset;z-index:1}
