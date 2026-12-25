@@ -1,0 +1,1754 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>مؤمن · علوم — نظام الشمس والأرض</title>
+<meta name="description" content="درس تفاعلي في علوم أولى إعدادي: المجموعة الشمسية، الكواكب الصخرية والغازية، دوران الأرض، الحركة الظاهرية للشمس، والفصول الأربعة — بثلاث محاكاة يتحكم فيها الطالب وتدريبات تصحّح نفسها. إعداد د. محمد حمدي">
+<meta name="theme-color" content="#0d2a45">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%230d2a45'/%3E%3Ccircle cx='32' cy='32' r='9' fill='%23e3a33c'/%3E%3Cellipse cx='32' cy='32' rx='24' ry='10' fill='none' stroke='%23e3a33c' stroke-width='2' transform='rotate(-22 32 32)'/%3E%3Ccircle cx='52' cy='25' r='4' fill='%233aa39a'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="lesson.css?v=2">
+<style>
+/* ============ عناصر خاصة بالدرس ============ */
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0 0}
+.chips span{font-size:.74rem;font-weight:800;color:var(--navy);background:rgba(255,255,255,.14);
+  border:1px solid rgba(246,242,231,.3);border-radius:99px;padding:4px 11px}
+.hero .cta{display:inline-flex;align-items:center;gap:8px;margin-top:14px;text-decoration:none;
+  background:linear-gradient(180deg,#e3a33c,#c07a1f);color:#22160a;font-weight:900;font-size:.92rem;
+  border-radius:14px;padding:11px 20px;box-shadow:0 8px 20px rgba(0,0,0,.22)}
+.hero .cta:active{transform:scale(.98)}
+
+/* فهرس لاصق */
+.toc{position:sticky;top:52px;z-index:35;display:flex;gap:6px;overflow-x:auto;padding:9px 0 8px;
+  background:linear-gradient(180deg,rgba(247,243,233,.97),rgba(247,243,233,.9));
+  border-bottom:1px solid var(--line);scrollbar-width:none;margin:0 -14px 0;padding-inline:14px}
+.toc::-webkit-scrollbar{display:none}
+.toc a{flex:0 0 auto;text-decoration:none;font-size:.76rem;font-weight:800;color:var(--ink-2);
+  border:1.5px solid var(--line-2);background:var(--card);border-radius:99px;padding:5px 11px;white-space:nowrap}
+.toc a.on{background:var(--navy);border-color:var(--navy);color:#fff}
+
+/* بطاقات وشرح */
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px 15px;
+  box-shadow:var(--sh);margin:12px 0}
+.card h3{font-size:1rem;color:var(--navy);margin:0 0 6px}
+.card p{font-size:.92rem;color:var(--ink-2);line-height:1.85}
+.card p+p{margin-top:7px}
+.en{font-weight:700;color:var(--teal-2);font-size:.86em;direction:ltr;display:inline-block}
+.lead{font-size:.96rem;color:var(--ink-2);line-height:1.9}
+.keybox{background:linear-gradient(180deg,#fdf7ea,#fbf0dc);border:1px solid #ecd9b4;border-radius:var(--r);
+  padding:12px 14px;margin:12px 0;font-size:.92rem;line-height:1.85;color:#5a4213}
+.keybox b{color:#8a5c10}
+.warnbox{background:#fcebe8;border:1px solid #f0c9c2;border-radius:var(--r);padding:12px 14px;margin:12px 0;
+  font-size:.9rem;line-height:1.8;color:#7d2119}
+.warnbox b{color:var(--bad)}
+.steps{display:grid;gap:9px;margin:12px 0}
+.step-i{display:flex;gap:10px;align-items:flex-start;background:var(--card);border:1px solid var(--line);
+  border-radius:14px;padding:10px 12px;box-shadow:var(--sh)}
+.step-i i{flex:0 0 26px;width:26px;height:26px;border-radius:50%;background:var(--teal-soft);color:var(--teal-2);
+  display:grid;place-items:center;font-weight:900;font-style:normal;font-size:.82rem}
+.step-i div{font-size:.9rem;line-height:1.8;color:var(--ink-2)}
+.step-i b{color:var(--navy)}
+
+/* صور */
+figure{margin:12px 0;border-radius:var(--r);overflow:hidden;background:#0b1a28;border:1px solid var(--line)}
+figure img{display:block;width:100%;height:auto}
+figure figcaption{font-size:.72rem;color:#a9bccb;padding:7px 11px;background:#0b1a28;line-height:1.6}
+figure figcaption a{color:#e3a33c;text-decoration:none}
+.pgal{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:12px 0}
+.pgal figure{margin:0;background:#08131d;text-align:center}
+.pgal figcaption{font-size:.66rem;padding:5px 3px;text-align:center}
+
+/* المحاكاة */
+.sim{background:linear-gradient(170deg,#0a1c2c,#0d2a45 60%,#123a5c);border-radius:var(--r-lg);
+  padding:12px;box-shadow:var(--sh-2);margin:14px 0;color:#e8eef4;position:relative;overflow:hidden}
+.sim-h{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}
+.sim-h b{font-size:.86rem;color:#fff}
+.sim-h span{font-size:.68rem;font-weight:800;color:#9fb3c4;background:rgba(255,255,255,.08);
+  border-radius:99px;padding:3px 9px}
+.sim canvas{display:block;width:100%;height:auto;border-radius:14px;background:#04101a}
+.sim-ctl{margin-top:10px;display:grid;gap:9px}
+.sim-ctl label{font-size:.74rem;font-weight:800;color:#b9cbd9;display:flex;justify-content:space-between;gap:8px}
+.sim-ctl label b{color:#ffd27a;font-weight:900}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:26px;background:transparent;margin:0}
+input[type=range]::-webkit-slider-runnable-track{height:6px;border-radius:99px;
+  background:linear-gradient(90deg,#2c5d80,#3f8fa8)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:22px;height:22px;border-radius:50%;
+  background:#e3a33c;border:3px solid #0d2a45;margin-top:-8px;box-shadow:0 2px 8px rgba(0,0,0,.5)}
+input[type=range]::-moz-range-track{height:6px;border-radius:99px;background:#2c5d80}
+input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:#e3a33c;border:3px solid #0d2a45}
+.sim-btns{display:flex;gap:7px;flex-wrap:wrap}
+.sim-btns button{flex:1 1 auto;min-width:74px;font-family:inherit;font-size:.78rem;font-weight:800;
+  border-radius:11px;padding:8px 10px;border:1px solid rgba(255,255,255,.18);
+  background:rgba(255,255,255,.09);color:#eaf2f8}
+.sim-btns button.on{background:#e3a33c;color:#22160a;border-color:#e3a33c}
+.sim-btns button:active{transform:scale(.97)}
+.sim-note{font-size:.72rem;color:#9fb3c4;line-height:1.7;margin-top:8px}
+
+/* جدول الكواكب */
+.tblwrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:12px -14px;padding:0 14px 6px}
+table.pdata{border-collapse:collapse;width:100%;min-width:620px;font-size:.78rem;background:var(--card);
+  border-radius:var(--r);overflow:hidden;box-shadow:var(--sh)}
+table.pdata th,table.pdata td{padding:8px 9px;text-align:center;border-bottom:1px solid var(--line);white-space:nowrap}
+table.pdata thead th{background:var(--navy);color:#fff;font-size:.72rem;font-weight:800;line-height:1.5;position:sticky;top:0}
+table.pdata tbody tr:nth-child(even){background:#fbf8f1}
+table.pdata td.nm{font-weight:800;color:var(--navy);text-align:right}
+table.pdata .rocky{color:#9a5b16}
+table.pdata .gas{color:#1c6b8a}
+table.pdata tbody tr:hover{background:var(--gold-soft)}
+.siminfo{font-size:.78rem;font-weight:800;color:#b9cbd9;background:rgba(255,255,255,.07);border-radius:11px;
+  padding:8px 11px;margin-top:9px;line-height:1.8;text-align:center}
+.siminfo b{color:#ffd27a}
+@media (max-width:640px){
+  .tblwrap{margin:12px 0;padding:0}
+  table.pdata{min-width:0;background:transparent;box-shadow:none;border-radius:0}
+  table.pdata thead{display:none}
+  table.pdata tbody tr{display:grid;grid-template-columns:1fr 1fr;gap:5px 12px;background:var(--card);
+    border:1px solid var(--line);border-radius:14px;padding:10px 12px;margin-bottom:9px;box-shadow:var(--sh)}
+  table.pdata tbody tr:nth-child(even){background:var(--card)}
+  table.pdata td{border:0;padding:0;text-align:right;white-space:normal;font-size:.84rem;
+    display:flex;justify-content:space-between;align-items:baseline;gap:6px}
+  table.pdata td:before{content:attr(data-l);color:var(--muted);font-size:.68rem;font-weight:700}
+  table.pdata td.nm{grid-column:1/-1;font-size:.98rem;border-bottom:1px dashed var(--line);
+    padding-bottom:6px;margin-bottom:3px;justify-content:flex-start;align-items:center;gap:8px}
+  table.pdata td.nm:before{content:""}
+}
+
+/* مقارنة الأحجام */
+.sizebars{display:grid;gap:8px;margin:12px 0}
+.sb{display:grid;grid-template-columns:76px 1fr 62px;align-items:center;gap:8px;font-size:.76rem;font-weight:800}
+.sb .bar{height:14px;border-radius:99px;background:linear-gradient(90deg,#e3a33c,#c07a1f)}
+.sb.g .bar{background:linear-gradient(90deg,#3f8fa8,#2c5d80)}
+.sb .v{color:var(--muted);font-size:.7rem;text-align:left;direction:ltr}
+
+/* ترتيب الكواكب */
+.ordwrap{display:grid;gap:10px}
+.pool{display:flex;flex-wrap:wrap;gap:7px}
+.pool button{font-family:inherit;font-size:.8rem;font-weight:800;border-radius:99px;padding:7px 13px;
+  border:1.5px solid var(--line-2);background:var(--card);color:var(--navy)}
+.pool button.used{opacity:.32;text-decoration:line-through}
+.pool button:active{transform:scale(.96)}
+.slots{display:grid;grid-template-columns:repeat(8,1fr);gap:5px}
+.slot{aspect-ratio:1;border-radius:11px;border:1.5px dashed var(--line-2);background:#fbf8f1;
+  display:grid;place-items:center;font-size:.62rem;font-weight:800;color:var(--muted);text-align:center;padding:2px;line-height:1.2}
+.slot.filled{border-style:solid;background:var(--teal-soft);color:var(--teal-2);border-color:#9dd3c9}
+.slot.bad{background:var(--bad-soft);border-color:#e0a9a2;color:var(--bad)}
+.ordmsg{font-size:.84rem;font-weight:800;margin-top:8px;min-height:22px}
+
+/* شريط المجموعة الشمسية */
+.strip{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.strip-in{display:flex;align-items:flex-end;gap:10px;padding:6px 2px 10px;min-width:max-content}
+.pl{display:flex;flex-direction:column;align-items:center;gap:3px;width:76px;text-align:center}
+.pl .disc{width:60px;height:60px;border-radius:50%;overflow:hidden;background:#08131d;border:1px solid var(--line-2);display:grid;place-items:center;box-shadow:0 2px 8px rgba(13,42,69,.18)}
+.pl .disc img{width:100%;height:100%;object-fit:cover;display:block}
+.pl b{font-size:.72rem;color:var(--navy);line-height:1.2}
+.pl small{font-size:.6rem;color:var(--muted);direction:ltr;font-weight:700;line-height:1.2}
+.pl em{font-size:.58rem;color:var(--gold);font-style:normal;font-weight:800}
+.pl.sun .sun-disc{width:64px;height:64px;border:0;background:radial-gradient(circle at 40% 35%,#fff6d0,#ffcf5c 45%,#f29d21 78%,#d97c0f);box-shadow:0 0 26px rgba(255,190,70,.55)}
+
+/* تصنيف المحاصيل */
+.bins{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}
+.bin{background:var(--card);border:1.5px dashed var(--line-2);border-radius:var(--r);padding:10px;min-height:118px}
+.bin h4{font-size:.82rem;color:var(--navy);margin:0 0 8px;display:flex;justify-content:space-between}
+.bin .got{display:flex;flex-wrap:wrap;gap:6px}
+.bin.summer{border-color:#e7c79a;background:#fdf7ea}
+.bin.winter{border-color:#a9cfe0;background:#eef7fb}
+.crop{display:flex;flex-direction:column;align-items:center;gap:4px;width:92px;background:var(--card);
+  border:1px solid var(--line);border-radius:12px;padding:5px;box-shadow:var(--sh);cursor:pointer}
+.crop img{width:82px;height:62px;object-fit:cover;border-radius:8px;display:block}
+.crop span{font-size:.72rem;font-weight:800;color:var(--navy)}
+.crop.pick{border-color:var(--gold-2);box-shadow:0 0 0 3px rgba(227,163,60,.3)}
+.crop.ok{border-color:#9dd3c9;background:var(--teal-soft)}
+.crop.no{border-color:#e0a9a2;background:var(--bad-soft)}
+.croppool{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.hintline{font-size:.8rem;color:var(--muted);font-weight:700;margin:6px 0 0}
+
+/* التدريبات */
+.qwrap{background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);padding:14px;
+  box-shadow:var(--sh);margin:12px 0}
+.timerbar{display:flex;align-items:center;justify-content:space-between;gap:10px;
+  background:var(--navy);color:#fff;border-radius:14px;padding:9px 13px;margin:0 0 12px;font-size:.8rem;font-weight:800}
+.timerbar .t{font-variant-numeric:tabular-nums;color:#ffd27a;font-size:1rem}
+.timerbar button{font-family:inherit;font-size:.74rem;font-weight:900;border-radius:10px;padding:6px 11px;
+  border:0;background:#e3a33c;color:#22160a}
+.misslist{display:grid;gap:8px;margin:10px 0}
+.misslist div{font-size:.84rem;line-height:1.8;background:var(--bad-soft);border:1px solid #f0c9c2;
+  border-radius:12px;padding:9px 11px;color:#6d1c15}
+.misslist b{color:var(--bad)}
+.certwrap{margin:14px 0}
+.cert{background:linear-gradient(160deg,#fffdf7,#f7efdd);border:2px solid #d9b978;border-radius:18px;
+  padding:18px 16px;text-align:center;box-shadow:var(--sh-2);position:relative;overflow:hidden}
+.cert:before{content:"";position:absolute;inset:8px;border:1px solid #e7d4ab;border-radius:12px;pointer-events:none}
+.cert .ct{font-size:.7rem;font-weight:900;letter-spacing:1.5px;color:#a5813c}
+.cert h3{font-size:1.16rem;color:var(--navy);margin:8px 0 4px}
+.cert .nm{font-size:1.3rem;font-weight:900;color:#8a5c10;margin:8px 0;border-bottom:1px dashed #d9b978;
+  display:inline-block;padding:0 14px 4px}
+.cert p{font-size:.8rem;color:#5f5140;line-height:1.8}
+.cert .sig{margin-top:12px;font-size:.82rem;font-weight:900;color:var(--navy)}
+.namebar{display:flex;gap:8px;margin:12px 0}
+.namebar input{flex:1;font-family:inherit;font-size:.92rem;padding:11px 13px;border-radius:12px;
+  border:1.5px solid var(--line-2);background:var(--card);color:var(--ink)}
+.namebar input:focus{outline:3px solid rgba(15,122,108,.25);border-color:var(--teal)}
+.srclist{display:grid;gap:8px;font-size:.78rem;color:var(--ink-2);line-height:1.8}
+.srclist a{color:var(--teal-2);word-break:break-all}
+.sec{scroll-margin-top:104px}
+.qtext{font-weight:800}
+.opt.picked{background:var(--gold-soft);border-color:var(--gold-2)}
+@media (max-width:430px){
+  .pgal{grid-template-columns:repeat(2,1fr)}
+  .slots{grid-template-columns:repeat(4,1fr)}
+  .sb{grid-template-columns:64px 1fr 54px}
+}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 40 40" fill="none">
+          <rect x="1" y="1" width="38" height="38" rx="11" fill="#0d2a45" stroke="rgba(227,163,60,.45)"/>
+          <circle cx="20" cy="20" r="6" fill="#e3a33c"/>
+          <ellipse cx="20" cy="20" rx="15" ry="6" stroke="#e3a33c" stroke-width="1.5" transform="rotate(-22 20 20)"/>
+          <circle cx="32" cy="15" r="2.6" fill="#3aa39a"/>
+        </svg>
+      </span>
+      <span class="brand-txt">
+        <b>مؤمن · علوم</b>
+        <small>أولى إعدادي · نظام الشمس والأرض</small>
+      </span>
+    </a>
+    <span class="top-sp"></span>
+    <a class="icon-btn" href="index.html" aria-label="كل الدروس">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+        <path d="M4 6h16M4 12h16M4 18h16"/>
+      </svg>
+    </a>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero">
+    <div class="hero-in">
+      <span class="kicker">الوحدة الثانية · الدرس الأول</span>
+      <h1>نظام الشمس والأرض</h1>
+      <p class="sub">من المجموعة الشمسية وترتيب الكواكب… لحد سبب الليل والنهار والفصول الأربعة. ٣ محاكاة تتحكم فيها بإيدك، وتدريبات بتصحّح نفسها.</p>
+      <div class="chips">
+        <span>٨ كواكب</span><span>٣ محاكاة</span><span>٢٢ سؤال</span><span>شهادة باسمك</span>
+      </div>
+      <a class="cta" href="#s1">ابدأ الدرس ↓</a>
+      <span class="credit">إعداد د. محمد حمدي</span>
+    </div>
+  </section>
+
+  <nav class="toc" id="toc" aria-label="فهرس الدرس">
+    <a href="#s1" class="on">١ · المجموعة الشمسية</a>
+    <a href="#s2">٢ · الكواكب</a>
+    <a href="#s3">٣ · الليل والنهار</a>
+    <a href="#s4">٤ · الفصول</a>
+    <a href="#s5">٥ · حركة الشمس</a>
+    <a href="#s6">٦ · المحاصيل</a>
+    <a href="#s7">٧ · تدرّب</a>
+    <a href="#s8">٨ · اختبر نفسك</a>
+    <a href="#s9">المصادر</a>
+  </nav>
+
+  <!-- ==================== ١ · المجموعة الشمسية ==================== -->
+  <section class="sec" id="s1">
+    <div class="sec-h">
+      <span class="num">١</span>
+      <div><h2>المجموعة الشمسية</h2><p>الشمس في النص، وحواليها ٨ كواكب بتلف في مدارات</p></div>
+    </div>
+
+    <p class="lead">الشمس <span class="en">(The Sun)</span> نجم، يعني جسم غازي كبير جدًا وبينوّر بنفسه ويبعت لنا ضوء وحرارة. وحواليها بتلف أجسام تانية، أهمها ٨ كواكب <span class="en">(Planets)</span>. الشمس وكل اللي بيلف حواليها اسمهم <b>المجموعة الشمسية</b> <span class="en">(Solar System)</span>.</p>
+
+    <div class="card">
+      <h3>ليه الكواكب ما بتتصادمش؟</h3>
+      <p>كل كوكب بيلف في <b>مدار</b> <span class="en">(Orbit)</span> خاص بيه، يعني مسار ثابت حوالين الشمس. وكل كوكب ليه سرعة مختلفة عن التاني، فكل واحد بيفضل في مداره ومحدش بيقطع طريق حد. الكواكب البعيدة بتحتاج وقت أطول بكتير علشان تلف لفة كاملة.</p>
+    </div>
+
+    <div class="card">
+      <h3>ترتيب الكواكب حسب البعد عن الشمس</h3>
+      <p>من الأقرب للأبعد: <b>عطارد ← الزهرة ← الأرض ← المريخ ← المشتري ← زحل ← أورانوس ← نبتون</b>. أول ٤ كواكب صغيرة وصخرية، وآخر ٤ كبار جدًا.</p>
+    </div>
+
+    <div class="tblwrap">
+      <div class="strip" id="strip"></div>
+    </div>
+
+    <div class="card">
+      <h3>جرّب بنفسك: رتّب الكواكب</h3>
+      <p class="hintline">اضغط على الكواكب بالترتيب من الأقرب للشمس إلى الأبعد عنها.</p>
+      <div class="ordwrap">
+        <div class="pool" id="ordPool"></div>
+        <div class="slots" id="ordSlots"></div>
+        <div class="ordmsg" id="ordMsg"></div>
+        <div class="sim-btns" style="margin-top:2px"><button type="button" id="ordReset" style="background:#fff;color:#0d2a45;border:1.5px solid var(--line-2)">ابدأ من جديد</button></div>
+      </div>
+    </div>
+
+    <div class="keybox">
+      <b>هل تعلم؟</b> بلوتو <span class="en">(Pluto)</span> كان بيتحسب الكوكب التاسع، لكن من سنة ٢٠٠٦ العلماء صنّفوه <b>كوكب قزم</b> <span class="en">(Dwarf planet)</span> لأنه صغير جدًا ومداره مليان أجسام تانية. فالمجموعة الشمسية بقت ٨ كواكب.
+    </div>
+  </section>
+
+  <!-- ==================== ٢ · الكواكب ==================== -->
+  <section class="sec" id="s2">
+    <div class="sec-h">
+      <span class="num">٢</span>
+      <div><h2>الكواكب: صخرية وغازية</h2><p>مين أكبر؟ مين أصغر؟ وليه في نوعين مختلفين؟</p></div>
+    </div>
+
+    <p class="lead">الكواكب مش كلها زي بعض. في <b>كواكب صخرية</b> <span class="en">(Rocky / Terrestrial planets)</span> سطحها صلب، وفي <b>كواكب غازية</b> <span class="en">(Gas giants)</span> ملهاش سطح صلب أصلًا.</p>
+
+    <div class="card">
+      <h3>الكواكب الصخرية: عطارد، الزهرة، الأرض، المريخ</h3>
+      <p>صغيرة الحجم، قريبة من الشمس، سطحها صلب (صخور ومعادن)، وكثافتها عالية، وعدد أقمارها قليل جدًا: عطارد والزهرة من غير أقمار، الأرض ليها قمر واحد، والمريخ ليه قمرين.</p>
+    </div>
+
+    <div class="pgal">
+      <figure><img src="assets/mercury.jpg" alt="كوكب عطارد" loading="lazy"><figcaption>عطارد<br>Mercury</figcaption></figure>
+      <figure><img src="assets/venus.jpg" alt="كوكب الزهرة" loading="lazy"><figcaption>الزهرة<br>Venus</figcaption></figure>
+      <figure><img src="assets/earth.jpg" alt="كوكب الأرض" loading="lazy"><figcaption>الأرض<br>Earth</figcaption></figure>
+      <figure><img src="assets/mars.jpg" alt="كوكب المريخ" loading="lazy"><figcaption>المريخ<br>Mars</figcaption></figure>
+    </div>
+
+    <div class="card">
+      <h3>الكواكب الغازية: المشتري، زحل — والجليدية: أورانوس، نبتون</h3>
+      <p>المشتري وزحل كواكب غازية عملاقة، وأورانوس ونبتون قريبين منهم في التكوين لكن بيتسموا <b>كواكب جليدية عملاقة</b> <span class="en">(Ice giants)</span> لأن جوّهم فيه مياه وأمونيا وميثان متجمدة. الأربعة كلهم ضخامي الحجم، ملهومش سطح صلب تقدر تقف عليه، وليهم حلقات <span class="en">(Rings)</span> وعدد كبير من الأقمار.</p>
+    </div>
+
+    <div class="pgal">
+      <figure><img src="assets/jupiter.jpg" alt="كوكب المشتري" loading="lazy"><figcaption>المشتري<br>Jupiter</figcaption></figure>
+      <figure><img src="assets/saturn.jpg" alt="كوكب زحل" loading="lazy"><figcaption>زحل<br>Saturn</figcaption></figure>
+      <figure><img src="assets/uranus.jpg" alt="كوكب أورانوس" loading="lazy"><figcaption>أورانوس<br>Uranus</figcaption></figure>
+      <figure><img src="assets/neptune.jpg" alt="كوكب نبتون" loading="lazy"><figcaption>نبتون<br>Neptune</figcaption></figure>
+    </div>
+
+    <div class="keybox">
+      <b>أكبر كوكب:</b> المشتري، قطره ١٤٢٬٩٨٤ كم — يعني حوالي ١١ مرة قطر الأرض.<br>
+      <b>أصغر كوكب:</b> عطارد، قطره ٤٬٨٧٩ كم — أصغر من الأرض بحوالي ٢٫٦ مرة.
+    </div>
+
+    <div class="card">
+      <h3>جدول الكواكب</h3>
+      <p class="hintline">الأرقام من بيانات وكالة ناسا (NASA Planetary Fact Sheet). اسحب الجدول يمين وشمال على الموبايل.</p>
+      <div class="tblwrap">
+        <table class="pdata">
+          <thead>
+            <tr>
+              <th>الكوكب</th>
+              <th>الكتلة<br><span style="font-weight:700;opacity:.8">×١٠²⁴ كجم</span></th>
+              <th>القطر<br><span style="font-weight:700;opacity:.8">كم</span></th>
+              <th>البعد عن الشمس<br><span style="font-weight:700;opacity:.8">مليون كم</span></th>
+              <th>زمن الدوران<br>حول المحور</th>
+              <th>زمن الدوران<br>حول الشمس</th>
+            </tr>
+          </thead>
+          <tbody id="pdata"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>قارن الأحجام</h3>
+      <p class="hintline">طول الشريط بيمثل قطر الكوكب بالنسبة للمشتري.</p>
+      <div class="sizebars" id="sizebars"></div>
+    </div>
+
+    <div class="warnbox">
+      <b>خد بالك:</b> الكواكب الصخرية <b>مش</b> معناها إنها كواكب صغيرة ومش مهمة — الأرض كوكب صخري وهي المكان الوحيد اللي نعرفه فيه حياة. والكواكب الغازية ملهاش سطح تقف عليه، فمش ممكن تهبط عليها.
+    </div>
+  </section>
+
+  <!-- ==================== ٣ · الليل والنهار ==================== -->
+  <section class="sec" id="s3">
+    <div class="sec-h">
+      <span class="num">٣</span>
+      <div><h2>الأرض بتلف حوالين محورها</h2><p>ومن هنا ييجي الليل والنهار</p></div>
+    </div>
+
+    <p class="lead">الأرض بتلف حوالين نفسها حوالين خط وهمي اسمه <b>محور الأرض</b> <span class="en">(Axis)</span>. المحور ده بيمر من القطب الشمالي <span class="en">(North Pole)</span> للقطب الجنوبي <span class="en">(South Pole)</span>.</p>
+
+    <div class="steps">
+      <div class="step-i"><i>١</i><div><b>اتجاه الدوران:</b> الأرض بتلف من <b>الغرب إلى الشرق</b> <span class="en">(from west to east)</span> — عكس اتجاه عقارب الساعة لو بصّيت من فوق القطب الشمالي.</div></div>
+      <div class="step-i"><i>٢</i><div><b>زمن الدورة:</b> لفة كاملة حوالين المحور بتاخد <b>٢٤ ساعة تقريبًا</b> (٢٣ ساعة و٥٦ دقيقة بالنسبة للنجوم) — وده اللي بنسميه <b>يوم</b> <span class="en">(Day)</span>.</div></div>
+      <div class="step-i"><i>٣</i><div><b>النتيجة:</b> النص اللي قدام الشمس بيكون <b>نهار</b>، والنص التاني بيكون <b>ليل</b>. وبما إن الأرض بتلف، كل نقطة على سطحها بتعدّي على الناحية النهارية والناحية الليلية بالتناوب، فيحصل <b>تعاقب الليل والنهار</b>.</div></div>
+    </div>
+
+    <div class="sim" id="sim1">
+      <div class="sim-h"><b>محاكاة ١ — ليل ونهار</b><span>حرّك السلايدر أو شغّل</span></div>
+      <canvas id="c1" width="720" height="430"></canvas>
+      <div class="sim-ctl">
+        <label>وقت اليوم في المدينة <b id="t1">١٢:٠٠ · نهار</b></label>
+        <input type="range" id="r1" min="0" max="24" step="0.02" value="12" aria-label="وقت اليوم">
+        <div class="sim-btns">
+          <button type="button" id="p1">▶ شغّل</button>
+          <button type="button" class="on" data-sp="1" id="sp1a">سرعة عادية</button>
+          <button type="button" data-sp="3" id="sp1b">سرعة سريعة</button>
+        </div>
+        <p class="sim-note">النقطة الحمرا مدينة على سطح الأرض. لما تكون في النص المضوّي يبقى نهار، ولما تلف للنص الضلمة يبقى ليل — من غير ما الأرض تتزحزح من مكانها.</p>
+      </div>
+    </div>
+
+    <div class="keybox">
+      <b>افتكر:</b> الأرض هي اللي بتلف، مش الشمس هي اللي بتلف حوالينا. إحنا بنحس إن الشمس بتتحرك علشان إحنا واقفين على أرض بتلف.
+    </div>
+  </section>
+
+  <!-- ==================== ٤ · الفصول ==================== -->
+  <section class="sec" id="s4">
+    <div class="sec-h">
+      <span class="num">٤</span>
+      <div><h2>الأرض بتلف حوالين الشمس والفصول</h2><p>ميل المحور ٢٣٫٥° هو السر كله</p></div>
+    </div>
+
+    <p class="lead">الأرض كمان بتلف حوالين <b>الشمس</b> مرة كل <b>٣٦٥ يوم وربع تقريبًا</b> — وده اللي بنسميه <b>سنة</b> <span class="en">(Year)</span>. ومحور الأرض <b>مايل</b> بزاوية <b>٢٣٫٥°</b> عن الخط العمودي على مستوى مدارها، والميل ده <b>اتجاهه ثابت في الفضاء</b> طول السنة.</p>
+
+    <div class="steps">
+      <div class="step-i"><i>١</i><div>علشان الميل ثابت، وقت ما الأرض تكون في ناحية من مدارها بيبقى القطب الشمالي <b>مايل ناحية الشمس</b>، فبتوصل أشعة الشمس ليه عمودية تقريبًا، والنهار بيطول → <b>صيف</b> في نصف الكرة الشمالي.</div></div>
+      <div class="step-i"><i>٢</i><div>وبعد نص سنة، الأرض تبقى في الناحية المقابلة، فالقطب الشمالي يبقى <b>مايل بعيد عن الشمس</b>، والأشعة بتوصل مايلة، والنهار بيقصر → <b>شتاء</b> في نصف الكرة الشمالي.</div></div>
+      <div class="step-i"><i>٣</i><div>فالنص الشمالي والنص الجنوبي دايمًا <b>متعاكسين</b>: لما يكون صيف عندنا، بيبقى شتاء عندهم — والعكس.</div></div>
+    </div>
+
+    <div class="sim" id="sim2">
+      <div class="sim-h"><b>محاكاة ٢ — مدار الأرض والفصول</b><span>٢٣٫٥°</span></div>
+      <canvas id="c2" width="720" height="470"></canvas>
+      <div class="sim-ctl">
+        <label>يوم في السنة <b id="t2">٢١ يونيو · صيف شمالًا</b></label>
+        <input type="range" id="r2" min="1" max="365" step="1" value="172" aria-label="يوم في السنة">
+        <div class="sim-btns">
+          <button type="button" id="p2">▶ شغّل السنة</button>
+          <button type="button" data-day="80">٢١ مارس</button>
+          <button type="button" data-day="172">٢١ يونيو</button>
+          <button type="button" data-day="266">٢٣ سبتمبر</button>
+          <button type="button" data-day="355">٢١ ديسمبر</button>
+        </div>
+        <div class="siminfo" id="info2"></div>
+        <p class="sim-note">بص على ميل المحور: بيفضل مايل في نفس الاتجاه طول السنة. اللي بيتغير هو مكان الأرض من الشمس، فبقى فيه ناحية القطب الشمالي قريبة من الشمس وناحية بيبعد عنها.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>يعني إيه «زاوية سقوط أشعة الشمس»؟</h3>
+      <p>لو الشمس عالية في السما، أشعتها بتوصل لمساحة صغيرة من الأرض وبتدفيها كويس (زي الصيف). ولو الشمس واطية، نفس كمية الضوء بتتوزع على مساحة أكبر فبتسخّن أقل (زي الشتاء). ده غير إن النهار في الصيف أطول، فالشمس بتفضل فوق فترة أطول.</p>
+    </div>
+
+    <div class="warnbox">
+      <b>خطأ شائع:</b> ناس كتير بتفتكر إن الصيف سببه إن الأرض تكون قريبة من الشمس. <b>ده غلط.</b> الأرض في الحقيقة بتكون <b>أقرب</b> للشمس في شهر يناير (الشتاء في نصف الكرة الشمالي)! السبب الحقيقي هو <b>ميل المحور ٢٣٫٥°</b> اللي بيغيّر زاوية الأشعة وطول النهار.
+    </div>
+  </section>
+
+  <!-- ==================== ٥ · حركة الشمس ==================== -->
+  <section class="sec" id="s5">
+    <div class="sec-h">
+      <span class="num">٥</span>
+      <div><h2>الحركة الظاهرية للشمس</h2><p>الشمس بتشرق من الشرق وتغرب في الغرب… ليه؟</p></div>
+    </div>
+
+    <p class="lead">لو قعدت تراقب الشمس من الصبح للمغرب، هتلاقيها طلعت من <b>الشرق</b> وارتفعت في السما، وبعدين نزلت وغربت في <b>الغرب</b>. الحركة دي اسمها <b>الحركة الظاهرية للشمس</b> <span class="en">(Apparent motion of the Sun)</span> — يعني حركة <b>بنتخيّلها</b>، ومش الشمس اللي بتتحرك.</p>
+
+    <div class="card">
+      <h3>السبب</h3>
+      <p>الأرض بتلف من الغرب إلى الشرق. فلما إحنا بنبص على الشمس من على سطح الأرض، إحنا حاسين إن الشمس هي اللي بتتحرك من الشرق للغرب — بالظبط زي ما بتحس إن الأشجار بتجري ورا العربية وأنت راكب، مع إن العربية هي اللي بتتحرك.</p>
+    </div>
+
+    <div class="sim" id="sim3">
+      <div class="sim-h"><b>محاكاة ٣ — مسار الشمس في السما</b><span>شروق وغروب</span></div>
+      <canvas id="c3" width="720" height="430"></canvas>
+      <div class="sim-ctl">
+        <label>الساعة <b id="t3">١٢:٠٠ · ارتفاع ٦٠°</b></label>
+        <input type="range" id="r3" min="0" max="24" step="0.05" value="12" aria-label="الساعة">
+        <div class="sim-btns" id="sea3">
+          <button type="button" data-sea="summer">صيف</button>
+          <button type="button" data-sea="equinox">اعتدال</button>
+          <button type="button" data-sea="winter" class="on">شتاء</button>
+          <button type="button" id="p3">▶ شغّل اليوم</button>
+        </div>
+        <p class="sim-note">لاحظ: في الصيف الشمس بتطلع بدري، ومسارها في السما بيكون <b>أعلى</b>، وبتغرب متأخر. في الشتاء العكس — مسارها واطي والنهار قصير.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>مواعيد الشروق والغروب — القاهرة ٢٠٢٤</h3>
+      <p class="hintline">يوم ٢١ من كل شهر. الأرقام محسوبة بمعادلات فلكية معتمدة، وممكن تختلف بدقيقة أو دقيقتين عن جدول كتابك.</p>
+      <div class="tblwrap">
+        <table class="pdata">
+          <thead><tr><th>الشهر</th><th>الشروق</th><th>الغروب</th><th>طول النهار</th></tr></thead>
+          <tbody id="sunTable"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="keybox">
+      <b>قاعدة سريعة:</b> كل ما الشمس تبقى أعلى في السما، كل ما النهار يبقى أطول والحرارة تزيد. وفي نص الكرة الشمالي: أطول نهار في السنة يوم <b>٢١ يونيو</b>، وأقصر نهار يوم <b>٢١ ديسمبر</b>، والنهار والليل بيبقوا متساويين تقريبًا في <b>٢١ مارس و٢٣ سبتمبر</b>.
+    </div>
+  </section>
+
+  <!-- ==================== ٦ · المحاصيل ==================== -->
+  <section class="sec" id="s6">
+    <div class="sec-h">
+      <span class="num">٦</span>
+      <div><h2>الفصول والمحاصيل</h2><p>تطابق فصول السنة مع اللي بيتزرع فيها</p></div>
+    </div>
+
+    <p class="lead">اختلاف الفصول مش بس في الحرارة وطول النهار — كمان بيغيّر <b>مواسم زراعة وحصاد المحاصيل</b>. في مصر في محاصيل بتتحبّ الصيف والحر، ومحاصيل تانية بتحب الجو البارد.</p>
+
+    <div class="card">
+      <h3>ليه النهار بيطول في الصيف؟</h3>
+      <p>لأن القطب الشمالي بيكون مايل ناحية الشمس، فمسار الشمس في السما بيبقى أعلى وأطول، والشمس بتفضل فوق فترة أكبر — فالنهار يطول والليل يقصر. وفي الشتاء العكس.</p>
+    </div>
+
+    <div class="card">
+      <h3>جرّب: صنّف المحصول لفصله</h3>
+      <p class="hintline">اضغط على الصورة الأول، وبعدين اضغط على الصندوق اللي تحبه (أو اسحبها بإيدك على الكمبيوتر).</p>
+      <div class="croppool" id="cropPool"></div>
+      <div class="bins">
+        <div class="bin summer" data-bin="summer">
+          <h4>محاصيل صيفية <span id="scSummer">٠ / ٣</span></h4>
+          <div class="got" id="binSummer"></div>
+        </div>
+        <div class="bin winter" data-bin="winter">
+          <h4>محاصيل شتوية <span id="scWinter">٠ / ٣</span></h4>
+          <div class="got" id="binWinter"></div>
+        </div>
+      </div>
+      <div class="ordmsg" id="cropMsg"></div>
+    </div>
+
+    <div class="keybox">
+      <b>الخلاصة:</b> الصيف: بطيخ، خيار، كوسة. والشتاء: برتقال، خس، فجل. وده مثال على إن الفصول بتأثر على حياتنا اليومية وعلى الزراعة، مش بس على الجو.
+    </div>
+  </section>
+
+  <!-- ==================== ٧ · تدرّب ==================== -->
+  <section class="sec" id="s7">
+    <div class="sec-h">
+      <span class="num">٧</span>
+      <div><h2>تدرّب</h2><p>١٢ سؤال — كل إجابة بتطلع لك سببها في سطر</p></div>
+    </div>
+    <div class="qwrap">
+      <div class="timerbar">
+        <span>وقتك: <b class="t" id="prTime">٠٠:٠٠</b></span>
+        <button type="button" id="prStart">ابدأ المؤقت</button>
+      </div>
+      <div id="practiceHost"></div>
+    </div>
+  </section>
+
+  <!-- ==================== ٨ · اختبر نفسك ==================== -->
+  <section class="sec" id="s8">
+    <div class="sec-h">
+      <span class="num">٨</span>
+      <div><h2>اختبر نفسك</h2><p>١٠ أسئلة — التصحيح في الآخر مع مراجعة الأخطاء وشهادة</p></div>
+    </div>
+
+    <div class="card">
+      <p>الامتحان ١٠ أسئلة على الدرس كله، والنتيجة بتطلع في الآخر مع مراجعة كل سؤال غلط. لو جبت <b>٨ من ١٠</b> أو أكتر، تطلع لك <b>شهادة باسمك</b>.</p>
+      <div class="namebar">
+        <input type="text" id="stuName" placeholder="اكتب اسمك هنا (مثال: مؤمن)" autocomplete="off" maxlength="40">
+      </div>
+      <button type="button" class="btn gold wide" id="exStart">ابدأ الامتحان (٨ دقايق)</button>
+    </div>
+
+    <div class="qwrap" id="examWrap" hidden>
+      <div class="timerbar">
+        <span>الوقت الباقي: <b class="t" id="exTime">٠٨:٠٠</b></span>
+        <button type="button" id="exSubmit">سلّم الامتحان</button>
+      </div>
+      <div id="examHost"></div>
+    </div>
+
+    <div class="certwrap" id="certWrap"></div>
+  </section>
+
+  <!-- ==================== المصادر ==================== -->
+  <section class="sec" id="s9">
+    <div class="sec-h">
+      <span class="num">٩</span>
+      <div><h2>المصادر والصور</h2><p>من فين الأرقام والصور</p></div>
+    </div>
+
+    <div class="card">
+      <h3>الأرقام</h3>
+      <div class="srclist">
+        <div>بيانات الكواكب (الكتلة، القطر، البعد عن الشمس، زمن الدوران حول المحور وحول الشمس): <b>NASA Planetary Fact Sheet</b> — <a href="https://nssdc.gsfc.nasa.gov/planetary/factsheet/" target="_blank" rel="noopener">nssdc.gsfc.nasa.gov/planetary/factsheet</a></div>
+        <div>مواعيد الشروق والغروب: محسوبة بمعادلات فلكية (خوارزمية NOAA) لمدينة القاهرة سنة ٢٠٢٤، ومقرّبة لأقرب دقيقة.</div>
+        <div>محتوى الدرس مبني على كتاب العلوم — الصف الأول الإعدادي، درس «نظام الشمس والأرض».</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>الصور</h3>
+      <div class="srclist" id="srclist"></div>
+      <p class="hintline">صور الكواكب والشمس من وكالة ناسا (NASA) وهي ملك عام (Public Domain). صور المحاصيل من ويكيميديا كومنز بالتراخيص المكتوبة تحتها.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="ftr">
+  <div>مؤمن · علوم أولى إعدادي — نظام الشمس والأرض</div>
+  <div style="margin-top:4px"><b>إعداد د. محمد حمدي</b></div>
+</footer>
+
+<script>
+/* =========================================================
+   درس نظام الشمس والأرض — كل الحسابات والمحاكاة
+   ========================================================= */
+(function () {
+  'use strict';
+  var AR = '٠١٢٣٤٥٦٧٨٩';
+  function ar(n) { return String(n).replace(/[0-9]/g, function (d) { return AR[+d]; }); }
+  function arNum(s) {
+    return String(s).replace(/[0-9]/g, function (d) { return AR[+d]; })
+      .replace(/(\d)\u066b/g, '$1٫');
+  }
+  function arDec(s) {
+    return String(s).replace(/,/g, '٬').replace(/\./g, '٫').replace(/[0-9]/g, function (d) { return AR[+d]; });
+  }
+  function $(id) { return document.getElementById(id); }
+  function el(tag, cls, html) {
+    var n = document.createElement(tag);
+    if (cls) n.className = cls;
+    if (html != null) n.innerHTML = html;
+    return n;
+  }
+  function pad(n) { return (n < 10 ? '0' : '') + n; }
+  function clock(h) {
+    var hh = Math.floor(h) % 24, mm = Math.round((h - Math.floor(h)) * 60);
+    if (mm === 60) { mm = 0; hh = (hh + 1) % 24; }
+    return ar(pad(hh) + ':' + pad(mm));
+  }
+
+  /* ---------- بيانات الكواكب (NASA) ---------- */
+  var PLANETS = [
+    { ar: 'عطارد', en: 'Mercury', img: 'mercury.jpg', type: 'rocky', mass: 0.33, dia: 4879, dist: 57.9, rot: '٥٨٫٦ يوم', rotEn: '58.6 d', rev: '٨٨ يوم' },
+    { ar: 'الزهرة', en: 'Venus', img: 'venus.jpg', type: 'rocky', mass: 4.87, dia: 12104, dist: 108.2, rot: '٢٤٣ يوم (بالعكس)', rotEn: '243 d', rev: '٢٢٤٫٧ يوم' },
+    { ar: 'الأرض', en: 'Earth', img: 'earth.jpg', type: 'rocky', mass: 5.97, dia: 12756, dist: 149.6, rot: '٢٣٫٩ ساعة', rotEn: '23.9 h', rev: '٣٦٥٫٢ يوم' },
+    { ar: 'المريخ', en: 'Mars', img: 'mars.jpg', type: 'rocky', mass: 0.642, dia: 6792, dist: 228.0, rot: '٢٤٫٦ ساعة', rotEn: '24.6 h', rev: '٦٨٧ يوم' },
+    { ar: 'المشتري', en: 'Jupiter', img: 'jupiter.jpg', type: 'gas', mass: 1898, dia: 142984, dist: 778.5, rot: '٩٫٩ ساعة', rotEn: '9.9 h', rev: '١١٫٩ سنة' },
+    { ar: 'زحل', en: 'Saturn', img: 'saturn.jpg', type: 'gas', mass: 568, dia: 120536, dist: 1432.0, rot: '١٠٫٧ ساعة', rotEn: '10.7 h', rev: '٢٩٫٤ سنة' },
+    { ar: 'أورانوس', en: 'Uranus', img: 'uranus.jpg', type: 'gas', mass: 86.8, dia: 51118, dist: 2867.0, rot: '١٧٫٢ ساعة (بالعكس)', rotEn: '17.2 h', rev: '٨٣٫٨ سنة' },
+    { ar: 'نبتون', en: 'Neptune', img: 'neptune.jpg', type: 'gas', mass: 102, dia: 49528, dist: 4515.0, rot: '١٦٫١ ساعة', rotEn: '16.1 h', rev: '١٦٣٫٨ سنة' }
+  ];
+
+  /* ---------- شريط المجموعة الشمسية ---------- */
+  (function strip() {
+    var host = $('strip');
+    if (!host) return;
+    var inner = el('div', 'strip-in');
+    var sun = el('div', 'pl sun');
+    sun.appendChild(el('div', 'disc sun-disc', ''));
+    sun.appendChild(el('b', null, 'الشمس'));
+    sun.appendChild(el('small', null, 'The Sun'));
+    sun.appendChild(el('em', null, 'المركز'));
+    inner.appendChild(sun);
+    PLANETS.forEach(function (p, i) {
+      var d = el('div', 'pl');
+      d.appendChild(el('div', 'disc', '<img src="assets/' + p.img + '" alt="' + p.ar + '" loading="lazy">'));
+      d.appendChild(el('b', null, p.ar));
+      d.appendChild(el('small', null, p.en));
+      d.appendChild(el('em', null, arDec(p.dist) + ' مليون كم'));
+      inner.appendChild(d);
+    });
+    host.appendChild(inner);
+  })();
+
+  /* ---------- جدول الكواكب ---------- */
+  (function table() {
+    var tb = $('pdata');
+    if (!tb) return;
+    PLANETS.forEach(function (p) {
+      var tr = el('tr');
+      tr.innerHTML =
+        '<td class="nm ' + (p.type === 'rocky' ? 'rocky' : 'gas') + '">' + p.ar + '<br><span style="font-size:.66rem;font-weight:700;color:#8b97a5;direction:ltr;display:inline-block">' + p.en + '</span></td>' +
+        '<td data-l="الكتلة">' + arDec(p.mass < 10 ? p.mass.toFixed(2) : (p.mass < 100 ? p.mass.toFixed(1) : String(p.mass))) + '</td>' +
+        '<td data-l="القطر (كم)">' + arDec(p.dia.toLocaleString('en-US')) + '</td>' +
+        '<td data-l="البعد (مليون كم)">' + arDec(p.dist.toFixed(1)) + '</td>' +
+        '<td data-l="دوران المحور">' + p.rot + '</td>' +
+        '<td data-l="دوران الشمس">' + p.rev + '</td>';
+      tb.appendChild(tr);
+    });
+  })();
+
+  /* ---------- مقارنة الأحجام ---------- */
+  (function sizes() {
+    var host = $('sizebars');
+    if (!host) return;
+    var max = 142984;
+    PLANETS.slice().sort(function (a, b) { return b.dia - a.dia; }).forEach(function (p) {
+      var row = el('div', 'sb' + (p.type === 'gas' ? ' g' : ''));
+      row.appendChild(el('span', null, p.ar));
+      var b = el('div', 'bar');
+      b.style.width = Math.max(6, (p.dia / max) * 100) + '%';
+      row.appendChild(b);
+      row.appendChild(el('span', 'v', arDec(p.dia.toLocaleString('en-US')) + ' كم'));
+      host.appendChild(row);
+    });
+  })();
+
+  /* ---------- لعبة الترتيب ---------- */
+  (function ordering() {
+    var pool = $('ordPool'), slots = $('ordSlots'), msg = $('ordMsg'), reset = $('ordReset');
+    if (!pool) return;
+    var order = [], filled = 0, done = false;
+    function build() {
+      pool.innerHTML = ''; slots.innerHTML = ''; msg.textContent = ''; order = []; filled = 0; done = false;
+      var shuffled = PLANETS.slice().sort(function () { return Math.random() - 0.5; });
+      shuffled.forEach(function (p) {
+        var b = el('button', null, p.ar);
+        b.type = 'button';
+        b.dataset.name = p.ar;
+        b.addEventListener('click', function () { pick(p, b); });
+        pool.appendChild(b);
+      });
+      for (var i = 0; i < 8; i++) {
+        var s = el('div', 'slot', ar(i + 1));
+        slots.appendChild(s);
+      }
+    }
+    function pick(p, btn) {
+      if (done || btn.classList.contains('used')) return;
+      var idx = PLANETS.indexOf(p);
+      var slot = slots.children[filled];
+      slot.textContent = p.ar;
+      slot.classList.add('filled');
+      if (idx === filled) {
+        btn.classList.add('used');
+        filled++;
+        msg.style.color = 'var(--good)';
+        msg.textContent = 'صح — ' + p.ar + ' هو رقم ' + ar(filled) + ' من الشمس.';
+        if (filled === 8) {
+          done = true;
+          msg.textContent = 'تمام! رتّبت الـ٨ كواكب صح من الأقرب للأبعد. 👏';
+        }
+      } else {
+        slot.classList.add('bad');
+        msg.style.color = 'var(--bad)';
+        msg.textContent = 'مش الترتيب الصح لـ' + p.ar + ' — فكّر: مين الأقرب للشمس؟';
+        setTimeout(function () {
+          slot.textContent = ar(filled + 1);
+          slot.classList.remove('filled', 'bad');
+        }, 900);
+      }
+    }
+    reset.addEventListener('click', build);
+    build();
+  })();
+
+  /* ---------- جدول الشروق والغروب ---------- */
+  (function sunTable() {
+    var tb = $('sunTable');
+    if (!tb) return;
+    var rows = [
+      ['يناير', '٠٦:٥٠', '١٧:٢١', '١٠:٣١'],
+      ['فبراير', '٠٦:٣١', '١٧:٤٨', '١١:١٧'],
+      ['مارس', '٠٥:٥٨', '١٨:٠٧', '١٢:٠٩'],
+      ['أبريل', '٠٥:٢٢', '١٨:٢٦', '١٣:٠٤'],
+      ['مايو', '٠٤:٥٨', '١٨:٤٥', '١٣:٤٧'],
+      ['يونيو', '٠٤:٥٤', '١٨:٥٩', '١٤:٠٥'],
+      ['يوليو', '٠٥:٠٧', '١٨:٥٥', '١٣:٤٨'],
+      ['أغسطس', '٠٥:٢٦', '١٨:٣١', '١٣:٠٥'],
+      ['سبتمبر', '٠٥:٤٢', '١٧:٥٣', '١٢:١١'],
+      ['أكتوبر', '٠٦:٠١', '١٧:١٨', '١١:١٧'],
+      ['نوفمبر', '٠٦:٢٦', '١٦:٥٧', '١٠:٣١'],
+      ['ديسمبر', '٠٦:٤٧', '١٧:٠٠', '١٠:١٣']
+    ];
+    rows.forEach(function (r) {
+      var tr = el('tr');
+      tr.innerHTML = '<td class="nm">' + r[0] + '</td><td data-l="الشروق">' + r[1] + '</td><td data-l="الغروب">' + r[2] + '</td><td data-l="طول النهار">' + r[3] + '</td>';
+      tb.appendChild(tr);
+    });
+  })();
+
+  /* ---------- المصادر ---------- */
+  (function sources() {
+    var host = $('srclist');
+    if (!host) return;
+    var list = [
+      ['عطارد', 'NASA / Johns Hopkins University APL / Arizona State University', 'Public Domain', 'https://commons.wikimedia.org/wiki/File:Mercury_in_true_color.jpg'],
+      ['الزهرة', 'NASA', 'Public Domain', 'https://commons.wikimedia.org/wiki/File:Venus-real_color.jpg'],
+      ['الأرض', 'NASA / Apollo 17', 'Public Domain', 'https://commons.wikimedia.org/wiki/File:The_Earth_seen_from_Apollo_17.jpg'],
+      ['المريخ', 'NASA / USGS (Viking)', 'Public Domain', 'https://commons.wikimedia.org/wiki/File:Mars_Valles_Marineris.jpeg'],
+      ['المشتري', 'NASA / Johns Hopkins University APL (New Horizons)', 'Public Domain', 'https://commons.wikimedia.org/wiki/File:Jupiter_New_Horizons.jpg'],
+      ['زحل', 'NASA / JPL / Space Science Institute (Cassini)', 'Public Domain', 'https://commons.wikimedia.org/wiki/File:Saturn_during_Equinox.jpg'],
+      ['أورانوس', 'NASA / JPL-Caltech (Voyager 2)', 'Public Domain', 'https://commons.wikimedia.org/wiki/File:Uranus2.jpg'],
+      ['نبتون', 'NASA (Voyager 2)', 'Public Domain', 'https://commons.wikimedia.org/wiki/File:Neptune_Full.jpg'],
+      ['بطيخ', 'USDA photo by Scott Bauer', 'Public Domain', 'https://commons.wikimedia.org/wiki/File:Watermelon.jpg'],
+      ['خيار', 'Judethedeus', 'CC0', 'https://commons.wikimedia.org/wiki/File:Cucumber_fruit_2025.jpg'],
+      ['كوسة', 'Donovan Govan', 'CC BY-SA 3.0', 'https://commons.wikimedia.org/wiki/File:Courgette.jpg'],
+      ['برتقال', 'Wikimedia Commons', 'Public Domain', 'https://commons.wikimedia.org/wiki/File:Ambersweet_oranges.jpg'],
+      ['خس', 'Rainer Zenz', 'CC BY-SA 3.0', 'https://commons.wikimedia.org/wiki/File:Romaine_lettuce.jpg'],
+      ['فجل', 'Jengod (en.wikipedia)', 'Public Domain', 'https://commons.wikimedia.org/wiki/File:Radish_3371103037_4ab07db0bf_o.jpg']
+    ];
+    list.forEach(function (r) {
+      var d = el('div');
+      d.innerHTML = '<b>' + r[0] + '</b> — ' + r[1] + ' · <i>' + r[2] + '</i><br>' +
+        '<a href="' + r[3] + '" target="_blank" rel="noopener" style="font-size:.72rem">صفحة الصورة على ويكيميديا كومنز ↗</a>';
+      host.appendChild(d);
+    });
+  })();
+
+  /* =========================================================
+     أدوات الرسم
+     ========================================================= */
+  var SC = 1;
+  function setup(cv, W, H) {
+    var host = cv.parentElement;
+    var cssW = Math.max(240, Math.min(900, (host ? host.clientWidth : W) - 24));
+    var sc = cssW / W;
+    SC = sc;
+    var dpr = Math.min(2, window.devicePixelRatio || 1);
+    cv.width = Math.round(W * sc * dpr); cv.height = Math.round(H * sc * dpr);
+    cv.style.width = '100%'; cv.style.height = 'auto';
+    var ctx = cv.getContext('2d');
+    ctx.setTransform(sc * dpr, 0, 0, sc * dpr, 0, 0);
+    cv.__W = W; cv.__H = H;
+    return { ctx: ctx, W: W, H: H, sc: sc };
+  }
+  function stars(ctx, W, H, seed) {
+    var s = seed || 1;
+    function rnd() { s = (s * 9301 + 49297) % 233280; return s / 233280; }
+    for (var i = 0; i < 70; i++) {
+      var x = rnd() * W, y = rnd() * H, r = rnd() * 1.4 + 0.3;
+      ctx.fillStyle = 'rgba(255,255,255,' + (0.15 + rnd() * 0.6) + ')';
+      ctx.beginPath(); ctx.arc(x, y, r, 0, 7); ctx.fill();
+    }
+  }
+  function sunDisc(ctx, x, y, r, glow) {
+    var g = ctx.createRadialGradient(x, y, r * 0.2, x, y, r * (glow || 2.4));
+    g.addColorStop(0, 'rgba(255,225,140,.95)');
+    g.addColorStop(0.45, 'rgba(255,190,70,.35)');
+    g.addColorStop(1, 'rgba(255,170,40,0)');
+    ctx.fillStyle = g;
+    ctx.beginPath(); ctx.arc(x, y, r * (glow || 2.4), 0, 7); ctx.fill();
+    var g2 = ctx.createRadialGradient(x - r * 0.3, y - r * 0.3, r * 0.15, x, y, r);
+    g2.addColorStop(0, '#fff6d0'); g2.addColorStop(0.6, '#ffcf5c'); g2.addColorStop(1, '#f29d21');
+    ctx.fillStyle = g2;
+    ctx.beginPath(); ctx.arc(x, y, r, 0, 7); ctx.fill();
+  }
+  function label(ctx, txt, x, y, size, color, align) {
+    ctx.font = '800 ' + ((size || 13) / SC).toFixed(2) + 'px Cairo, system-ui, sans-serif';
+    ctx.fillStyle = color || '#e8eef4';
+    ctx.textAlign = align || 'center';
+    ctx.textBaseline = 'middle';
+    ctx.fillText(txt, x, y);
+  }
+
+  /* =========================================================
+     محاكاة ١ — الليل والنهار
+     ========================================================= */
+  (function simDay() {
+    var cv = $('c1'); if (!cv) return;
+    var S = setup(cv, 720, 430), ctx = S.ctx, W = S.W, H = S.H;
+    var slider = $('r1'), out = $('t1'), play = $('p1');
+    var speed = 1, running = false, t = 12, last = 0, raf = null;
+    var cx = 486, cy = 216, R = 118;
+    var CONT = [
+      { lon: 0.2, lat: 0.45, rx: 0.34, ry: 0.22 },
+      { lon: 0.55, lat: -0.15, rx: 0.26, ry: 0.3 },
+      { lon: 1.15, lat: 0.25, rx: 0.3, ry: 0.2 },
+      { lon: 1.9, lat: -0.4, rx: 0.3, ry: 0.24 },
+      { lon: 2.6, lat: 0.2, rx: 0.36, ry: 0.26 },
+      { lon: 3.4, lat: -0.2, rx: 0.28, ry: 0.22 },
+      { lon: 4.3, lat: 0.4, rx: 0.3, ry: 0.2 },
+      { lon: 5.1, lat: -0.3, rx: 0.34, ry: 0.26 }
+    ];
+    function rot() { return Math.PI + (t - 12) / 12 * Math.PI; }
+    function draw() {
+      ctx.clearRect(0, 0, W, H);
+      var bg = ctx.createLinearGradient(0, 0, W, H);
+      bg.addColorStop(0, '#04101a'); bg.addColorStop(1, '#081a2a');
+      ctx.fillStyle = bg; ctx.fillRect(0, 0, W, H);
+      stars(ctx, W, H, 7);
+
+      // الشمس
+      sunDisc(ctx, 104, cy, 56, 2.1);
+      label(ctx, 'الشمس', 104, cy + 92, 13, '#ffd27a');
+      // أشعة
+      ctx.strokeStyle = 'rgba(255,210,120,.35)'; ctx.lineWidth = 2;
+      for (var i = -2; i <= 2; i++) {
+        ctx.beginPath();
+        ctx.moveTo(178, cy + i * 34);
+        ctx.lineTo(cx - R - 26, cy + i * 34);
+        ctx.stroke();
+      }
+      // الكوكب
+      ctx.save();
+      ctx.beginPath(); ctx.arc(cx, cy, R, 0, 7); ctx.clip();
+      var oc = ctx.createRadialGradient(cx - R * 0.4, cy - R * 0.4, R * 0.15, cx, cy, R * 1.05);
+      oc.addColorStop(0, '#6cc3ee'); oc.addColorStop(0.55, '#2f8cc4'); oc.addColorStop(1, '#14547f');
+      ctx.fillStyle = oc; ctx.fillRect(cx - R, cy - R, R * 2, R * 2);
+      var a = rot();
+      CONT.forEach(function (c) {
+        var ang = c.lon + a;
+        var ca = Math.cos(ang);
+        if (ca <= 0.02) return;
+        var x = cx + R * Math.sin(ang) * 0.98;
+        var y = cy - R * c.lat * 1.05;
+        ctx.fillStyle = 'rgba(92,178,110,' + (0.5 + 0.45 * ca) + ')';
+        ctx.beginPath();
+        ctx.ellipse(x, y, R * c.rx * ca * 0.9, R * c.ry, 0, 0, 7);
+        ctx.fill();
+      });
+      // الليل
+      var ng = ctx.createLinearGradient(cx, 0, cx + R, 0);
+      ng.addColorStop(0, 'rgba(2,6,16,.18)');
+      ng.addColorStop(0.14, 'rgba(2,6,16,.78)');
+      ng.addColorStop(1, 'rgba(2,6,16,.92)');
+      ctx.fillStyle = ng;
+      ctx.fillRect(cx, cy - R, R + 2, R * 2);
+      // ظل الكوكب
+      var sh = ctx.createRadialGradient(cx - R * 0.45, cy - R * 0.45, R * 0.1, cx, cy, R * 1.02);
+      sh.addColorStop(0, 'rgba(255,245,205,.18)');
+      sh.addColorStop(0.6, 'rgba(255,255,255,0)');
+      sh.addColorStop(1, 'rgba(0,0,0,.3)');
+      ctx.fillStyle = sh; ctx.fillRect(cx - R, cy - R, R * 2, R * 2);
+      ctx.restore();
+      ctx.strokeStyle = 'rgba(255,235,180,.55)'; ctx.lineWidth = 2;
+      ctx.beginPath(); ctx.arc(cx, cy, R, 0, 7); ctx.stroke();
+
+      // المحور
+      var tilt = 23.5 * Math.PI / 180;
+      var ax = Math.sin(tilt) * R * 1.42, ay = Math.cos(tilt) * R * 1.42;
+      ctx.strokeStyle = 'rgba(255,255,255,.55)'; ctx.lineWidth = 2.5; ctx.setLineDash([7, 5]);
+      ctx.beginPath(); ctx.moveTo(cx + ax, cy + ay); ctx.lineTo(cx - ax, cy - ay); ctx.stroke();
+      ctx.setLineDash([]);
+      ctx.fillStyle = '#fff';
+      ctx.beginPath(); ctx.arc(cx + ax, cy + ay, 4, 0, 7); ctx.fill();
+      label(ctx, 'القطب الشمالي', cx + ax + 4, cy + ay - 16, 11, '#cfe0ec');
+
+      // المدينة
+      var al = rot();
+      var mx = cx + R * Math.cos(al), my = cy - R * Math.sin(al) * 0.98;
+      var isDay = Math.cos(al) < 0;
+      ctx.fillStyle = isDay ? '#ff4b3e' : '#ffb347';
+      ctx.beginPath(); ctx.arc(mx, my, 8, 0, 7); ctx.fill();
+      ctx.strokeStyle = '#fff'; ctx.lineWidth = 2.4; ctx.stroke();
+
+      label(ctx, 'نهار', cx - R - 42, cy - R - 12, 15, '#ffd27a');
+      label(ctx, 'ليل', cx + R + 30, cy - R - 12, 15, '#8fa8bd');
+      // سهم اتجاه الدوران
+      ctx.strokeStyle = '#3aa39a'; ctx.lineWidth = 3;
+      ctx.beginPath(); ctx.arc(cx, cy, R + 26, -1.15, -0.25); ctx.stroke();
+      ctx.beginPath();
+      ctx.moveTo(cx + (R + 26) * Math.cos(-0.25), cy + (R + 26) * Math.sin(-0.25));
+      ctx.lineTo(cx + (R + 26) * Math.cos(-0.25) - 11, cy + (R + 26) * Math.sin(-0.25) - 2);
+      ctx.lineTo(cx + (R + 26) * Math.cos(-0.25) - 3, cy + (R + 26) * Math.sin(-0.25) + 11);
+      ctx.closePath(); ctx.fillStyle = '#3aa39a'; ctx.fill();
+      label(ctx, 'اتجاه الدوران', cx, cy - R - 46, 12, '#3aa39a');
+
+      label(ctx, isDay ? 'نهار عند المدينة' : 'ليل عند المدينة', W - 16, H - 18, 13,
+        isDay ? '#ffd27a' : '#9fb3c4', 'right');
+      label(ctx, clock(t), 16, H - 18, 15, '#fff', 'left');
+      out.textContent = clock(t) + ' · ' + (isDay ? 'نهار' : 'ليل');
+      if (slider && +slider.value !== t) slider.value = t;
+    }
+    function loop(ts) {
+      if (!running) return;
+      if (!last) last = ts;
+      var dt = (ts - last) / 1000; last = ts;
+      t = (t + dt * speed) % 24;
+      draw();
+      raf = requestAnimationFrame(loop);
+    }
+    play.addEventListener('click', function () {
+      running = !running;
+      play.textContent = running ? '⏸ وقف' : '▶ شغّل';
+      play.classList.toggle('on', running);
+      if (running) { last = 0; raf = requestAnimationFrame(loop); }
+      else if (raf) cancelAnimationFrame(raf);
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('#sim1 [data-sp]'), function (b) {
+      b.addEventListener('click', function () {
+        speed = +b.dataset.sp;
+        document.querySelectorAll('#sim1 [data-sp]').forEach(function (x) { x.classList.remove('on'); });
+        b.classList.add('on');
+      });
+    });
+    slider.addEventListener('input', function () { t = +slider.value; draw(); });
+    cv.__draw = draw;
+    draw();
+  })();
+
+  /* =========================================================
+     محاكاة ٢ — المدار والفصول
+     ========================================================= */
+  (function simSeasons() {
+    var cv = $('c2'); if (!cv) return;
+    var S = setup(cv, 720, 470), ctx = S.ctx, W = S.W, H = S.H;
+    var slider = $('r2'), out = $('t2'), play = $('p2');
+    var N = 172, running = false, last = 0, raf = null;
+    var cx = 360, cy = 244, RX = 218, RY = 172, ER = 27;
+    var TILT = 23.44 * Math.PI / 180;
+
+    function decl(n) { var L = 2 * Math.PI * (n - 80.5) / 365.25; return Math.asin(Math.sin(TILT) * Math.sin(L)); }
+    function dayLen(n, latDeg) {
+      var lat = latDeg * Math.PI / 180, d = decl(n);
+      var x = -Math.tan(lat) * Math.tan(d);
+      if (x <= -1) return 24; if (x >= 1) return 0;
+      return (2 * Math.acos(x) * 180 / Math.PI) / 15;
+    }
+    function pos(n) {
+      var th = Math.PI + 2 * Math.PI * (n - 172) / 365.25;
+      return { x: cx + RX * Math.cos(th), y: cy - RY * Math.sin(th) };
+    }
+    function seasonName(n) {
+      var d = decl(n);
+      if (d > 0.3) return 'صيف';
+      if (d < -0.3) return 'شتاء';
+      return (n < 172 && n > 80) || (n > 355 || n < 80) ? 'ربيع' : 'خريف';
+    }
+    function draw() {
+      ctx.clearRect(0, 0, W, H);
+      var bg = ctx.createLinearGradient(0, 0, W, H);
+      bg.addColorStop(0, '#050f18'); bg.addColorStop(1, '#0a2033');
+      ctx.fillStyle = bg; ctx.fillRect(0, 0, W, H);
+      stars(ctx, W, H, 13);
+
+      // المدار
+      ctx.strokeStyle = 'rgba(150,190,220,.28)'; ctx.lineWidth = 1.5; ctx.setLineDash([6, 6]);
+      ctx.beginPath(); ctx.ellipse(cx, cy, RX, RY, 0, 0, 7); ctx.stroke();
+      ctx.setLineDash([]);
+
+      // الشمس
+      sunDisc(ctx, cx, cy, 32, 2.6);
+      label(ctx, 'الشمس', cx, cy + 62, 13, '#ffd27a');
+
+      // مواضع الفصول
+      [[80, '٢١ مارس'], [172, '٢١ يونيو'], [266, '٢٣ سبتمبر'], [355, '٢١ ديسمبر']].forEach(function (s) {
+        var p = pos(s[0]);
+        ctx.fillStyle = 'rgba(255,255,255,.55)';
+        ctx.beginPath(); ctx.arc(p.x, p.y, 3.2, 0, 7); ctx.fill();
+        var dx2 = p.x - cx, dy2 = p.y - cy, d2 = Math.hypot(dx2, dy2) || 1;
+        var lx = p.x + dx2 / d2 * 30, ly = p.y + dy2 / d2 * 30;
+        label(ctx, s[1], lx, ly, 11, 'rgba(205,225,240,.9)');
+      });
+
+      var p = pos(N);
+      // أشعة الشمس باتجاه الأرض
+      var dx = p.x - cx, dy = p.y - cy, len = Math.hypot(dx, dy);
+      var ux = dx / len, uy = dy / len;
+      ctx.strokeStyle = 'rgba(255,205,110,.45)'; ctx.lineWidth = 1.6;
+      for (var k = -2; k <= 2; k++) {
+        var ox = -uy * k * 15, oy = ux * k * 15;
+        ctx.beginPath();
+        ctx.moveTo(cx + ux * 46 + ox, cy + uy * 46 + oy);
+        ctx.lineTo(p.x - ux * (ER + 12) + ox, p.y - uy * (ER + 12) + oy);
+        ctx.stroke();
+      }
+      // الأرض
+      ctx.save();
+      ctx.beginPath(); ctx.arc(p.x, p.y, ER, 0, 7); ctx.clip();
+      var og = ctx.createLinearGradient(p.x - ER, p.y - ER, p.x + ER, p.y + ER);
+      og.addColorStop(0, '#3f9ad0'); og.addColorStop(1, '#12557f');
+      ctx.fillStyle = og; ctx.fillRect(p.x - ER, p.y - ER, ER * 2, ER * 2);
+      ctx.fillStyle = 'rgba(80,165,100,.9)';
+      ctx.beginPath(); ctx.ellipse(p.x - 6, p.y - 4, 9, 12, 0.4, 0, 7); ctx.fill();
+      ctx.beginPath(); ctx.ellipse(p.x + 9, p.y + 7, 7, 8, -0.3, 0, 7); ctx.fill();
+      // النص اللي مش قدام الشمس
+      var ang = Math.atan2(-uy, -ux);
+      ctx.fillStyle = 'rgba(2,8,18,.78)';
+      ctx.beginPath();
+      ctx.arc(p.x, p.y, ER + 1, ang - Math.PI / 2, ang + Math.PI / 2);
+      ctx.closePath(); ctx.fill();
+      ctx.restore();
+      ctx.strokeStyle = 'rgba(255,240,200,.5)'; ctx.lineWidth = 1.4;
+      ctx.beginPath(); ctx.arc(p.x, p.y, ER, 0, 7); ctx.stroke();
+
+      // المحور (اتجاهه ثابت في الفضاء)
+      var axx = -Math.sin(TILT) * ER * 1.75, axy = -Math.cos(TILT) * ER * 1.75;
+      ctx.strokeStyle = '#ffd27a'; ctx.lineWidth = 2.6;
+      ctx.beginPath(); ctx.moveTo(p.x - axx, p.y - axy); ctx.lineTo(p.x + axx, p.y + axy); ctx.stroke();
+      ctx.fillStyle = '#ffd27a';
+      ctx.beginPath(); ctx.arc(p.x + axx, p.y + axy, 3.4, 0, 7); ctx.fill();
+      label(ctx, 'N', p.x + axx + 10, p.y + axy - 8, 11, '#ffd27a');
+      var curName = '';
+      [[80, '٢١ مارس'], [172, '٢١ يونيو'], [266, '٢٣ سبتمبر'], [355, '٢١ ديسمبر']].forEach(function (m) {
+        var dd = Math.abs(N - m[0]); if (dd < 5 || Math.abs(dd - 365) < 5) curName = m[1];
+      });
+
+      if (curName) {
+        var lx2 = p.x + dx / len * (ER + 34), ly2 = p.y + dy / len * (ER + 34);
+        if (lx2 < 40 || lx2 > W - 40) { lx2 = p.x; ly2 = p.y - ER - 18; }
+        label(ctx, curName, lx2, ly2, 11.5, '#ffe9b0');
+      }
+
+      // قراءات
+      var north = seasonName(N), south = (north === 'صيف' ? 'شتاء' : north === 'شتاء' ? 'صيف' : north === 'ربيع' ? 'خريف' : 'ربيع');
+      var dl = dayLen(N, 30);
+      var info = $('info2');
+      if (info) info.innerHTML = 'شمالًا: <b>' + north + '</b> · جنوبًا: <b>' + south + '</b> · طول النهار عند ٣٠° شمالًا: <b>' + ar(dl.toFixed(1)) + '</b> ساعة';
+
+      out.textContent = 'اليوم ' + ar(N) + ' · ' + north + ' شمالًا';
+      if (slider && +slider.value !== N) slider.value = N;
+    }
+    function loop(ts) {
+      if (!running) return;
+      if (!last) last = ts;
+      var dt = (ts - last) / 1000; last = ts;
+      N = ((N + dt * 12) % 365) || 1;
+      draw();
+      raf = requestAnimationFrame(loop);
+    }
+    play.addEventListener('click', function () {
+      running = !running;
+      play.textContent = running ? '⏸ وقف' : '▶ شغّل السنة';
+      play.classList.toggle('on', running);
+      if (running) { last = 0; raf = requestAnimationFrame(loop); }
+      else if (raf) cancelAnimationFrame(raf);
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('#sim2 [data-day]'), function (b) {
+      b.addEventListener('click', function () {
+        N = +b.dataset.day; draw();
+        if (running) { running = false; play.textContent = '▶ شغّل السنة'; play.classList.remove('on'); if (raf) cancelAnimationFrame(raf); }
+      });
+    });
+    slider.addEventListener('input', function () { N = +slider.value; draw(); });
+    cv.__draw = draw;
+    draw();
+  })();
+
+  /* =========================================================
+     محاكاة ٣ — مسار الشمس في السما
+     ========================================================= */
+  (function simSunPath() {
+    var cv = $('c3'); if (!cv) return;
+    var S = setup(cv, 720, 430), ctx = S.ctx, W = S.W, H = S.H;
+    var slider = $('r3'), out = $('t3'), play = $('p3');
+    var LAT = 30, t = 12, sea = 'winter', running = false, last = 0, raf = null;
+    var horizonY = 296, eastX = 664, westX = 46;
+    var DELTA = { summer: 23.44, equinox: 0, winter: -23.44 };
+    // القيم اللي في جدول القاهرة (٢١ يونيو / ٢١ مارس / ٢١ ديسمبر) — بتظهر في القراءة
+    var PIN = { summer: [4.9, 18.98], equinox: [5.97, 18.12], winter: [6.78, 17.0] };
+
+    function h0(dec) {
+      var la = LAT * Math.PI / 180, d = dec * Math.PI / 180;
+      var x = -Math.tan(la) * Math.tan(d);
+      x = Math.max(-1, Math.min(1, x));
+      return Math.acos(x) * 180 / Math.PI / 15; // نصف طول النهار بالساعات
+    }
+    function alt(dec, hour) {
+      var la = LAT * Math.PI / 180, d = dec * Math.PI / 180;
+      var Hh = (hour - 12) * 15 * Math.PI / 180;
+      var s = Math.sin(la) * Math.sin(d) + Math.cos(la) * Math.cos(d) * Math.cos(Hh);
+      return Math.asin(Math.max(-1, Math.min(1, s))) * 180 / Math.PI;
+    }
+    function xy(hour, dec) {
+      var half = h0(dec);
+      var f = (hour - (12 - half)) / (2 * half); // 0 شروق .. 1 غروب
+      var x = eastX - f * (eastX - westX);
+      var a = Math.max(0, alt(dec, hour));
+      var y = horizonY - Math.sin(a * Math.PI / 180) * (horizonY - 54);
+      return { x: x, y: y, f: f, a: a };
+    }
+    function draw() {
+      var dec = DELTA[sea], half = h0(dec);
+      var sunrise = 12 - half, sunset = 12 + half;
+      var pin = PIN[sea] || [sunrise, sunset];
+      ctx.clearRect(0, 0, W, H);
+      var dayF = Math.max(0, Math.min(1, (t - sunrise) / (sunset - sunrise)));
+      var sky = ctx.createLinearGradient(0, 0, 0, horizonY);
+      if (dayF <= 0 || dayF >= 1) {
+        sky.addColorStop(0, '#0a1b2b'); sky.addColorStop(1, '#173247');
+      } else {
+        var warm = Math.min(dayF, 1 - dayF) * 2; // 0 عند الشروق/الغروب
+        sky.addColorStop(0, warm < 0.4 ? '#2a3f66' : '#2a6ea8');
+        sky.addColorStop(0.6, warm < 0.4 ? '#6b5a6e' : '#6fb3d8');
+        sky.addColorStop(1, warm < 0.4 ? '#e2a06a' : '#cfe9f4');
+      }
+      ctx.fillStyle = sky; ctx.fillRect(0, 0, W, horizonY);
+      if (dayF <= 0 || dayF >= 1) stars(ctx, W, horizonY, 21);
+      // الأرض
+      var gr = ctx.createLinearGradient(0, horizonY, 0, H);
+      gr.addColorStop(0, '#3c5a3a'); gr.addColorStop(1, '#1d3020');
+      ctx.fillStyle = gr; ctx.fillRect(0, horizonY, W, H - horizonY);
+      ctx.strokeStyle = 'rgba(255,255,255,.35)'; ctx.lineWidth = 2;
+      ctx.beginPath(); ctx.moveTo(0, horizonY); ctx.lineTo(W, horizonY); ctx.stroke();
+
+      // مسار الشمس
+      ctx.strokeStyle = 'rgba(255,214,130,.45)'; ctx.lineWidth = 2; ctx.setLineDash([5, 6]);
+      ctx.beginPath();
+      var started = false;
+      for (var hh = sunrise; hh <= sunset; hh += 0.1) {
+        var q = xy(hh, dec);
+        if (!started) { ctx.moveTo(q.x, q.y); started = true; } else ctx.lineTo(q.x, q.y);
+      }
+      ctx.stroke(); ctx.setLineDash([]);
+      // نقاط الساعات
+      for (var h2 = Math.ceil(sunrise); h2 <= Math.floor(sunset); h2++) {
+        var q2 = xy(h2, dec);
+        ctx.fillStyle = 'rgba(255,235,190,.55)';
+        ctx.beginPath(); ctx.arc(q2.x, q2.y, 2.4, 0, 7); ctx.fill();
+      }
+
+      // الشمس
+      var p = xy(Math.max(sunrise, Math.min(sunset, t)), dec);
+      var up = t >= sunrise && t <= sunset;
+      if (up) {
+        sunDisc(ctx, p.x, p.y, 21, 3);
+      } else {
+        ctx.fillStyle = 'rgba(200,215,230,.25)';
+        ctx.beginPath(); ctx.arc(p.x, p.y, 15, 0, 7); ctx.fill();
+      }
+
+      // اتجاهات
+      label(ctx, 'الشرق', eastX, horizonY + 22, 14, '#ffd27a');
+      label(ctx, 'الغرب', westX, horizonY + 22, 14, '#ffd27a');
+      label(ctx, 'الجنوب', W / 2, horizonY + 22, 12, 'rgba(230,240,245,.55)');
+
+      // الشروق والغروب
+      label(ctx, 'الشروق ' + clock(pin[0]), eastX - 4, horizonY + 52, 12.5, '#ffe9b0', 'right');
+      label(ctx, 'الغروب ' + clock(pin[1]), westX + 4, horizonY + 52, 12.5, '#ffe9b0', 'left');
+      label(ctx, 'طول النهار ' + ar((pin[1] - pin[0]).toFixed(1)) + ' ساعة', W / 2, horizonY + 84, 12.5, '#cfe0ec');
+      if (!up) label(ctx, 'الشمس تحت الأفق — ليل', W / 2, 40, 13, '#9fb3c4');
+
+      var aNow = up ? alt(dec, t) : 0;
+      out.textContent = clock(t) + ' · ارتفاع ' + ar(Math.round(aNow)) + '°';
+      if (slider && +slider.value !== t) slider.value = t;
+    }
+    function loop(ts) {
+      if (!running) return;
+      if (!last) last = ts;
+      var dt = (ts - last) / 1000; last = ts;
+      t = (t + dt * 1.2) % 24;
+      draw();
+      raf = requestAnimationFrame(loop);
+    }
+    play.addEventListener('click', function () {
+      running = !running;
+      play.textContent = running ? '⏸ وقف' : '▶ شغّل اليوم';
+      play.classList.toggle('on', running);
+      if (running) { last = 0; raf = requestAnimationFrame(loop); }
+      else if (raf) cancelAnimationFrame(raf);
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('#sea3 [data-sea]'), function (b) {
+      b.addEventListener('click', function () {
+        sea = b.dataset.sea;
+        document.querySelectorAll('#sea3 [data-sea]').forEach(function (x) { x.classList.remove('on'); });
+        b.classList.add('on');
+        draw();
+      });
+    });
+    slider.addEventListener('input', function () { t = +slider.value; draw(); });
+    cv.__draw = draw;
+    draw();
+  })();
+
+  /* =========================================================
+     تصنيف المحاصيل
+     ========================================================= */
+  (function crops() {
+    var pool = $('cropPool'), msg = $('cropMsg');
+    if (!pool) return;
+    var ITEMS = [
+      { ar: 'بطيخ', img: 'watermelon.jpg', bin: 'summer' },
+      { ar: 'خيار', img: 'cucumber.jpg', bin: 'summer' },
+      { ar: 'كوسة', img: 'zucchini.jpg', bin: 'summer' },
+      { ar: 'برتقال', img: 'orange.jpg', bin: 'winter' },
+      { ar: 'خس', img: 'lettuce.jpg', bin: 'winter' },
+      { ar: 'فجل', img: 'radish.jpg', bin: 'winter' }
+    ];
+    var sel = null, placed = 0, right = 0;
+    function node(it) {
+      var d = el('div', 'crop');
+      d.dataset.bin = it.bin;
+      d.dataset.name = it.ar;
+      d.draggable = true;
+      d.innerHTML = '<img src="assets/' + it.img + '" alt="' + it.ar + '" loading="lazy"><span>' + it.ar + '</span>';
+      d.addEventListener('click', function (e) {
+        e.stopPropagation();
+        if (d.classList.contains('ok')) return;
+        if (sel) sel.classList.remove('pick');
+        sel = d; d.classList.add('pick');
+        msg.style.color = 'var(--muted)';
+        msg.textContent = 'اخترت ' + it.ar + ' — دلوقتي اضغط على الصندوق الصح.';
+      });
+      d.addEventListener('dragstart', function (e) {
+        sel = d; d.classList.add('pick');
+        if (e.dataTransfer) { e.dataTransfer.setData('text/plain', it.ar); e.dataTransfer.effectAllowed = 'move'; }
+      });
+      return d;
+    }
+    function build() {
+      pool.innerHTML = ''; $('binSummer').innerHTML = ''; $('binWinter').innerHTML = '';
+      $('scSummer').textContent = '٠ من ٣'; $('scWinter').textContent = '٠ من ٣';
+      msg.textContent = ''; placed = 0; right = 0; sel = null;
+      var arr = ITEMS.slice().sort(function () { return Math.random() - 0.5; });
+      arr.forEach(function (it) { pool.appendChild(node(it)); });
+    }
+    function drop(binEl) {
+      if (!sel) { msg.style.color = 'var(--muted)'; msg.textContent = 'اختار صورة الأول.'; return; }
+      var want = sel.dataset.bin, got = binEl.dataset.bin;
+      var target = got === 'summer' ? $('binSummer') : $('binWinter');
+      if (want === got) {
+        sel.classList.remove('pick'); sel.classList.add('ok');
+        target.appendChild(sel); sel = null; placed++; right++;
+        msg.style.color = 'var(--good)';
+        msg.textContent = 'صح! المحصول ده ' + (got === 'summer' ? 'صيفي' : 'شتوي') + '.';
+      } else {
+        sel.classList.add('no');
+        msg.style.color = 'var(--bad)';
+        msg.textContent = 'مش صح — ' + sel.dataset.name + ' مش من محاصيل ' + (got === 'summer' ? 'الصيف' : 'الشتاء') + '.';
+        var bad = sel;
+        setTimeout(function () { bad.classList.remove('no', 'pick'); }, 800);
+        sel = null;
+      }
+      var s = 0, w = 0;
+      Array.prototype.forEach.call($('binSummer').children, function () { s++; });
+      Array.prototype.forEach.call($('binWinter').children, function () { w++; });
+      $('scSummer').textContent = ar(s) + ' من ٣';
+      $('scWinter').textContent = ar(w) + ' من ٣';
+      if (placed === 6) {
+        msg.style.color = 'var(--good)';
+        msg.textContent = 'تمام! صنّفت الـ٦ محاصيل صح — ' + ar(right) + ' من ' + ar(right) + '.';
+      }
+    }
+    Array.prototype.forEach.call(document.querySelectorAll('.bin'), function (binEl) {
+      binEl.addEventListener('click', function () { drop(binEl); });
+      binEl.addEventListener('dragover', function (e) { e.preventDefault(); });
+      binEl.addEventListener('drop', function (e) { e.preventDefault(); drop(binEl); });
+    });
+    build();
+  })();
+
+  /* =========================================================
+     أسئلة التدريب
+     ========================================================= */
+  var PRACTICE = [
+    { q: 'إيه هو الكوكب الأقرب للشمس؟',
+      opts: [{ t: 'عطارد', ok: true, why: 'عطارد على بعد ٥٧٫٩ مليون كم من الشمس — أقرب كوكب.' },
+             { t: 'الزهرة', why: 'الزهرة هي التانية (١٠٨٫٢ مليون كم)، بعد عطارد.' },
+             { t: 'الأرض', why: 'الأرض هي التالتة، على بعد ١٤٩٫٦ مليون كم.' },
+             { t: 'المريخ', why: 'المريخ هو الرابع.' }] },
+    { q: 'إيه هو أكبر كواكب المجموعة الشمسية؟',
+      opts: [{ t: 'المشتري', ok: true, why: 'قطر المشتري ١٤٢٬٩٨٤ كم — أكبر من الأرض بحوالي ١١ مرة.' },
+             { t: 'زحل', why: 'زحل تاني أكبر كوكب، لكن المشتري أكبر منه.' },
+             { t: 'نبتون', why: 'نبتون أصغر من المشتري بكتير.' },
+             { t: 'الأرض', why: 'الأرض صغيرة بالنسبة للكواكب الغازية.' }] },
+    { q: 'إيه هو أصغر كواكب المجموعة الشمسية؟',
+      opts: [{ t: 'عطارد', ok: true, why: 'قطر عطارد ٤٬٨٧٩ كم فقط — أصغر كوكب.' },
+             { t: 'المريخ', why: 'المريخ أكبر من عطارد (٦٬٧٩٢ كم).' },
+             { t: 'الزهرة', why: 'الزهرة قريبة من حجم الأرض، يعني أكبر من عطارد.' },
+             { t: 'بلوتو', why: 'بلوتو مش كوكب — هو كوكب قزم من سنة ٢٠٠٦.' }] },
+    { q: 'أي كوكب من دول كوكب صخري؟',
+      opts: [{ t: 'المريخ', ok: true, why: 'المريخ سطحه صلب صخري، وهو رابع كوكب من الشمس.' },
+             { t: 'المشتري', why: 'المشتري كوكب غازي عملاق، مفيش سطح صلب.' },
+             { t: 'زحل', why: 'زحل غازي عملاق.' },
+             { t: 'نبتون', why: 'نبتون كوكب جليدي عملاق.' }] },
+    { q: 'الأرض بتلف لفة كاملة حوالين محورها في حوالي…',
+      opts: [{ t: '٢٤ ساعة', ok: true, why: 'دورة كاملة = يوم واحد ≈ ٢٣ ساعة و٥٦ دقيقة.' },
+             { t: '٣٦٥ يوم', why: 'ده زمن الدوران حوالين الشمس (السنة).' },
+             { t: '١٢ ساعة', why: '١٢ ساعة نص يوم، مش دورة كاملة.' },
+             { t: '٣٠ يوم', why: 'ده تقريبًا زمن دوران القمر حوالين الأرض.' }] },
+    { q: 'الأرض بتلف حوالين محورها في أي اتجاه؟',
+      opts: [{ t: 'من الغرب إلى الشرق', ok: true, why: 'الدوران من الغرب للشرق، وعلشان كده الشمس بتشرق من الشرق.' },
+             { t: 'من الشرق إلى الغرب', why: 'لو كان كده كانت الشمس هتشرق من الغرب.' },
+             { t: 'من الشمال إلى الجنوب', why: 'الدوران حوالين المحور مش في اتجاه الشمال والجنوب.' },
+             { t: 'بالتبادل كل يوم', why: 'الاتجاه ثابت دايمًا.' }] },
+    { q: 'إيه اللي بيسبب تعاقب الليل والنهار؟',
+      opts: [{ t: 'دوران الأرض حوالين محورها', ok: true, why: 'كل نقطة بتعدّي على الناحية المضوّية والناحية الضلمة.' },
+             { t: 'دوران الأرض حوالين الشمس', why: 'ده بيسبب الفصول، مش الليل والنهار اليومي.' },
+             { t: 'دوران القمر حوالين الأرض', why: 'القمر مش هو السبب في تعاقب الليل والنهار.' },
+             { t: 'ميل محور الأرض', why: 'الميل بيأثر على طول النهار، لكن السبب في التعاقب هو الدوران.' }] },
+    { q: 'زاوية ميل محور الأرض عن العمودي على مستوى مدارها؟',
+      opts: [{ t: '٢٣٫٥°', ok: true, why: 'الميل ده هو سبب الفصول الأربعة.' },
+             { t: '٤٥°', why: 'أكبر من الميل الحقيقي بكتير.' },
+             { t: '٩٠°', why: 'لو كان ٩٠° كان المحور نايم في مستوى المدار.' },
+             { t: '١٠°', why: 'أقل من الميل الحقيقي.' }] },
+    { q: 'إيه السبب الرئيسي لظهور الفصول الأربعة؟',
+      opts: [{ t: 'ميل محور الأرض مع دورانها حوالين الشمس', ok: true, why: 'الميل بيغيّر زاوية أشعة الشمس وطول النهار خلال السنة.' },
+             { t: 'قرب الأرض وبعدها عن الشمس', why: 'ده مفهوم خاطئ — الأرض أقرب للشمس في يناير!' },
+             { t: 'دوران الأرض حوالين محورها', why: 'ده بيسبب الليل والنهار، مش الفصول.' },
+             { t: 'تغيّر حجم الشمس', why: 'حجم الشمس ثابت تقريبًا.' }] },
+    { q: 'الشمس بتشرق من … وبتغرب في …',
+      opts: [{ t: 'الشرق — الغرب', ok: true, why: 'وده بسبب دوران الأرض من الغرب للشرق.' },
+             { t: 'الغرب — الشرق', why: 'عكس الحقيقة.' },
+             { t: 'الشمال — الجنوب', why: 'الشمس مش بتشرق من الشمال.' },
+             { t: 'الجنوب — الشمال', why: 'مش صح.' }] },
+    { q: 'أي كوكب بيلف حوالين الشمس في أقصر وقت؟',
+      opts: [{ t: 'عطارد', ok: true, why: 'عطارد بيلف لفة كاملة في ٨٨ يوم بس.' },
+             { t: 'الأرض', why: 'الأرض بتاخد ٣٦٥٫٢ يوم.' },
+             { t: 'المشتري', why: 'المشتري بياخد حوالي ١٢ سنة.' },
+             { t: 'نبتون', why: 'نبتون أبطأ كوكب — حوالي ١٦٤ سنة!' }] },
+    { q: 'لو إحنا في صيف في نصف الكرة الشمالي، نصف الكرة الجنوبي بيعيش…',
+      opts: [{ t: 'الشتاء', ok: true, why: 'الفصول متعاكسة بين النصين بسبب ميل المحور.' },
+             { t: 'الصيف', why: 'مستحيل يكون صيف في النصين في نفس الوقت.' },
+             { t: 'الربيع', why: 'الفصل المقابل للصيف هو الشتاء.' },
+             { t: 'الخريف', why: 'الفصل المقابل للصيف هو الشتاء.' }] }
+  ];
+
+  var EXAM = [
+    { q: 'الترتيب الصح للكواكب من الأقرب للشمس للأبعد هو…',
+      opts: [{ t: 'عطارد، الزهرة، الأرض، المريخ، المشتري، زحل، أورانوس، نبتون', ok: true },
+             { t: 'الزهرة، عطارد، الأرض، المريخ، زحل، المشتري، نبتون، أورانوس' },
+             { t: 'عطارد، الأرض، الزهرة، المريخ، المشتري، زحل، نبتون، أورانوس' },
+             { t: 'الأرض، عطارد، الزهرة، المريخ، المشتري، أورانوس، زحل، نبتون' }],
+      why: 'الترتيب من الشمس: عطارد ٥٧٫٩ ثم الزهرة ١٠٨٫٢ ثم الأرض ١٤٩٫٦ ثم المريخ ٢٢٨ ثم المشتري ٧٧٨٫٥ ثم زحل ١٤٣٢ ثم أورانوس ٢٨٦٧ ثم نبتون ٤٥١٥ مليون كم.' },
+    { q: 'أي كوكب من دول يعتبر من الكواكب الغازية/الجليدية العملاقة؟',
+      opts: [{ t: 'أورانوس', ok: true }, { t: 'المريخ' }, { t: 'عطارد' }, { t: 'الزهرة' }],
+      why: 'أورانوس ونبتون كواكب جليدية عملاقة، والمشتري وزحل غازية عملاقة. أما عطارد والزهرة والمريخ فصخرية.' },
+    { q: 'ليه الكواكب ما بتتصادمش وهي بتلف حوالين الشمس؟',
+      opts: [{ t: 'لأن كل كوكب بيلف في مدار خاص بيه بسرعة مختلفة', ok: true },
+             { t: 'لأن الكواكب بتتحرك في نفس السرعة بالظبط' },
+             { t: 'لأن الشمس بتمنعهم تقرب من بعض' },
+             { t: 'لأن الكواكب ملهاش كتلة' }],
+      why: 'كل كوكب في مدار ثابت حوالين الشمس، وسرعاتهم مختلفة، فمفيش تقاطع في المسارات.' },
+    { q: 'الأرض بتلف حوالين الشمس لفة كاملة في حوالي…',
+      opts: [{ t: '٣٦٥ يوم', ok: true }, { t: '٢٤ ساعة' }, { t: '٨٨ يوم' }, { t: '٢٩ سنة' }],
+      why: 'سنة واحدة ≈ ٣٦٥٫٢ يوم. أما ٢٤ ساعة فهي دورة حوالين المحور.' },
+    { q: 'الحركة الظاهرية للشمس من الشرق للغرب سببها…',
+      opts: [{ t: 'دوران الأرض حوالين محورها من الغرب للشرق', ok: true },
+             { t: 'دوران الشمس حوالين الأرض' },
+             { t: 'دوران القمر حوالين الأرض' },
+             { t: 'ميل محور الأرض' }],
+      why: 'الشمس مش بتلف حوالينا؛ إحنا اللي بنلف، فبنتخيّل إنها بتتحرك في الاتجاه المعاكس لدوراننا.' },
+    { q: 'في ٢١ يونيو، نص الكرة الشمالي بيعيش…',
+      opts: [{ t: 'أطول نهار في السنة (بداية الصيف)', ok: true },
+             { t: 'أقصر نهار في السنة' },
+             { t: 'ليل ونهار متساويين' },
+             { t: 'الشتاء' }],
+      why: 'في ٢١ يونيو القطب الشمالي مايل ناحية الشمس، فيبقى أطول نهار وأقصر ليل في النص الشمالي.' },
+    { q: 'إيه أكبر كوكب من حيث القطر؟',
+      opts: [{ t: 'المشتري — ١٤٢٬٩٨٤ كم', ok: true },
+             { t: 'زحل — ١٢٠٬٥٣٦ كم' },
+             { t: 'الأرض — ١٢٬٧٥٦ كم' },
+             { t: 'نبتون — ٤٩٬٥٢٨ كم' }],
+      why: 'المشتري أكبر كوكب في المجموعة الشمسية، وقطره حوالي ١١ مرة قطر الأرض.' },
+    { q: 'أي مجموعة دي كلها محاصيل صيفية؟',
+      opts: [{ t: 'بطيخ، خيار، كوسة', ok: true },
+             { t: 'برتقال، خس، فجل' },
+             { t: 'بطيخ، برتقال، خس' },
+             { t: 'خس، فجل، كوسة' }],
+      why: 'الصيف: بطيخ وخيار وكوسة. الشتاء: برتقال وخس وفجل.' },
+    { q: 'ليه أشعة الشمس بتسخّن سطح الأرض أكتر في الصيف؟',
+      opts: [{ t: 'لأنها بتوصل بزاوية أقرب للعمودي، والنهار أطول', ok: true },
+             { t: 'لأن الشمس بتبقى أكبر' },
+             { t: 'لأن الأرض بتبقى أقرب للشمس' },
+             { t: 'لأن الهوا بيمنع الحرارة تخرج' }],
+      why: 'الأشعة العمودية بتتركّز على مساحة أصغر، والنهار الأطول معناه وقت تسخين أطول — وده بسبب ميل المحور.' },
+    { q: 'أي كوكب بياخد أطول وقت علشان يلف لفة كاملة حوالين الشمس؟',
+      opts: [{ t: 'نبتون — حوالي ١٦٤ سنة', ok: true },
+             { t: 'المشتري — حوالي ١٢ سنة' },
+             { t: 'زحل — حوالي ٢٩ سنة' },
+             { t: 'أورانوس — حوالي ٨٤ سنة' }],
+      why: 'كل ما الكوكب يبعد عن الشمس، كل ما مداره أطول ولفته بتاخد وقت أكبر. نبتون أبعد كوكب، فلفته ١٦٣٫٨ سنة.' }
+  ];
+
+  /* =========================================================
+     محرك التدريبات (تصحيح فوري)
+     ========================================================= */
+  (function practice() {
+    var host = $('practiceHost'); if (!host) return;
+    var i = 0, score = 0, marks = [], answered = false;
+    var t0 = null, timerId = null, prTime = $('prTime'), prStart = $('prStart');
+    prStart.addEventListener('click', function () {
+      if (timerId) { clearInterval(timerId); timerId = null; prStart.textContent = 'ابدأ المؤقت'; return; }
+      t0 = Date.now();
+      prStart.textContent = '⏸ وقف المؤقت';
+      timerId = setInterval(function () {
+        var s = Math.floor((Date.now() - t0) / 1000);
+        prTime.textContent = ar(pad(Math.floor(s / 60)) + ':' + pad(s % 60));
+      }, 500);
+    });
+    function head() {
+      var h = el('div', 'qmeta');
+      h.appendChild(el('span', null, 'سؤال ' + ar(i + 1) + ' من ' + ar(PRACTICE.length)));
+      h.appendChild(el('span', 'score', 'صح ' + ar(score)));
+      return h;
+    }
+    function dots() {
+      var d = el('div', 'dots');
+      PRACTICE.forEach(function (_, k) {
+        var s = el('i');
+        if (marks[k] === 1) s.className = 'on';
+        else if (marks[k] === 0) s.className = 'miss';
+        d.appendChild(s);
+      });
+      return d;
+    }
+    function render() {
+      host.innerHTML = '';
+      var box = el('div', 'qbox');
+      box.appendChild(head());
+      box.appendChild(dots());
+      box.appendChild(el('div', 'qtext', PRACTICE[i].q));
+      var wrap = el('div', 'opts'), fb = el('div', 'fb'), foot = el('div', 'qfoot');
+      var next = el('button', 'btn', 'السؤال اللي بعده ›');
+      next.disabled = true;
+      PRACTICE[i].opts.forEach(function (o, k) {
+        var b = el('button', 'opt');
+        b.appendChild(el('span', 'k', 'أ'));
+        var v = el('span', 'v'); v.textContent = o.t; b.appendChild(v);
+        b.addEventListener('click', function () { pick(k, wrap, fb, next, box); });
+        wrap.appendChild(b);
+      });
+      box.appendChild(wrap); box.appendChild(fb);
+      foot.appendChild(next); box.appendChild(foot);
+      host.appendChild(box);
+      answered = false;
+      var ks = wrap.querySelectorAll('.opt .k');
+      ['أ', 'ب', 'ج', 'د'].forEach(function (L, n) { if (ks[n]) ks[n].textContent = L; });
+      next.addEventListener('click', function () {
+        i++;
+        if (i >= PRACTICE.length) return finish();
+        render();
+        host.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      });
+    }
+    function pick(k, wrap, fb, next, box) {
+      if (answered) return;
+      answered = true;
+      var q = PRACTICE[i], ok = !!q.opts[k].ok;
+      var btns = wrap.querySelectorAll('.opt');
+      Array.prototype.forEach.call(btns, function (b, n) {
+        b.disabled = true;
+        if (q.opts[n].ok) b.classList.add('correct');
+        else if (n === k) b.classList.add('wrong');
+        else b.classList.add('dim');
+      });
+      if (ok) {
+        score++; marks[i] = 1;
+        fb.className = 'fb ok on';
+        fb.innerHTML = '<span class="lbl">صح</span>' + (q.opts[k].why || '');
+      } else {
+        marks[i] = 0;
+        var right = '';
+        q.opts.forEach(function (o) { if (o.ok) right = o.t; });
+        fb.className = 'fb no on';
+        fb.innerHTML = '<span class="lbl">الإجابة الصح: ' + right + '</span>' + (q.opts[k].why || '');
+      }
+      var meta = box.querySelector('.qmeta .score');
+      if (meta) meta.textContent = 'صح ' + ar(score);
+      var d = box.querySelector('.dots');
+      if (d && d.children[i]) d.children[i].className = ok ? 'on' : 'miss';
+      next.disabled = false;
+      next.textContent = (i === PRACTICE.length - 1) ? 'شوف النتيجة ›' : 'السؤال اللي بعده ›';
+    }
+    function finish() {
+      host.innerHTML = '';
+      var pct = Math.round(score / PRACTICE.length * 100);
+      var box = el('div', 'qbox');
+      var r = el('div', 'result');
+      var msg = pct === 100 ? 'كامل الدرجة — ممتاز جدًا.' :
+        pct >= 75 ? 'مستوى حلو. راجع اللي غلط وخلاص.' :
+        pct >= 50 ? 'أساس كويس، محتاج مراجعة الأجزاء اللي تحت.' :
+        'ارجع للشرح والمحاكاة تاني، وبعدين جرّب من جديد.';
+      r.appendChild(el('div', 'big', ar(score) + ' / ' + ar(PRACTICE.length)));
+      r.appendChild(el('div', 'lbl', ar(pct) + '% · ' + msg));
+      box.appendChild(r);
+      var wrongs = [];
+      PRACTICE.forEach(function (q, k) { if (marks[k] === 0) wrongs.push(q); });
+      if (wrongs.length) {
+        var ml = el('div', 'misslist');
+        wrongs.forEach(function (q) {
+          var right = '';
+          q.opts.forEach(function (o) { if (o.ok) right = o.t; });
+          var d = el('div');
+          d.innerHTML = '<b>' + q.q + '</b><br>الإجابة الصح: ' + right + (q.why ? ' — ' + q.why : '');
+          ml.appendChild(d);
+        });
+        box.appendChild(el('div', 'hintline', 'راجع الأخطاء:'));
+        box.appendChild(ml);
+      }
+      var foot = el('div', 'qfoot');
+      var again = el('button', 'btn gold wide', 'جرّب تاني');
+      again.addEventListener('click', function () { i = 0; score = 0; marks = []; render(); });
+      foot.appendChild(again); box.appendChild(foot);
+      host.appendChild(box);
+    }
+    render();
+  })();
+
+  /* =========================================================
+     الامتحان + الشهادة
+     ========================================================= */
+  (function exam() {
+    var host = $('examHost'), wrap = $('examWrap'), certWrap = $('certWrap');
+    var startBtn = $('exStart'), submitBtn = $('exSubmit'), timeEl = $('exTime'), nameIn = $('stuName');
+    if (!host) return;
+    var answers = new Array(EXAM.length).fill(-1);
+    var started = false, submitted = false, timerId = null, left = 480;
+
+    function tick() {
+      left--;
+      if (left <= 0) { left = 0; render2(); doSubmit(true); }
+      timeEl.textContent = ar(pad(Math.floor(left / 60)) + ':' + pad(left % 60));
+      if (left <= 60) timeEl.style.color = '#ff8b7d';
+    }
+    function render2() { /* placeholder لتفادي خطأ التوقيت */ }
+
+    function build() {
+      host.innerHTML = '';
+      EXAM.forEach(function (q, qi) {
+        var card = el('div', 'qbox');
+        card.style.marginBottom = '12px';
+        card.appendChild(el('div', 'qmeta', '<span>سؤال ' + ar(qi + 1) + ' من ' + ar(EXAM.length) + '</span>'));
+        card.appendChild(el('div', 'qtext', q.q));
+        var wrapO = el('div', 'opts');
+        q.opts.forEach(function (o, oi) {
+          var b = el('button', 'opt');
+          b.appendChild(el('span', 'k', ['أ', 'ب', 'ج', 'د'][oi]));
+          var v = el('span', 'v'); v.textContent = o.t; b.appendChild(v);
+          b.addEventListener('click', function () {
+            if (submitted) return;
+            answers[qi] = oi;
+            Array.prototype.forEach.call(wrapO.children, function (x) { x.classList.remove('picked'); });
+            b.classList.add('picked');
+            b.style.borderColor = 'var(--gold-2)';
+            b.style.background = 'var(--gold-soft)';
+          });
+          wrapO.appendChild(b);
+        });
+        card.appendChild(wrapO);
+        host.appendChild(card);
+      });
+    }
+    function doSubmit(auto) {
+      if (submitted) return;
+      submitted = true;
+      if (timerId) { clearInterval(timerId); timerId = null; }
+      var score = 0, wrongs = [];
+      EXAM.forEach(function (q, qi) {
+        var ok = answers[qi] > -1 && !!q.opts[answers[qi]].ok;
+        if (ok) score++;
+        else {
+          var right = '';
+          q.opts.forEach(function (o) { if (o.ok) right = o.t; });
+          wrongs.push({ q: q.q, right: right, why: q.why || '' });
+        }
+      });
+      // تلوين الإجابات
+      Array.prototype.forEach.call(host.querySelectorAll('.qbox'), function (card, qi) {
+        var opts = card.querySelectorAll('.opt');
+        var rightIdx = -1;
+        EXAM[qi].opts.forEach(function (o, oi) { if (o.ok) rightIdx = oi; });
+        Array.prototype.forEach.call(opts, function (b, oi) {
+          b.disabled = true;
+          b.style.background = ''; b.style.borderColor = '';
+          if (oi === rightIdx) b.classList.add('correct');
+          else if (oi === answers[qi]) b.classList.add('wrong');
+        });
+      });
+      var box = el('div', 'qbox');
+      var r = el('div', 'result');
+      var pct = Math.round(score / EXAM.length * 100);
+      r.appendChild(el('div', 'big', ar(score) + ' / ' + ar(EXAM.length)));
+      r.appendChild(el('div', 'lbl', ar(pct) + '%' + (auto ? ' · انتهى الوقت' : '')));
+      box.appendChild(r);
+      if (wrongs.length) {
+        box.appendChild(el('div', 'hintline', 'مراجعة الأخطاء:'));
+        var ml = el('div', 'misslist');
+        wrongs.forEach(function (w) {
+          var d = el('div');
+          d.innerHTML = '<b>' + w.q + '</b><br>الصح: ' + w.right + (w.why ? '<br>' + w.why : '');
+          ml.appendChild(d);
+        });
+        box.appendChild(ml);
+      }
+      wrap.appendChild(box);
+
+      if (score >= 8) {
+        var nm = (nameIn.value || '').trim();
+        if (!nm) {
+          certWrap.innerHTML = '<div class="note"><b>جبت ' + ar(score) + ' من ' + ar(EXAM.length) + ' — تستاهل الشهادة.</b><br>اكتب اسمك فوق واضغط «اعرض الشهادة».</div>';
+          var b2 = el('button', 'btn gold wide', 'اعرض الشهادة');
+          b2.addEventListener('click', function () { showCert(score, nm); });
+          certWrap.appendChild(b2);
+          // إعادة المحاولة مع الاسم
+          nameIn.addEventListener('change', function () { if ((nameIn.value || '').trim()) { showCert(score, nameIn.value.trim()); } });
+        } else {
+          showCert(score, nm);
+        }
+      } else {
+        certWrap.innerHTML = '<div class="note"><b>نتيجتك ' + ar(score) + ' من ' + ar(EXAM.length) + '.</b><br>محتاج ' + ar(8) + ' علشان الشهادة — راجع الأخطاء فوق، اقرأ الشرح تاني، وجرّب من جديد.</div>';
+      }
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'تم التسليم';
+    }
+    function showCert(score, nm) {
+      var d = new Date();
+      var months = ['يناير', 'فبراير', 'مارس', 'أبريل', 'مايو', 'يونيو', 'يوليو', 'أغسطس', 'سبتمبر', 'أكتوبر', 'نوفمبر', 'ديسمبر'];
+      var dateStr = ar(d.getDate()) + ' ' + months[d.getMonth()] + ' ' + ar(d.getFullYear());
+      certWrap.innerHTML =
+        '<div class="cert">' +
+        '<div class="ct">شهادة إتمام درس</div>' +
+        '<h3>نظام الشمس والأرض</h3>' +
+        '<p>تشهد هذه الشهادة أن</p>' +
+        '<div class="nm">' + nm.replace(/[<>]/g, '') + '</div>' +
+        '<p>أتمّ درس «نظام الشمس والأرض» — علوم، الصف الأول الإعدادي<br>' +
+        'وحصل على <b>' + ar(score) + ' من ' + ar(EXAM.length) + '</b> في الاختبار النهائي.</p>' +
+        '<div class="sig">إعداد د. محمد حمدي</div>' +
+        '<p style="margin-top:6px;font-size:.74rem">' + dateStr + '</p>' +
+        '</div>';
+      certWrap.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+    startBtn.addEventListener('click', function () {
+      if (started) return;
+      started = true;
+      wrap.hidden = false;
+      build();
+      startBtn.textContent = 'الامتحان شغّال…';
+      startBtn.disabled = true;
+      left = 480;
+      timeEl.textContent = '٠٨:٠٠';
+      timerId = setInterval(tick, 1000);
+      wrap.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+    submitBtn.addEventListener('click', function () { doSubmit(false); });
+  })();
+
+  /* =========================================================
+     إعادة رسم المحاكاة عند تغيير حجم الشاشة
+     ========================================================= */
+  (function resizeSims() {
+    var tmr;
+    window.addEventListener('resize', function () {
+      clearTimeout(tmr);
+      tmr = setTimeout(function () {
+        ['c1', 'c2', 'c3'].forEach(function (id) {
+          var cv = $(id);
+          if (!cv || !cv.__draw) return;
+          setup(cv, cv.__W, cv.__H);
+          cv.__draw();
+        });
+      }, 250);
+    });
+  })();
+
+  /* =========================================================
+     فهرس لاصق + تتبع القسم
+     ========================================================= */
+  (function toc() {
+    var links = Array.prototype.slice.call(document.querySelectorAll('.toc a'));
+    if (!links.length) return;
+    var map = {};
+    links.forEach(function (a) { map[a.getAttribute('href').slice(1)] = a; });
+    var secs = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+    if ('IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) {
+            links.forEach(function (a) { a.classList.remove('on'); });
+            var a = map[e.target.id];
+            if (a) {
+              a.classList.add('on');
+              var box = a.parentNode;
+              box.scrollTo({ left: a.offsetLeft - box.clientWidth / 2 + a.clientWidth / 2, behavior: 'smooth' });
+            }
+          }
+        });
+      }, { rootMargin: '-45% 0px -50% 0px', threshold: 0 });
+      secs.forEach(function (s) { io.observe(s); });
+    }
+  })();
+
+})();
+</script>
+</body>
+</html>
