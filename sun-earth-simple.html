@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>مؤمن · علوم — نظام الشمس والأرض (مبسط)</title>
+<meta name="description" content="درس مبسط في علوم أولى إعدادي: الشمس والكواكب الثمانية، الكواكب الصخرية والغازية، الليل والنهار، الفصول الأربعة، والحركة الظاهرية للشمس. إعداد د. محمد حمدي">
+<meta name="theme-color" content="#0f2c4a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%230f2c4a'/%3E%3Ccircle cx='32' cy='32' r='10' fill='%23e8a13a'/%3E%3Cellipse cx='32' cy='32' rx='23' ry='9' fill='none' stroke='%23e8a13a' stroke-width='2' transform='rotate(-20 32 32)'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#0f2c4a;
+    --ink:#17324d;
+    --muted:#5a7086;
+    --accent:#e8a13a;
+    --bg:#faf6ee;
+    --card:#ffffff;
+    --line:#e9dfcc;
+    --r:22px;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:'Cairo',system-ui,-apple-system,'Segoe UI',Tahoma,sans-serif;
+    font-size:clamp(18px,4.6vw,21px);
+    line-height:1.85;
+    padding:0 14px 40px;
+  }
+  .wrap{max-width:640px;margin:0 auto}
+
+  /* ===== الغلاف ===== */
+  header.hero{
+    background:linear-gradient(160deg,#123a5e,#0f2c4a 60%,#0b2138);
+    color:#fff;border-radius:0 0 28px 28px;margin:0 -14px 22px;padding:30px 22px 26px;text-align:center;
+  }
+  header.hero .sun{
+    width:64px;height:64px;margin:0 auto 12px;border-radius:50%;
+    background:radial-gradient(circle at 35% 35%,#ffd98a,#e8a13a);
+    box-shadow:0 0 0 10px rgba(232,161,58,.16),0 0 0 22px rgba(232,161,58,.07);
+  }
+  header.hero h1{font-size:clamp(1.6rem,7vw,2.1rem);margin:0 0 8px;font-weight:900;letter-spacing:-.5px}
+  header.hero p{margin:0;font-size:.95rem;color:#cfe0ef;font-weight:600}
+
+  /* ===== الأقسام ===== */
+  section{margin:0 0 26px}
+  h2{
+    display:flex;align-items:center;gap:10px;
+    font-size:clamp(1.15rem,5.4vw,1.35rem);font-weight:900;color:var(--navy);
+    margin:0 0 14px;line-height:1.5;
+  }
+  h2 .n{
+    flex:0 0 auto;width:38px;height:38px;border-radius:12px;background:var(--accent);color:#2a1a04;
+    display:grid;place-items:center;font-size:1rem;font-weight:900;
+  }
+
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--r);
+    padding:18px 20px;margin:0 0 14px;
+    box-shadow:0 6px 18px rgba(15,44,74,.05);
+  }
+  .card h3{margin:0 0 6px;font-size:1.05rem;font-weight:900;color:var(--navy);line-height:1.5}
+  .card p{margin:0;font-size:1rem;color:var(--ink);line-height:1.9}
+  .card p + p{margin-top:8px}
+  .en{font-weight:700;color:var(--muted);font-size:.85em;direction:ltr;display:inline-block}
+
+  /* ===== شريط الكواكب ===== */
+  .planets{display:flex;gap:12px;overflow-x:auto;padding:4px 2px 12px;scroll-snap-type:x proximity}
+  .planets::-webkit-scrollbar{height:5px}
+  .planets::-webkit-scrollbar-thumb{background:#d8cbb2;border-radius:9px}
+  .planet{
+    flex:0 0 92px;scroll-snap-align:center;text-align:center;
+    background:var(--card);border:1px solid var(--line);border-radius:18px;padding:10px 6px 8px;
+  }
+  .planet img{width:58px;height:58px;border-radius:50%;object-fit:cover;display:block;margin:0 auto 6px;background:#0b1a28}
+  .planet b{display:block;font-size:.82rem;color:var(--navy);font-weight:800;line-height:1.4}
+  .planet span{display:block;font-size:.7rem;color:var(--accent);font-weight:900}
+
+  /* ===== المحاكاة ===== */
+  .sim{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:12px 12px 16px;margin:0 0 14px}
+  .sim svg{display:block;width:100%;height:auto}
+  .sim .now{
+    text-align:center;font-weight:900;font-size:1.1rem;color:var(--navy);
+    background:#fdf4e4;border:1px solid #f0dcb8;border-radius:14px;padding:10px 12px;margin:6px 0 14px;
+  }
+  .sim .ctrl{display:flex;align-items:center;gap:12px;padding:0 4px}
+  .sim button{
+    flex:0 0 auto;min-width:96px;min-height:52px;border:0;border-radius:14px;
+    background:var(--navy);color:#fff;font-family:inherit;font-size:1rem;font-weight:900;cursor:pointer;
+  }
+  .sim button:active{transform:scale(.97)}
+  .sim input[type=range]{flex:1 1 auto;accent-color:var(--accent);height:34px}
+  .hint{font-size:.85rem;color:var(--muted);text-align:center;margin:10px 0 0;font-weight:600}
+
+  /* ===== الأسئلة ===== */
+  .q{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px 18px;margin:0 0 14px}
+  .q h3{margin:0 0 12px;font-size:1.02rem;font-weight:800;color:var(--navy);line-height:1.7}
+  .q .opt{
+    display:block;width:100%;text-align:right;font-family:inherit;font-size:.98rem;font-weight:700;
+    background:#fbf8f1;color:var(--ink);border:1.5px solid var(--line);border-radius:14px;
+    padding:13px 16px;margin:0 0 9px;min-height:52px;cursor:pointer;line-height:1.6;
+  }
+  .q .opt:active{transform:scale(.99)}
+  .q .opt.ok{background:#e9f7ee;border-color:#3f9c62;color:#1d6b3d}
+  .q .opt.no{background:#fdeceb;border-color:#cf5a4e;color:#8d2a22}
+  .q .why{
+    display:none;margin:10px 0 0;font-size:.9rem;font-weight:700;color:var(--navy);
+    background:#fdf4e4;border:1px solid #f0dcb8;border-radius:12px;padding:10px 14px;line-height:1.8;
+  }
+  .q.done .why{display:block}
+
+  /* ===== الخلاصة ===== */
+  .summary{background:linear-gradient(180deg,#fff,#fdf7ea);border:1.5px solid #eeddbd}
+  .summary ul{margin:0;padding:0;list-style:none}
+  .summary li{
+    position:relative;padding:0 30px 0 0;margin:0 0 12px;font-size:.98rem;line-height:1.8;font-weight:700;color:var(--ink);
+  }
+  .summary li:last-child{margin-bottom:0}
+  .summary li::before{
+    content:"";position:absolute;right:6px;top:.62em;width:9px;height:9px;border-radius:50%;background:var(--accent);
+  }
+
+  footer{text-align:center;color:var(--muted);font-size:.85rem;font-weight:700;margin:34px 0 0;padding-top:18px;border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <div class="sun" aria-hidden="true"></div>
+    <h1>نظام الشمس والأرض</h1>
+    <p>كل فكرة في سطر واحد — للمراجعة السريعة</p>
+  </header>
+
+  <!-- ١ -->
+  <section>
+    <h2><span class="n">١</span> الشمس والكواكب الثمانية</h2>
+
+    <div class="card">
+      <h3>الشمس</h3>
+      <p>الشمس نجم (<span class="en">star</span>) كبير جدًا، وبيطلع ضوء وحرارة.</p>
+    </div>
+
+    <div class="card">
+      <h3>الكواكب الثمانية</h3>
+      <p>حوالين الشمس بيلف ٨ كواكب (<span class="en">planets</span>)، كل واحد في مساره.</p>
+    </div>
+
+    <div class="planets" aria-label="ترتيب الكواكب من الأقرب للشمس">
+      <div class="planet"><img src="assets/mercury.jpg" alt="عطارد" loading="lazy"><span>١</span><b>عطارد</b></div>
+      <div class="planet"><img src="assets/venus.jpg" alt="الزهرة" loading="lazy"><span>٢</span><b>الزهرة</b></div>
+      <div class="planet"><img src="assets/earth.jpg" alt="الأرض" loading="lazy"><span>٣</span><b>الأرض</b></div>
+      <div class="planet"><img src="assets/mars.jpg" alt="المريخ" loading="lazy"><span>٤</span><b>المريخ</b></div>
+      <div class="planet"><img src="assets/jupiter.jpg" alt="المشتري" loading="lazy"><span>٥</span><b>المشتري</b></div>
+      <div class="planet"><img src="assets/saturn.jpg" alt="زحل" loading="lazy"><span>٦</span><b>زحل</b></div>
+      <div class="planet"><img src="assets/uranus.jpg" alt="أورانوس" loading="lazy"><span>٧</span><b>أورانوس</b></div>
+      <div class="planet"><img src="assets/neptune.jpg" alt="نبتون" loading="lazy"><span>٨</span><b>نبتون</b></div>
+    </div>
+    <p class="hint">من الأقرب للشمس ← للأبعد</p>
+  </section>
+
+  <!-- ٢ -->
+  <section>
+    <h2><span class="n">٢</span> الكواكب الصخرية والغازية</h2>
+
+    <div class="card">
+      <h3>صخرية</h3>
+      <p>عطارد والزهرة والأرض والمريخ — سطحها صلب، وقريبة من الشمس.</p>
+    </div>
+
+    <div class="card">
+      <h3>غازية</h3>
+      <p>المشتري وزحل وأورانوس ونبتون — ملهاش سطح صلب، وبعيدة عن الشمس.</p>
+    </div>
+  </section>
+
+  <!-- ٣ -->
+  <section>
+    <h2><span class="n">٣</span> ليه فيه ليل ونهار</h2>
+
+    <div class="card">
+      <h3>الأرض بتلف حوالين نفسها</h3>
+      <p>لفّة كاملة بتاخد ٢٤ ساعة، ودي اليوم (<span class="en">day</span>).</p>
+    </div>
+
+    <div class="card">
+      <h3>نص نهار ونص ليل</h3>
+      <p>النص اللي قدام الشمس نهار، والنص التاني ليل.</p>
+    </div>
+
+    <div class="sim">
+      <svg viewBox="0 0 420 280" role="img" aria-label="محاكاة: الأرض بتلف حوالين نفسها والشمس على الشمال">
+        <defs>
+          <radialGradient id="sunG" cx="35%" cy="35%">
+            <stop offset="0%" stop-color="#ffd98a"/>
+            <stop offset="100%" stop-color="#e8a13a"/>
+          </radialGradient>
+          <marker id="arw" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+            <path d="M0,0 L10,5 L0,10 z" fill="#e8a13a"/>
+          </marker>
+        </defs>
+
+        <!-- الشمس -->
+        <circle cx="52" cy="140" r="30" fill="url(#sunG)"/>
+        <g stroke="#e8a13a" stroke-width="3" stroke-linecap="round">
+          <line x1="52" y1="92" x2="52" y2="80"/>
+          <line x1="52" y1="188" x2="52" y2="200"/>
+          <line x1="4" y1="140" x2="12" y2="140"/>
+          <line x1="14" y1="108" x2="22" y2="114"/>
+          <line x1="14" y1="172" x2="22" y2="166"/>
+        </g>
+        <text x="52" y="238" text-anchor="middle" font-family="Cairo,sans-serif" font-size="15" font-weight="800" fill="#0f2c4a">الشمس</text>
+
+        <!-- أشعة -->
+        <g stroke="#e8a13a" stroke-width="3" stroke-linecap="round" marker-end="url(#arw)">
+          <line x1="92" y1="104" x2="120" y2="104"/>
+          <line x1="92" y1="140" x2="120" y2="140"/>
+          <line x1="92" y1="176" x2="120" y2="176"/>
+        </g>
+
+        <!-- الأرض -->
+        <path d="M270,68 A72,72 0 0 0 270,212 Z" fill="#cfe9ff"/>
+        <path d="M270,68 A72,72 0 0 1 270,212 Z" fill="#16324f"/>
+        <circle cx="270" cy="140" r="72" fill="none" stroke="#0f2c4a" stroke-width="2.5"/>
+        <text x="238" y="146" text-anchor="middle" font-family="Cairo,sans-serif" font-size="15" font-weight="800" fill="#0f2c4a">نهار</text>
+        <text x="304" y="146" text-anchor="middle" font-family="Cairo,sans-serif" font-size="15" font-weight="800" fill="#e7eef5">ليل</text>
+        <circle id="city" cx="198" cy="140" r="9" fill="#e8a13a" stroke="#fff" stroke-width="2.5"/>
+        <text x="270" y="238" text-anchor="middle" font-family="Cairo,sans-serif" font-size="15" font-weight="800" fill="#0f2c4a">الأرض</text>
+      </svg>
+
+      <div class="now" id="nowLine">دلوقتي نهار في القاهرة ☀️</div>
+
+      <div class="ctrl">
+        <button id="playBtn" type="button">شغّل</button>
+        <input id="rot" type="range" min="0" max="360" value="180" step="1" aria-label="لفّة الأرض">
+      </div>
+      <p class="hint">حرّك السلايدر، وشوف النقطة بتدخل النهار وتطلع منه.</p>
+    </div>
+  </section>
+
+  <!-- ٤ -->
+  <section>
+    <h2><span class="n">٤</span> ليه فيه فصول</h2>
+
+    <div class="card">
+      <h3>الأرض بتلف حوالين الشمس</h3>
+      <p>لفّة كاملة بتاخد سنة (<span class="en">year</span>)، حوالي ٣٦٥ يوم.</p>
+    </div>
+
+    <div class="card">
+      <h3>محورها مايل</h3>
+      <p>محور الأرض مايل ٢٣٫٥°، والميل ثابت طول السنة.</p>
+    </div>
+
+    <div class="card">
+      <h3>النتيجة</h3>
+      <p>لما الميل يخلي الشمس تيجي علينا مباشرة، النهار يطول → صيف.</p>
+    </div>
+
+    <div class="sim">
+      <svg viewBox="0 0 420 320" role="img" aria-label="رسم توضيحي: ميل محور الأرض والفصول الأربعة">
+        <ellipse cx="210" cy="160" rx="158" ry="96" fill="none" stroke="#d8cbb2" stroke-width="2" stroke-dasharray="7 7"/>
+        <circle cx="210" cy="160" r="26" fill="url(#sunG)"/>
+        <text x="210" y="167" text-anchor="middle" font-family="Cairo,sans-serif" font-size="13" font-weight="800" fill="#3a2606">الشمس</text>
+
+        <!-- أعلى: صيف شمال -->
+        <g>
+          <circle cx="210" cy="64" r="19" fill="#7fbde8" stroke="#0f2c4a" stroke-width="2"/>
+          <line x1="201" y1="82" x2="219" y2="46" stroke="#e8a13a" stroke-width="3" stroke-linecap="round"/>
+          <text x="210" y="34" text-anchor="middle" font-family="Cairo,sans-serif" font-size="14" font-weight="800" fill="#0f2c4a">صيف (نصف الشمال)</text>
+        </g>
+        <!-- أسفل: شتاء شمال -->
+        <g>
+          <circle cx="210" cy="256" r="19" fill="#7fbde8" stroke="#0f2c4a" stroke-width="2"/>
+          <line x1="201" y1="274" x2="219" y2="238" stroke="#e8a13a" stroke-width="3" stroke-linecap="round"/>
+          <text x="210" y="302" text-anchor="middle" font-family="Cairo,sans-serif" font-size="14" font-weight="800" fill="#0f2c4a">شتاء (نصف الشمال)</text>
+        </g>
+        <!-- يمين ويسار -->
+        <g>
+          <circle cx="368" cy="160" r="17" fill="#7fbde8" stroke="#0f2c4a" stroke-width="2"/>
+          <line x1="360" y1="176" x2="376" y2="144" stroke="#e8a13a" stroke-width="3" stroke-linecap="round"/>
+          <text x="368" y="204" text-anchor="middle" font-family="Cairo,sans-serif" font-size="13" font-weight="800" fill="#5a7086">ربيع</text>
+        </g>
+        <g>
+          <circle cx="52" cy="160" r="17" fill="#7fbde8" stroke="#0f2c4a" stroke-width="2"/>
+          <line x1="44" y1="176" x2="60" y2="144" stroke="#e8a13a" stroke-width="3" stroke-linecap="round"/>
+          <text x="52" y="204" text-anchor="middle" font-family="Cairo,sans-serif" font-size="13" font-weight="800" fill="#5a7086">خريف</text>
+        </g>
+      </svg>
+      <p class="hint">الميل ثابت، وكل نص سنة نص الكرة الشمالي يبقى أقرب للشمس.</p>
+    </div>
+  </section>
+
+  <!-- ٥ -->
+  <section>
+    <h2><span class="n">٥</span> الشمس بتتحرك في السما إزاي</h2>
+
+    <div class="card">
+      <h3>اللي إحنا شايفينه</h3>
+      <p>بنشوف الشمس تطلع من الشرق، وتغرب في الغرب.</p>
+    </div>
+
+    <div class="card">
+      <h3>الحقيقة</h3>
+      <p>دي حركة ظاهرية، لأن الأرض هي اللي بتلف من الغرب للشرق.</p>
+    </div>
+
+    <div class="sim">
+      <svg viewBox="0 0 420 200" role="img" aria-label="رسم توضيحي: مسار الشمس الظاهر من الشرق للغرب">
+        <path d="M60,160 Q210,30 360,160" fill="none" stroke="#d8cbb2" stroke-width="3" stroke-dasharray="8 8"/>
+        <circle cx="60" cy="160" r="12" fill="#e8a13a"/>
+        <circle cx="210" cy="86" r="14" fill="#e8a13a"/>
+        <circle cx="360" cy="160" r="12" fill="#e8a13a"/>
+        <line x1="20" y1="160" x2="400" y2="160" stroke="#0f2c4a" stroke-width="3" stroke-linecap="round"/>
+        <text x="360" y="188" text-anchor="middle" font-family="Cairo,sans-serif" font-size="14" font-weight="800" fill="#0f2c4a">الشرق</text>
+        <text x="60" y="188" text-anchor="middle" font-family="Cairo,sans-serif" font-size="14" font-weight="800" fill="#0f2c4a">الغرب</text>
+        <text x="210" y="62" text-anchor="middle" font-family="Cairo,sans-serif" font-size="13" font-weight="800" fill="#5a7086">وسط السما</text>
+      </svg>
+      <p class="hint">الشمس مش بتلف حوالينا — إحنا اللي بنلف.</p>
+    </div>
+  </section>
+
+  <!-- ٦ -->
+  <section>
+    <h2><span class="n">٦</span> خلاصة</h2>
+    <div class="card summary">
+      <ul>
+        <li>الشمس نجم، وبيلف حواليها ٨ كواكب.</li>
+        <li>الترتيب: عطارد، الزهرة، الأرض، المريخ، المشتري، زحل، أورانوس، نبتون.</li>
+        <li>٤ كواكب صخرية قريبة، و٤ غازية بعيدة.</li>
+        <li>الأرض بتلف حوالين نفسها كل ٢٤ ساعة → ليل ونهار.</li>
+        <li>الأرض بتلف حوالين الشمس كل سنة → ٣٦٥ يوم.</li>
+        <li>محور الأرض مايل ٢٣٫٥° → الفصول الأربعة.</li>
+        <li>الشمس بتطلع من الشرق وتغرب في الغرب بشكل ظاهري.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- أسئلة -->
+  <section>
+    <h2><span class="n">؟</span> ٨ أسئلة سريعة</h2>
+    <div id="quiz"></div>
+  </section>
+
+  <footer>إعداد د. محمد حمدي</footer>
+</div>
+
+<script>
+(function(){
+  /* ===== المحاكاة ===== */
+  var cx = 270, cy = 140, R = 72;
+  var theta = 180, playing = false, timer = null;
+  var city = document.getElementById('city');
+  var nowLine = document.getElementById('nowLine');
+  var rot = document.getElementById('rot');
+  var playBtn = document.getElementById('playBtn');
+
+  function render(){
+    var rad = theta * Math.PI / 180;
+    var x = cx + R * Math.cos(rad);
+    var y = cy - R * Math.sin(rad);
+    city.setAttribute('cx', x.toFixed(1));
+    city.setAttribute('cy', y.toFixed(1));
+    var isDay = x < cx - 0.5;
+    nowLine.textContent = isDay ? 'دلوقتي نهار في القاهرة ☀️' : 'دلوقتي ليل في القاهرة 🌙';
+    rot.value = ((theta % 360) + 360) % 360;
+  }
+
+  function start(){
+    if (playing) return;
+    playing = true;
+    playBtn.textContent = 'وقّف';
+    timer = setInterval(function(){ theta += 2; render(); }, 55);
+  }
+  function stop(){
+    playing = false;
+    playBtn.textContent = 'شغّل';
+    if (timer) { clearInterval(timer); timer = null; }
+  }
+  playBtn.addEventListener('click', function(){ playing ? stop() : start(); });
+  rot.addEventListener('input', function(){ stop(); theta = Number(rot.value); render(); });
+  render();
+
+  /* ===== الأسئلة ===== */
+  var QS = [
+    { q:'إيه هي الشمس؟', o:['نجم','كوكب','قمر'], a:0,
+      w:'الشمس نجم، لأنها بتطلع ضوء وحرارة بنفسها.' },
+    { q:'كام كوكب بيلف حوالين الشمس؟', o:['٧ كواكب','٨ كواكب','٩ كواكب'], a:1,
+      w:'المجموعة الشمسية فيها ٨ كواكب.' },
+    { q:'إيه أقرب كوكب للشمس؟', o:['عطارد','الزهرة','الأرض'], a:0,
+      w:'عطارد هو الأقرب، وبعده الزهرة.' },
+    { q:'أنهي دول كواكب صخرية؟', o:['المشتري وزحل','عطارد والزهرة والأرض والمريخ','أورانوس ونبتون'], a:1,
+      w:'الصخرية سطحها صلب، وهي الأربعة الأقرب للشمس.' },
+    { q:'الأرض بتلف حوالين نفسها كل قد إيه؟', o:['٢٤ ساعة','شهر','سنة'], a:0,
+      w:'اللفّة الكاملة حوالي ٢٤ ساعة، ودي اليوم.' },
+    { q:'ليه فيه ليل ونهار؟', o:['لأن الشمس بتلف حوالينا','لأن الأرض بتلف حوالين نفسها','لأن القمر بيدور'], a:1,
+      w:'النص اللي قدام الشمس نهار، والنص التاني ليل.' },
+    { q:'ليه فيه فصول أربعة؟', o:['لأن محور الأرض مايل','لأن الشمس تقرب وتبعد','لأن الأرض بتقف'], a:0,
+      w:'الميل ٢٣٫٥° بيخلي النهار يطول ويقصر، فيحصل صيف وشتاء.' },
+    { q:'الشمس بتطلع من فين؟', o:['الشرق','الغرب','الشمال'], a:0,
+      w:'بتطلع من الشرق، لأن الأرض بتلف من الغرب للشرق.' }
+  ];
+
+  var quiz = document.getElementById('quiz');
+  QS.forEach(function(item, i){
+    var card = document.createElement('div');
+    card.className = 'q';
+
+    var h = document.createElement('h3');
+    h.textContent = (i+1) + '. ' + item.q;
+    card.appendChild(h);
+
+    item.o.forEach(function(txt, j){
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'opt';
+      b.textContent = txt;
+      b.addEventListener('click', function(){
+        if (card.classList.contains('done')) return;
+        card.classList.add('done');
+        var opts = card.querySelectorAll('.opt');
+        opts[item.a].classList.add('ok');
+        if (j !== item.a) b.classList.add('no');
+        card.querySelector('.why').textContent = item.w;
+      });
+      card.appendChild(b);
+    });
+
+    var why = document.createElement('div');
+    why.className = 'why';
+    card.appendChild(why);
+
+    quiz.appendChild(card);
+  });
+})();
+</script>
+</body>
+</html>
